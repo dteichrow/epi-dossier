@@ -2,29 +2,27 @@
   "degraded": false,
   "editor_summary": {
     "major_publisher_families_seen": [
-      "ABC News",
       "CBS News",
       "CIDRAP",
       "NBC News",
       "New York Times",
-      "PBS",
       "Reuters",
       "Sky News"
     ],
-    "metadata_only_count": 171,
+    "metadata_only_count": 176,
     "sources_cached": 0,
     "sources_failed": 0,
-    "sources_live": 191,
-    "story_count_change": 6,
+    "sources_live": 195,
+    "story_count_change": 5,
     "wrapper_only_count": 10
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 191,
+    "live": 195,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-11-28T02:18:36",
+  "generated_at": "2026-11-28T10:28:27",
   "source_failures": []
 }
