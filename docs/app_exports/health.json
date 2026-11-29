@@ -4,25 +4,27 @@
     "major_publisher_families_seen": [
       "CBS News",
       "CIDRAP",
+      "Guardian",
       "NBC News",
       "New York Times",
+      "PBS",
       "Reuters",
       "Sky News"
     ],
-    "metadata_only_count": 176,
+    "metadata_only_count": 173,
     "sources_cached": 0,
     "sources_failed": 0,
-    "sources_live": 195,
+    "sources_live": 191,
     "story_count_change": 5,
-    "wrapper_only_count": 10
+    "wrapper_only_count": 9
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 195,
+    "live": 191,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-11-28T10:28:27",
+  "generated_at": "2026-11-28T16:02:19",
   "source_failures": []
 }
