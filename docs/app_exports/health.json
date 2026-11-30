@@ -5,25 +5,26 @@
       "ABC News",
       "CBS News",
       "CIDRAP",
+      "Guardian",
       "NBC News",
       "New York Times",
       "Reuters",
       "Sky News"
     ],
-    "metadata_only_count": 162,
+    "metadata_only_count": 147,
     "sources_cached": 0,
     "sources_failed": 0,
-    "sources_live": 183,
+    "sources_live": 166,
     "story_count_change": 5,
-    "wrapper_only_count": 9
+    "wrapper_only_count": 8
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 183,
+    "live": 166,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-11-29T14:54:59",
+  "generated_at": "2026-11-29T20:12:11",
   "source_failures": []
 }
