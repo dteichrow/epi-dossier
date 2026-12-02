@@ -1,18 +1,18 @@
 {
   "entries": [
     {
-      "date": "2026-11-30",
-      "day": "30",
-      "html_url": "2026/11/2026-11-30.html",
-      "html_web_path": "2026/11/2026-11-30.html",
-      "markdown_url": "2026/11/2026-11-30.md",
-      "markdown_web_path": "2026/11/2026-11-30.md",
-      "month": "11",
-      "month_name": "November",
+      "date": "2026-12-01",
+      "day": "01",
+      "html_url": "2026/12/2026-12-01.html",
+      "html_web_path": "2026/12/2026-12-01.html",
+      "markdown_url": "2026/12/2026-12-01.md",
+      "markdown_web_path": "2026/12/2026-12-01.md",
+      "month": "12",
+      "month_name": "December",
       "year": 2026
     }
   ],
-  "generated_at": "2026-11-30T22:54:10",
+  "generated_at": "2026-12-01T20:22:17",
   "latest": {
     "html_url": "latest.html",
     "html_web_path": "latest.html",
