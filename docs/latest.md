@@ -1,102 +1,95 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2026-12-01
-Generated at: 2026-12-01T20:22
-Search window: 7 day(s) ending 2026-12-01
+Date: 2026-12-02
+Generated at: 2026-12-02T20:17
+Search window: 7 day(s) ending 2026-12-02
 
 ## Executive scan
+- [FDA outbreak investigation 1475: E. coli") O145:H28](https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks) (FDA Foodborne Outbreaks; 2026-12-02T00:00; Outbreaks and emerging infections; relevance 5/5)
+- [Serological evidence of pervasive pertussis susceptibility in Hunan Province, central China: A population-based cross-sectional study, march 2023.](https://pubmed.ncbi.nlm.nih.gov/43122987/) (PubMed Infectious Disease Search; 2026-12-02T00:00; Major epidemiology studies; relevance 5/5)
+- [One Region, three HIV epidemics: Why the European Region needs more than one response](https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response) (ECDC News; 2026-11-30T06:00+01:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa; 2026-11-27T16:06+00:00; Outbreaks and emerging infections; relevance 5/5)
+- [Africa CDC Welcomes Qatar’s Decision to Lift Ebola-Related Travel and Visa Restrictions on Uganda](https://africacdc.org/news-item/africa-cdc-welcomes-qatars-decision-to-lift-ebola-related-travel-and-visa-restrictions-on-uganda/) (Africa CDC; 2026-11-26T06:16+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.](https://pubmed.ncbi.nlm.nih.gov/43099781/) (PubMed Infectious Disease Search; 2026-11-26T00:00; Major epidemiology studies; relevance 5/5)
 - [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa; 2026-11-25T15:02+00:00; Outbreaks and emerging infections; relevance 5/5)
-- [Respiratory virus surveillance in the WHO African Region Epidemiological Week 45 November 2 to 8 2026](https://www.afro.who.int/publications/respiratory-virus-surveillance-who-african-region-epidemiological-week-45-november-2-8) (WHO Regional Office for Africa; 2026-11-18T17:36+00:00; Outbreaks and emerging infections; relevance 5/5)
-- [EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 27, Data as of 15 November 2026](https://www.afro.who.int/countries/kenya/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation) (WHO Regional Office for Africa; 2026-11-18T17:31+00:00; Outbreaks and emerging infections; relevance 5/5)
-- [Análise da situação da resistência aos antimicrobianos em Angola no contexto “Uma Só Saúde”](https://www.afro.who.int/pt/countries/angola/publication/analise-da-situacao-da-resistencia-aos-antimicrobianos-em-angola-no-contexto-uma-so-saude) (WHO Regional Office for Africa; 2026-11-18T16:00+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases; 2026-09-04T12:38-04:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News; Unknown; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (156), Policy, surveillance, and public health infrastructure (9), Virology and pathogen evolution (2)
+- Category mix: Outbreaks and emerging infections (120), Policy, surveillance, and public health infrastructure (9), Virology and pathogen evolution (4)
 
 ## Ongoing stories and what changed
 ### Measles transmission and vaccination
 - Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News)
-- Newly tracked story cluster: 93 item(s) across 79 source(s).
+- Newly tracked story cluster: 103 item(s) across 80 source(s).
 - Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
-- Reuters now includes deaths or fatal cases in the story frame.
+- NBC News now includes deaths or fatal cases in the story frame.
 - CBS News now foregrounds vaccination or vaccine policy in the story.
-
-### Ebola virus disease
-- Lead item: [EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 27, Data as of 15 November 2026](https://www.afro.who.int/countries/kenya/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 49 item(s) across 42 source(s).
-- Monitoring: EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 27, Data as of 15 November 2026
-- WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
-- The Times of India now foregrounds vaccination or vaccine policy in the story.
 
 ### Polio and wastewater surveillance
 - Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 8 item(s) across 8 source(s).
+- Newly tracked story cluster: 8 item(s) across 7 source(s).
 - Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
-- Unicef now foregrounds vaccination or vaccine policy in the story.
-- The Sumter Item now brings wastewater surveillance into the story.
+- ຂ່າວສານປະເທດລາວ now foregrounds vaccination or vaccine policy in the story.
+- Medical Xpress now brings wastewater surveillance into the story.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 12 item(s) across 8 source(s).
+- Newly tracked story cluster: 14 item(s) across 11 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### COVID-19 and SARS-CoV-2
 - Lead item: [Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.](https://pubmed.ncbi.nlm.nih.gov/43099781/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 2 item(s) across 2 source(s).
+- Newly tracked story cluster: 2 item(s) across 1 source(s).
 - Monitoring: Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
 
 ## Major topics
 ### Measles transmission and vaccination
-- Topic size: 93 item(s) across 79 source(s); 1 official/primary-source item(s).
+- Topic size: 103 item(s) across 80 source(s); 1 official/primary-source item(s).
 - Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News, Unknown)
 - Detailed note: Learn more about the Sunset process and provide feedback.
-- Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality](https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-12-measles-related-deaths-2026-2026-12-01/) (Reuters); [Walz urges Minnesotans to get vaccinated as measles cases hit 228](https://www.cbsnews.com/minnesota/video/walz-urges-minnesotans-to-get-vaccinated-as-measles-cases-hit-228/) (CBS News); [Johns Hopkins doctor reminds vaccine still best defense against measles: "We're not seeing the end of these outbreaks yet"](https://www.cbsnews.com/baltimore/news/johns-hopkins-doctor-vaccine-best-defense-measles-outbreaks/) (CBS News); [Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5) (NBC News)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
-### Ebola virus disease
-- Topic size: 49 item(s) across 42 source(s); 1 official/primary-source item(s).
-- Lead item: [EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 27, Data as of 15 November 2026](https://www.afro.who.int/countries/kenya/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation) (WHO Regional Office for Africa, 2026-11-18T17:31+00:00)
-- Detailed note: Ituri continues to account for the largest proportion of cumulative confirmed cases (68.9%) and accounted for 227 of the 442 cases reported in week 46 (51.4%), while Nord-Kivu (25.3% of cumulative cases; CFR 55.4%) accounted for 169 (38.2%). During epidemiological week 46 (9 – 15 November 2026), 442 confirmed cases and 239 confirmed deaths were reported, compared with 458 cases and 228 deaths in week 45; the...
-- Evidence notes: [EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 27, Data as of 15 November 2026](https://www.afro.who.int/countries/kenya/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation) (WHO Regional Office for Africa); [Ebola: A New Model of the Outbreak to Better Control the Spread of the Virus](https://presse.inserm.fr/en/ebola-a-new-model-of-the-outbreak-to-better-control-the-spread-of-the-virus/73884/?theme\=immunology-inflammation-infectiology-and-microbiology-2) (Salle de presse de l'Inserm); [First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000](https://timesofindia.indiatimes.com/science/first-vaccine-targeting-rare-ebola-virus-begins-human-testing-in-congo-after-outbreak-kills-over-6000/articleshow/136342543.cms) (The Times of India); [Trial of vaccine against strain behind DR Congo’s worst Ebola outbreak begins](https://www.arabnews.com/world/trial-of-vaccine-against-strain-behind-dr-congos-worst-ebola-outbreak-begins-3014802) (Arab News); [Ebola vaccine trial begins to fight DR Congo's worst outbreak](https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak) (Euronews.com)
+- Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [Pennsylvania measles cases continue to climb amid worst US outbreak in decades](https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak) (The Guardian); [How many Americans have died of measles? CDC and states disagree on the toll](https://www.nbcnews.com/health/health-news/measles-deaths-us-states-cdc-national-standard-rcna612372) (NBC News); [Pittsburgh-area state representatives look to pass new legislation to combat measles outbreak in Pennsylvania](https://www.cbsnews.com/pittsburgh/news/state-lawmakers-pennsylvania-measles-outbreak-legislation/) (CBS News); [Pennsylvania state representatives plan to introduce legislation to combat measles outbreak](https://www.cbsnews.com/pittsburgh/video/pennsylvania-state-representatives-plan-to-introduce-legislation-to-combat-measles-outbreak/) (CBS News)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 12 item(s) across 8 source(s); 1 official/primary-source item(s).
+- Topic size: 14 item(s) across 11 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Nahid Rana tests positive for dengue, South Africa T20Is in doubt](https://news.google.com/rss/articles/CBMikAFBVV95cUxONEozVVFQd295bmdabllxQm1hS3cyUUsxdkQtRjQ5bHF2Z2NOcVJvdFlzYmRaT0NRckhiVmNGSng5N2ZfV01CQkpmOUd4WVdOQTVwMFlTcUFxMF9DaFM4bURyZGNYWDlvNUxrdnAyWG83SHpOckJjY1plREp1cjJkeDE2WU1jbnp1OXRfSmRBUVk?oc=5) (BDCricTime); [Researchers estimate 34-fold rise in global dengue cases in past 35 years](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWNRWG1CTEhJekVfaGxQOXQtU1VUNndNNFdOQTNHU0pMYjhxemVwNDJLU1ZZTUhEcGNUdnM3UmpUMXgyUDFIczduTUJuaHRXV291Vjk0eVFLMTlNbUNvZVdzTUpQQWxYbEdWd0tuR2JleThFR3hsRWduSFMzcFRNYTlWWFpNTTI2MkJYV2FzYTJTc0xJb1VtSjlxRnZWTjNtbEg4?oc=5) (CIDRAP); [Dengue in Sri Lanka update](https://outbreaknewstoday.substack.com/p/dengue-in-sri-lanka-update) (Outbreak News Today); [Philippines: Dengue cases rise in Iloilo City and Negros Occidental](https://outbreaknewstoday.substack.com/p/philippines-dengue-cases-rise-in) (Outbreak News Today)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Researchers estimate 34-fold rise in global dengue cases in past 35 years](https://www.cidrap.umn.edu/dengue/researchers-estimate-34-fold-rise-global-dengue-cases-past-35-years) (CIDRAP); [Junagadh Dengue outbreak 30 cases in 1 month in Junagadh district impact on doctors in medical college](https://sandesh.com/gujarat/news/maru-saher-maru-gaam/junagadh/junagadh-dengue-outbreak-30-cases-in-1-month-in-junagadh-district-impact-on-doctors-in-medical-college) (Sandesh); [Ecuador dengue cases top 50,000](https://outbreaknewstoday.substack.com/p/ecuador-dengue-cases-top-50000) (Outbreak News Today); [Philippines: Dengue cases rise in Iloilo City and Negros Occidental](https://outbreaknewstoday.substack.com/p/philippines-dengue-cases-rise-in) (Outbreak News Today)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Polio and wastewater surveillance
-- Topic size: 8 item(s) across 8 source(s); 1 official/primary-source item(s).
+- Topic size: 8 item(s) across 7 source(s); 1 official/primary-source item(s).
 - Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa, 2026-11-27T16:06+00:00)
 - Detailed note: ກ່ຽວກັບຂ່າວສານ ປະຫວັດຄວາມເປັນມາ ໂຄງຮ່າງການຈັດຕັ້ງ ຂ່າວ ການເມືອງ ເສດຖະກິດ ວັດທະນະທຳ-ສັງຄົມ ສຶກສາ-ກິລາ ສາທາລະນະສຸກ ທ່ອງທ່ຽວ ຂ່າວຕ່າງປະເທດ ອາຊຽນ ASEAN ປີສາມັກຄີມິດຕະພາບລາວ-ຫວຽດນາມ2022 ວາລະສານ-ຂ່າວພາບ ບົດ-ສາລະຄະດີ ນິຕິກຳຕ້ານການຟອກເງິນ ດຳລັດເລກທີ350/ນຍ ຂໍ້ຕົກລົງເລກທີ 02/ຄຕຟງ ລັດຖະດຳລັດເລກທີ 012/ປປທ ຄຳສັ່ງເລກທີ 01/ຄຕຟງ ດຳລັດເລກທີ 127/ລບ ຄຳແນະນຳເລກທີ 08/ຄຕຟງ ຄຳແນະນຳເລກທີ 06/ຄຕຟງ ສະຫງວນລິຂະສິດ @ 2014 (ຂປລ)...
-- Evidence notes: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa); [Somalia Launches Five-Day Polio Campaign Targeting 1.4 Million Children](https://www.ftlsomalia.com/somalia-launches-five-day-polio-campaign-targeting-1-4-million-children/) (FTL Somalia); [Syria sustains urgent response to protect children from polio](https://www.unicef.org/syria/press-releases/syria-sustains-urgent-response-protect-children-polio) (Unicef); [Every Child Counts: Closing Laos’ Polio Vaccination Gaps Through Better Community Awareness](https://kpl.gov.la/EN/detail.aspx?id\=111852) (ຂ່າວສານປະເທດລາວ); [U.S. measles outbreak prompts bipartisan call for more wastewater testing](http://www.theitem.com/stories/us-measles-outbreak-prompts-bipartisan-call-for-more-wastewater-testing,449215) (The Sumter Item)
+- Evidence notes: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa); [Every Child Counts: Closing Laos’ Polio Vaccination Gaps Through Better Community Awareness](https://kpl.gov.la/EN/detail.aspx?id\=111852) (ຂ່າວສານປະເທດລາວ); [Low-cost wastewater testing gives a fuller picture of measles outbreaks](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalNVVlRaVFZEMlZXWS1EMFlRWlVaZ1hnVTdJbXZUWDFlN1FfYzd4RUdlc09XekFlbk1OVnFXVWdnVGNIdkpLZkRSZWxERGhIZDBUR0hYeUZpMEo2RE0zYy1GX1FiQXJ5WGM1WHpZbkJTc0R4V0ptcmpDXy1ZRWRXTV82NmlnWXd3Q2thNHdaT0w?oc=5) (Medical Xpress); [Pakistan reports 11th polio case in 2026 from Khyber Pakhtunkhwa](https://www.thehawk.in/news/world/pakistan/pakistan-reports-11th-polio-case-in-2026-from-khyber-pakhtunkhwa) (The Hawk); [Wastewater sequencing enables scalable measles surveillance](https://news.google.com/rss/articles/CBMiX0FVX3lxTE83b2RlRWo2aUxuMnRXTTR2cXF6cGw2bXZYTnMtUUhrSkNzNy0xVlgzaTZaZlBZb243T0VoUHNYaVpEYzFaTThyVzlMekJ0cTFyZ3V4eHY4eklqVWlEc2NB?oc=5) (Nature)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Miscellaneous signals
-- Topic size: 3 item(s) across 3 source(s); 1 official/primary-source item(s).
-- Lead item: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa, 2026-11-25T15:02+00:00)
+- Topic size: 5 item(s) across 5 source(s); 4 official/primary-source item(s).
+- Lead item: [FDA outbreak investigation 1475: E. coli") O145:H28](https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks) (FDA Foodborne Outbreaks, 2026-12-02T00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa); [A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people](https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people) (PBS); [Meningitis outbreak in Gaza threatens hundreds of thousands, with infants hardest hit](https://en.protothema.gr/2026/12/01/meningitis-outbreak-in-gaza-threatens-hundreds-of-thousands-with-infants-hardest-hit/) (ProtoThema English)
+- Evidence notes: [FDA outbreak investigation 1475: E. coli") O145:H28](https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks) (FDA Foodborne Outbreaks); [One Region, three HIV epidemics: Why the European Region needs more than one response](https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response) (ECDC News); [Africa CDC Welcomes Qatar’s Decision to Lift Ebola-Related Travel and Visa Restrictions on Uganda](https://africacdc.org/news-item/africa-cdc-welcomes-qatars-decision-to-lift-ebola-related-travel-and-visa-restrictions-on-uganda/) (Africa CDC); [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa); [Gaza winter storm floods 20,000 tents, raises fears of meningitis outbreak](https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak) (Al Jazeera)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Ebola virus disease
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [South Africa Readies 36 Hospitals for Ebola](https://wisevoter.com/world/za/2026/12/02/south-africa-readies-hospitals-possible-ebola-cases) (Wisevoter, 2026-12-02T21:59+00:00)
+- Detailed note: On 2 December 2026, the non-Kuwaiti travellers of any nationality will be prohibited from entering Kuwait if they come from the DRC, South Sudan, or Uganda, or if they have stayed there within 21 days of their arrival in Kuwait, with an exception for Kuwait citizens. 2, 2026 in Diseases by Wisevoter Health Desk Do you trust the government to protect South Africans from Ebola? South Africa's National Department of...
+- Evidence notes: [South Africa Readies 36 Hospitals for Ebola](https://wisevoter.com/world/za/2026/12/02/south-africa-readies-hospitals-possible-ebola-cases) (Wisevoter); [Kuwait bans entry of travellers from Ebola-affected countries](https://arynews.tv/kuwait-bans-entry-of-travellers-from-ebola-affected-countries) (ARYnews.tv)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting.
 
 ### COVID-19 and SARS-CoV-2
-- Topic size: 2 item(s) across 2 source(s); 2 official/primary-source item(s).
+- Topic size: 2 item(s) across 1 source(s); 2 official/primary-source item(s).
 - Lead item: [Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.](https://pubmed.ncbi.nlm.nih.gov/43099781/) (PubMed Infectious Disease Search, 2026-11-26T00:00)
-- Detailed note: Cumulatively from weeks 1 to 45, the WHO AFR influenza laboratory network has tested 63,586 sentinel surveillance specimens for SARS-CoV-2, of which 1,635 were positive for SARS-CoV-2 (cumulative positivity rate 2.6%) Week 45 November 2 to 8 2026 Related Health Topics Influenza SARS-CoV-2 In Epiweek 45, of the 743 specimens processed by 10 laboratories in the African Region, a total of 24 specimens tested...
-- Evidence notes: [Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.](https://pubmed.ncbi.nlm.nih.gov/43099781/) (PubMed Infectious Disease Search); [Respiratory virus surveillance in the WHO African Region Epidemiological Week 45 November 2 to 8 2026](https://www.afro.who.int/publications/respiratory-virus-surveillance-who-african-region-epidemiological-week-45-november-2-8) (WHO Regional Office for Africa)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Detailed note: Upon internal validation for 300 cases, the constructed model displayed a slight drop in performance, with the AUC and other metrics decreasing to 0.997 and 0.967, respectively. Orange data mining software was utilized for the implementation of a deep neural network for diagnostic purposes of 268 each for controls, TB, and COVID-19 cases, while extracting 100 cases from each class for further external validation....
+- Evidence notes: [Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.](https://pubmed.ncbi.nlm.nih.gov/43099781/) (PubMed Infectious Disease Search); [Barriers and facilitators to accessing antenatal care in times of health crises: Women's experiences from Mexico.](https://pubmed.ncbi.nlm.nih.gov/43121262/) (PubMed Infectious Disease Search)
+- Why this topic matters now: It may shape how new evidence is framed before broader consensus forms.
+- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 
 ## Last major outbreaks on file
@@ -336,12 +329,52 @@ Search window: 7 day(s) ending 2026-12-01
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
+### FDA outbreak investigation 1475: E. coli") O145:H28
+- Source: FDA Foodborne Outbreaks
+- Date: 2026-12-02T00:00
+- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks
+- Category: Outbreaks and emerging infections
+- Summary: FDA lists reference 1475 with date posted 12/2/2026. Reported total case count: 35. Per Executive Order 14434 , federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI).
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### Serological evidence of pervasive pertussis susceptibility in Hunan Province, central China: A population-based cross-sectional study, march 2023.
+- Source: PubMed Infectious Disease Search
+- Date: 2026-12-02T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43122987/
+- Category: Major epidemiology studies
+- Summary: Reported incidence peaked at 44.0 per 100,000 in 2024 before declining to 2.2 per 100,000 in 2025, supporting evaluation of adolescent/adult boosters, antenatal immunization, and routine serosurveillance. The geometric mean concentration (GMC) was 5.28 IU/mL (95% CI: 5.07-5.46), with 96.6% below 40 IU/mL. Among 294 DTaP-vaccinated children, antibody levels were not significantly correlated with time since last vaccination ( ρ = 0.083, P = .156) and remained compressed below the cutoff (3.32-4.19 IU/mL) from ≥2 years post-vaccination, consistent with a "floor effect" (a cross-sectional observation; individual longitudinal trajectories cannot be confirmed).
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### One Region, three HIV epidemics: Why the European Region needs more than one response
+- Source: ECDC News
+- Date: 2026-11-30T06:00+01:00
+- URL: https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response
+- Category: Policy, surveillance, and public health infrastructure
+- Summary: 96,971 people were diagnosed with HIV across the WHO European Region in 2025, or 10.8 for every 100,000 people, according to the annual HIV/AIDS surveillance report published today by the WHO Regional Office for Europe (WHO/Europe) and the European Centre for Disease Prevention and Control (ECDC).
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
 - Source: WHO Regional Office for Africa
 - Date: 2026-11-27T16:06+00:00
 - URL: https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026
 - Category: Outbreaks and emerging infections
 - Summary: Download the bulletin to explore the work happening across the Region, the role of partnerships and country leadership, and how continued investments are helping reach more children, close immunity gaps and strengthen health systems.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### Africa CDC Welcomes Qatar’s Decision to Lift Ebola-Related Travel and Visa Restrictions on Uganda
+- Source: Africa CDC
+- Date: 2026-11-26T06:16+00:00
+- URL: https://africacdc.org/news-item/africa-cdc-welcomes-qatars-decision-to-lift-ebola-related-travel-and-visa-restrictions-on-uganda/
+- Category: Policy, surveillance, and public health infrastructure
+- Summary: Addis Ababa, Ethiopia, 26 November 2026 – The Africa Centres for Disease Control and Prevention (Africa CDC) welcomes and expresses its appreciation to the State of Qatar for...
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -366,36 +399,6 @@ Search window: 7 day(s) ending 2026-12-01
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Respiratory virus surveillance in the WHO African Region Epidemiological Week 45 November 2 to 8 2026
-- Source: WHO Regional Office for Africa
-- Date: 2026-11-18T17:36+00:00
-- URL: https://www.afro.who.int/publications/respiratory-virus-surveillance-who-african-region-epidemiological-week-45-november-2-8
-- Category: Outbreaks and emerging infections
-- Summary: Cumulatively from weeks 1 to 45, the WHO AFR influenza laboratory network has tested 63,586 sentinel surveillance specimens for SARS-CoV-2, of which 1,635 were positive for SARS-CoV-2 (cumulative positivity rate 2.6%) Week 45 November 2 to 8 2026 Related Health Topics Influenza SARS-CoV-2 In Epiweek 45, of the 743 specimens processed by 10 laboratories in the African Region, a total of 24 specimens tested positive for SARS-CoV-2 (positivity of 3.2%). The following influenza viruses were identified: Influenza A (H1N1)pdm09 (n = 19), Influenza A (H3) (n = 2), Influenza A (subtyping not performed) (n = 10), Influenza B (lineage not determined) (n = 48), and Influenza B (Victoria) (n = 14).
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 27, Data as of 15 November 2026
-- Source: WHO Regional Office for Africa
-- Date: 2026-11-18T17:31+00:00
-- URL: https://www.afro.who.int/countries/kenya/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation
-- Category: Outbreaks and emerging infections
-- Summary: Ituri continues to account for the largest proportion of cumulative confirmed cases (68.9%) and accounted for 227 of the 442 cases reported in week 46 (51.4%), while Nord-Kivu (25.3% of cumulative cases; CFR 55.4%) accounted for 169 (38.2%). During epidemiological week 46 (9 – 15 November 2026), 442 confirmed cases and 239 confirmed deaths were reported, compared with 458 cases and 228 deaths in week 45; the national seven-day average has remained between 62 and 65 cases per day, and a new health zone, Watsa in Haut-Uélé, reported its first confirmed cases. Since External Situation Report #26, (data as of 7 November), an additional 512 confirmed cases and 270 confirmed deaths have been reported between 8 and 15 November, of which 442 cases and 239 deaths during epidemiological week 46 (9 – 15 November).
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### Análise da situação da resistência aos antimicrobianos em Angola no contexto “Uma Só Saúde”
-- Source: WHO Regional Office for Africa
-- Date: 2026-11-18T16:00+00:00
-- URL: https://www.afro.who.int/pt/countries/angola/publication/analise-da-situacao-da-resistencia-aos-antimicrobianos-em-angola-no-contexto-uma-so-saude
-- Category: Outbreaks and emerging infections
-- Summary: Analysis of the situation regarding antimicrobial resistance in Angola within the ‘One Health’ framework gamboo@who.int Wed, 18/11/2026 - 17:00 Antimicrobial resistance (AMR) poses a growing threat to public health in Angola, a situation exacerbated by various factors, notably unequal access to healthcare, limited access to water, basic sanitation and hygiene practices, low vaccination coverage, and the inappropriate use of antibiotics. This analysis, which adopts the ‘One Health’ approach, assesses the AMR situation across the human, animal and environmental health sectors, identifying key gaps and setting out strategic recommendations to strengthen prevention, surveillance, communication, governance and the responsible use of antimicrobials in the country. The report advocates a coordinated response across various sectors to protect lives, strengthen health systems and reduce the impact of AMR on Angola’s sustainable development.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 ### Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - Source: Florida Department of Health Press Releases
 - Date: 2026-09-04T12:38-04:00
@@ -416,20 +419,10 @@ Search window: 7 day(s) ending 2026-12-01
 - Caveats / uncertainty: Usable source detail was limited after cleanup. Publication timestamp was not reliably available.
 - Relevance score: 5/5
 
-### US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality
-- Source: Reuters
-- Date: 2026-12-01T23:34+00:00
-- URL: https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-12-measles-related-deaths-2026-2026-12-01/
-- Category: Outbreaks and emerging infections
-- Summary: Limited detail was available from feed metadata alone.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
-- Caveats / uncertainty: Usable source detail was limited after cleanup.
-- Relevance score: 5/5
-
-### Walz urges Minnesotans to get vaccinated as measles cases hit 228
-- Source: CBS News
-- Date: 2026-12-01T23:26+00:00
-- URL: https://www.cbsnews.com/minnesota/video/walz-urges-minnesotans-to-get-vaccinated-as-measles-cases-hit-228/
+### Pennsylvania measles cases continue to climb amid worst US outbreak in decades
+- Source: The Guardian
+- Date: 2026-12-02T23:51+00:00
+- URL: https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak
 - Category: Outbreaks and emerging infections
 - Summary: Limited detail was available from feed metadata alone.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
@@ -438,54 +431,66 @@ Search window: 7 day(s) ending 2026-12-01
 
 
 ## Other notable readings
-- [Johns Hopkins doctor reminds vaccine still best defense against measles: "We're not seeing the end of these outbreaks yet"](https://www.cbsnews.com/baltimore/news/johns-hopkins-doctor-vaccine-best-defense-measles-outbreaks/) | CBS News | 2026-12-01T23:18+00:00 | Outbreaks and emerging infections
+- [How many Americans have died of measles? CDC and states disagree on the toll](https://www.nbcnews.com/health/health-news/measles-deaths-us-states-cdc-national-standard-rcna612372) | NBC News | 2026-12-02T22:56+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Pittsburgh-area state representatives look to pass new legislation to combat measles outbreak in Pennsylvania](https://www.cbsnews.com/pittsburgh/news/state-lawmakers-pennsylvania-measles-outbreak-legislation/) | CBS News | 2026-12-02T22:41+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Pennsylvania state representatives plan to introduce legislation to combat measles outbreak](https://www.cbsnews.com/pittsburgh/video/pennsylvania-state-representatives-plan-to-introduce-legislation-to-combat-measles-outbreak/) | CBS News | 2026-12-02T22:36+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Wisconsin reports first infant death from measles contracted in womb](https://www.washingtonpost.com/health/2026/12/02/wisconsin-reports-first-infant-death-measles-contracted-womb/) | The Washington Post | 2026-12-02T22:30+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [First measles cases of 2026 confirmed in St. Croix County amid state outbreak](https://www.hudsonstarobserver.com/news/first-measles-cases-of-2026-confirmed-in-st-croix-county-amid-state-outbreak/article_fdf17eda-d0c3-4443-97e6-ff8db7151d75.html) | Hudson Star Observer | 2026-12-02T22:27+00:00 | Outbreaks and emerging infections
+  Croix County amid state outbreak Hudson Star Observer
+- [Michigan health leaders urge vaccinations as flu, measles, RSV cases on the rise](https://www.cbsnews.com/detroit/news/michigan-health-leaders-urge-vaccinations-flu-measles-rsv/) | CBS News | 2026-12-02T22:24+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [South Africa Readies 36 Hospitals for Ebola](https://wisevoter.com/world/za/2026/12/02/south-africa-readies-hospitals-possible-ebola-cases) | Wisevoter | 2026-12-02T21:59+00:00 | Outbreaks and emerging infections
+  2, 2026 in Diseases by Wisevoter Health Desk Do you trust the government to protect South Africans from Ebola? South Africa's National Department of Health has activated preparedness measures for potential imported Ebola cases as the Democratic Republic of Congo's outbreak continues. Preparedness measures aim to contain any imported cases before they spread locally.
+- [Pennsylvania reports 1,771 measles cases as outbreak spreads](https://www.reuters.com/legal/litigation/pennsylvania-reports-1771-measles-cases-outbreak-spreads-2026-12-02/) | Reuters | 2026-12-02T19:58+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Passenger Faces Charges For Fake Yellow Fever Certificate On Return From Kenya](https://www.rediff.com/news/report/mumbai-flyer-booked-for-using-fake-yellow-fever-certificate/20261202.htm) | Rediff.com | 2026-12-02T16:14+00:00 | Outbreaks and emerging infections
+  He was placed under mandatory six-day quarantine before a complaint was lodged at Sahar police station on November 30. Sharma presented the fake certificate upon his return to Chhatrapati Shivaji Maharaj International Airport from Kenya on November 24. Airport Health Organisation officials detected the forgery after finding no record of his inoculation in their database.
+- [Kuwait bans entry of travellers from Ebola-affected countries](https://arynews.tv/kuwait-bans-entry-of-travellers-from-ebola-affected-countries) | ARYnews.tv | 2026-12-02T15:55+00:00 | Outbreaks and emerging infections
+  On 2 December 2026, the non-Kuwaiti travellers of any nationality will be prohibited from entering Kuwait if they come from the DRC, South Sudan, or Uganda, or if they have stayed there within 21 days of their arrival in Kuwait, with an exception for Kuwait citizens. Bahrain, Qatar, Saudi Arabia, Jordan, Israel, and the UAE in the Middle East, alongside countries in other areas, have instituted various travel restrictions – from prohibiting entry and suspending visas to mandating quarantine and requiring medical checks – all on different schedules and extents. In a bid to stop Ebola spread, Kuwait announced travel restrictions on travellers with links to the Democratic Republic of Congo (DRC), South Sudan, and Uganda.
+- [Infant dies in Wisconsin’s first fatal case of congenital measles](https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWNmdE5YOTBkcFFmVGMzSW1WWHFScFJfamZNNFRER0hXQzVqMzBhRHRSV0c5ZkpULUdvNDNFOHU0V1dzMEpqcTdTN2hMeVNTYVRyZnhsSmZ4Z3pVOElyWUZrVWwydkFzY1dzUVZwSm90STVXUjBLVjV1QXNSMlM1NDk1SFlwOUpKYndSOWYxeDZxQVZFUkFfYlNjYUpHUkdGT0drMHU2VUx3X2xv?oc=5) | CP24 | 2026-12-02T12:01+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [US CDC reports 12 measles-related deaths in 2026, Wisconsin records fourth fatality](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk9LcGp2WkNEUVp3TlkyX2cyZ3RYZXdCdVBWaGpYV2xtTzVFblc3M1ZXY1hDQ1psSnhjaGJvWUJBT3ptVW1Pdk5ZLWNmN0tiNmhlcmVYQlRrYmFDeFk3QVN4MEJaQVVtWjVsTS1iX2V6S0Y0ZHA1MU9UNXFsZjhGdHlwSEE4dk54TVR0OE9hUGdaZHUxMjB1LXcyYW9kR1lSM1RIWmM0RjlZUXdXMTR4YkdOV1lxTnBR?oc=5) | Reuters | 2026-12-01T23:34+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5) | NBC News | 2026-12-01T23:14+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people](https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people) | PBS | 2026-12-01T23:02+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Wisconsin baby dies from congenital measles as CDC now tallies 12 US deaths](https://www.cidrap.umn.edu/measles/wisconsin-baby-dies-congenital-measles-cdc-now-tallies-12-us-deaths) | CIDRAP | 2026-12-01T22:26+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Wisconsin announces 4th death from measles this year](https://www.cbsnews.com/minnesota/news/wisconsin-announces-4th-death-from-measles-this-year/) | CBS News | 2026-12-01T21:08+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola: A New Model of the Outbreak to Better Control the Spread of the Virus](https://presse.inserm.fr/en/ebola-a-new-model-of-the-outbreak-to-better-control-the-spread-of-the-virus/73884/?theme\=immunology-inflammation-infectiology-and-microbiology-2) | Salle de presse de l'Inserm | 2026-12-01T19:32+00:00 | Outbreaks and emerging infections
-  Ebola: A New Model of the Outbreak to Better Control the Spread of the Virus Salle de presse de l'Inserm
-- [First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000](https://timesofindia.indiatimes.com/science/first-vaccine-targeting-rare-ebola-virus-begins-human-testing-in-congo-after-outbreak-kills-over-6000/articleshow/136342543.cms) | The Times of India | 2026-12-01T17:38+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Trial of vaccine against strain behind DR Congo’s worst Ebola outbreak begins](https://www.arabnews.com/world/trial-of-vaccine-against-strain-behind-dr-congos-worst-ebola-outbreak-begins-3014802) | Arab News | 2026-12-01T17:20+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola vaccine trial begins to fight DR Congo's worst outbreak](https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak) | Euronews.com | 2026-12-01T12:53+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Somalia Launches Five-Day Polio Campaign Targeting 1.4 Million Children](https://www.ftlsomalia.com/somalia-launches-five-day-polio-campaign-targeting-1-4-million-children/) | FTL Somalia | 2026-12-01T12:02+00:00 | Outbreaks and emerging infections
+- [Wisconsin baby dies from congenital measles as CDC now tallies 12 US deaths](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMVJXekZyRDlGVzdTdjBpZmlVQmc4NzZJSkVjY3c2LUR5YS1wY185N3VuSVhETG1RdXlOb1FLbHVyQ1EzbkRCc3hMNFVacmRidlJ3OEUydXF6QllHcFY0YzNXcTd2RnppY1N0UTZOS2x1Um0wRUJUS2VOMndCVmwxaEdsdTRXSmhhdzQ3Wk5iMkdENE1KdWdnWFp1ZVdsTHJ5RThoZg?oc=5) | CIDRAP | 2026-12-01T22:26+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ohio's measles outbreak could cost $6.2M](https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVBUZ055MFN4eHNmb2swejdxaUVLSjc1OUl3MU0zbGlJaGpzcUV0U1N5RFJXOUVYTkRWSUlzT1EtYTlFTzZWQVJnSVA2cUlxN1FjVmhBNVZtakxwRnBYYUdJdzRxMEhYU0ZseXpmNHB5OEhtdy14NW5wdE5tTTdBVW5VWHNqZw?oc=5) | Axios | 2026-12-01T11:25+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [US measles activity rises before holiday season, tops 6,000 cases](https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1Q3LTJDX0tzbXhnYzc5d0VjU2pOZ0hWRV9CUUQwc2x0Q0dPU3E1dEFDQ3d3azJkcGRsckxHd3hrcHdSeEdCUFVLUzFER1hwYmpESTFNa2U3UE9naDgwZW5KQV9ZX0t4MU1WRHQwYUZpc0ZpLXZGUDhSOVE4MmQtM1JBMllQODZVLXVEdmsxLWJKRjlzS3c?oc=5) | CIDRAP | 2026-11-30T21:20+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response](https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response) | PBS | 2026-11-30T20:47+00:00 | Outbreaks and emerging infections
+- [Bangladesh Measles Outbreak: 8 More Children Die as Dengue Deaths Top 2025 Toll, Straining Hospitals](https://www.techtimes.com/articles/331742/20261128/bangladesh-measles-outbreak-8-more-children-die-dengue-deaths-top-2025-toll-straining-hospitals.htm) | Tech Times | 2026-11-29T03:10+00:00 | Outbreaks and emerging infections
+  26 bulletin reported 1,371 deaths, comprising 106 confirmed and 1,265 suspected . The Directorate General of Health Services (DGHS) logged 961 new suspected cases and 909 hospital admissions in the same window, bringing cumulative totals since March 15 to 263,769 suspected cases and 26,608 laboratory-confirmed cases. By TechTimes' reading, 106 is therefore the more consistent confirmed total unless DGHS revised a confirmed death downward, which none of the reports found says it did, so 1,280 plus 106 equals 1,386.
+- [Researchers estimate 34-fold rise in global dengue cases in past 35 years](https://www.cidrap.umn.edu/dengue/researchers-estimate-34-fold-rise-global-dengue-cases-past-35-years) | CIDRAP | 2026-11-24T20:23+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing](https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing) | CIDRAP | 2026-11-30T20:24+00:00 | Outbreaks and emerging infections
+- [Mexico reports 12 active measles cases, 90% of population vaccinated](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdkQwaktwRGJsZEEzdGtVT1VtQWswZUY0bWhPX1U2U202enU1M21lclpiSDMzb0FvQ1l4b2FnSVBBT3ZtdjRsSTVLbDM3Nzh4cGxzNUtmQTlCSHNLMEM5dk5CSm91NS16TFRQV0JZSzVET2R2cW1JY0RMM19OTDRiYm1GYU5WUHpwQy01cFh2T2I1dW5KVUx3b2FxcHd0MklYdnB4cGREYVRZWVpITXdDZlpmdDhrYWk5R3UxeDBqTnQ3dkRCcENENA?oc=5) | Reuters | 2026-11-24T17:47+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Pennsylvania reports 1,707 measles cases as outbreak spreads](https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2tKNmxxaXRybk1rMEVfTGVEMk5qWEd1VGtjUUtlbUFjaEpDandfWS1hby1hS0haQ3lucnhMdHA5OU9nY0V1R0k2MENZajBGS2hNZ0dZVTBYTlVJXzFITWhUand4NTVMdWlBZF9KQ24yRm1zMUZ5RlJpbEFjU2FLWFRtM1BPRjM5MUhXYlFNUzQ1anlrV0Jwc3lHNDlMR29SSzk2bGpOcG1sYzJpRXc?oc=5) | Reuters | 2026-11-30T20:12+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Utah's measles outbreak cools amid national surge](https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3BTMm91dkg1d3p1RVNsQVlMTnZKRzZ6TDdVaFZ5dnhjdDBMSGF5WUdMMUZHQkdjY3N3UGFEUFVTcG1uNHNLV2VmUWNFOTZFcnlxVzZ1LUs1MGdzX3RIOWttLW1FZHhWbU9XaWh2U2QtZ09YRHQ0LXVhcjlRaERlRU1KcFFKYUM2cDRHTnVVbmdkZjh1NTh6WG1seC1ueFdzd1Fycw?oc=5) | Axios | 2026-11-30T19:36+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [UN peacekeepers patrol eastern Congo following surge in violence and Ebola outbreak](https://www.shorelinemedia.net/ludington_daily_news/videos/un-peacekeepers-patrol-eastern-congo-following-surge-in-violence-and-ebola-outbreak/video_dab8ede5-0eab-51a2-ab86-b60ece9fa4b5.html) | Shoreline Media Group | 2026-11-30T14:30+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Health clinic attacked as deaths top 6,000 in Congo’s Ebola outbreak](https://www.weau.com/video/2026/11/30/health-clinic-attacked-deaths-top-6000-congos-ebola-outbreak/) | WEAU | 2026-11-30T14:01+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Syria sustains urgent response to protect children from polio](https://www.unicef.org/syria/press-releases/syria-sustains-urgent-response-protect-children-polio) | Unicef | 2026-11-30T13:39+00:00 | Outbreaks and emerging infections
-  This effort builds on two emergency vaccination campaigns, conducted in October and November 2026, which reached 34 720 and 54 382 children respectively. To date, three cases of cVDPV1 have been confirmed in Syria, all among unvaccinated children aged 6–13 months in Al-Mayadin district, Deir ez-Zor Governorate. During the four-day campaign, funded by the Global Polio Eradication Initiative (GPEI), more than 550 vaccination teams will go from house to house to reach more than 334 000 children under five years of age to protect them from polio.
-- [Women are on the front lines of the Ebola outbreak in the Democratic Republic of the Congo](https://www.unwomen.org/en/news-stories/feature-story/2026/11/women-are-on-the-front-lines-of-the-ebola-outbreak-in-the-democratic-republic-of-the-congo) | UN Women | 2026-11-30T12:00+00:00 | Outbreaks and emerging infections
+- [Measles-related deaths in Pennsylvania rise to nine](https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWpZbHRDbEREckI4XzY3dDkwaEFsSjgyUmR1TWpyUHVKZDBvZnZWbnN2M0xuZGxFWE1aRzdXT3BOWlp5QUpUYy11VHowMzRaX3hLTW9iOTE0NW0tOHhmdkF2MUVoTWhrbzhYc1Vqc0FabmdjMVl3dFB4QkEzU3NQS3lVXzFxOFMxQzlIYlhTOG5YYVo1OUZ5a2F4aGtwbjQwdjNlcEZOU1VHYkxEY0s5SzZWeVFnMXZlTmRGSA?oc=5) | Reuters | 2026-11-23T20:48+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
+- [Serological evidence of pervasive pertussis susceptibility in Hunan Province, central China: A population-based cross-sectional study, march 2023.](https://pubmed.ncbi.nlm.nih.gov/43122987/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1080/21645515.2026.2768114
+  Journal/preprint server: Human vaccines & immunotherapeutics
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43122987/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43122987/
 - [Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.](https://pubmed.ncbi.nlm.nih.gov/43099781/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1080/19932820.2026.2768145
   Journal/preprint server: The Libyan journal of medicine
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43099781/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43099781/
+- [Barriers and facilitators to accessing antenatal care in times of health crises: Women's experiences from Mexico.](https://pubmed.ncbi.nlm.nih.gov/43121262/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1080/17441692.2026.2748155
+  Journal/preprint server: Global public health
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43121262/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43121262/
 
 ## Historical epi / weird epi corner
 - No dedicated historical or paleopathology items stood out today.
