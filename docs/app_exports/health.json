@@ -8,23 +8,22 @@
       "Guardian",
       "NBC News",
       "New York Times",
-      "Reuters",
-      "STAT"
+      "Reuters"
     ],
-    "metadata_only_count": 131,
+    "metadata_only_count": 190,
     "sources_cached": 0,
     "sources_failed": 0,
-    "sources_live": 151,
+    "sources_live": 212,
     "story_count_change": 6,
-    "wrapper_only_count": 5
+    "wrapper_only_count": 6
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 151,
+    "live": 212,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-03T21:34:06",
+  "generated_at": "2026-12-04T06:09:13",
   "source_failures": []
 }
