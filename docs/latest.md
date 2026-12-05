@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-05
-Generated at: 2026-12-05T04:39
+Generated at: 2026-12-05T12:57
 Search window: 7 day(s) ending 2026-12-05
 
 ## Executive scan
@@ -12,16 +12,10 @@ Search window: 7 day(s) ending 2026-12-05
 - [Timing of War Exposure and Infant Temperament: A Prospective Investigation of Prenatal and Postnatal Effects.](https://pubmed.ncbi.nlm.nih.gov/43128891/) (PubMed Infectious Disease Search; 2026-12-01T00:00; Major epidemiology studies; relevance 5/5)
 - [The impact of reference genome divergence on ancient DNA damage detection in metagenomic contexts.](https://pubmed.ncbi.nlm.nih.gov/43109899/) (PubMed Ancient Pathogen Genomics; 2026-11-30T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa; 2026-11-27T16:06+00:00; Outbreaks and emerging infections; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (196), Policy, surveillance, and public health infrastructure (11), Major epidemiology studies (5)
+- Category mix: Outbreaks and emerging infections (205), Policy, surveillance, and public health infrastructure (10), Major epidemiology studies (5)
+- Source health: 1 source(s) failed during collection: FDA Foodborne Outbreaks.
 
 ## Ongoing stories and what changed
-### Measles transmission and vaccination
-- Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News)
-- Newly tracked story cluster: 131 item(s) across 110 source(s).
-- Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
-- NBC News now includes deaths or fatal cases in the story frame.
-- cwibc.co.id now foregrounds vaccination or vaccine policy in the story.
-
 ### Polio and wastewater surveillance
 - Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa)
 - Newly tracked story cluster: 5 item(s) across 4 source(s).
@@ -29,15 +23,21 @@ Search window: 7 day(s) ending 2026-12-05
 - Outbreak News Today now foregrounds vaccination or vaccine policy in the story.
 - Nature now brings wastewater surveillance into the story.
 
+### Measles transmission and vaccination
+- Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News)
+- Newly tracked story cluster: 137 item(s) across 113 source(s).
+- Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
+- cwibc.co.id now foregrounds vaccination or vaccine policy in the story.
+
 ### Ebola virus disease
 - Lead item: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News)
-- Newly tracked story cluster: 54 item(s) across 49 source(s).
+- Newly tracked story cluster: 53 item(s) across 46 source(s).
 - Monitoring: Ebola disease: Multi-country outbreak 2026
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 16 item(s) across 12 source(s).
+- Newly tracked story cluster: 18 item(s) across 14 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - Outbreak News Today now includes deaths or fatal cases in the story frame.
 
@@ -50,23 +50,23 @@ Search window: 7 day(s) ending 2026-12-05
 
 ## Major topics
 ### Measles transmission and vaccination
-- Topic size: 131 item(s) across 110 source(s); 1 official/primary-source item(s).
+- Topic size: 137 item(s) across 113 source(s); 1 official/primary-source item(s).
 - Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News, Unknown)
 - Detailed note: Learn more about the Sunset process and provide feedback.
-- Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [U.S. measles cases near 7,000 as New York reports a second death](https://www.washingtonpost.com/health/2026/12/04/us-measles-cases-near-7000-new-york-reports-second-death/) (The Washington Post); [New York Reports Second Measles Death in Current Outbreak](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJBeEU5Z0FybE52MEJFTHRQWGdVV1dBZUNSQ2lqUWdvNGhwMGd5MEpXVVNjYk1vS296UEVuYzhkZG9qdFRncDFnNE5PYldOZkZRRUxicXBlRTRyM1hTd2JBWFl4OXZzYkgzZ09qbXB6YjIzTkFDYTVRY2lRalFodjJLOWNzbGM1bm9xaGhkNHRxTDBtc0Fja095YUlhU2Npd1Itc21xTUNkdlRy?oc=5) (Bloomberg); [Oregon Reports Record Measles Cases as Vaccination Rates Fall](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05T2tqcFl5WkpJNm1aekFrTzJyOEVXSnY3Z3htbEpWOXJXc0o1UzhkU0I2M2xDVTNLVVVwN0RvN1JQbzhIVzZWQVFBV0pDX0JDeWJ6RjFqY1ptRUJSRnFF?oc=5) (cwibc.co.id); [Disease Experts Propose National Criteria for What Counts as a Measles Death](https://news.google.com/rss/articles/CBMie0FVX3lxTE12cnBEdTduNllUYjFQZFY1NnI2dXF3MG1RS0s3VF9nMXdPVk5mV0FELTRRMFBFMnkzY2JCNTRzVVhfQUhFVWtzenR2bk4wVjExRHJTQ2JaanhPa3RxU2RsWDZFQmdOZUcxMjNZQUhxa1VldGpDRjMwQzNhbw?oc=5) (The New York Times)
+- Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [Indiana reports state’s first measles-related death amid ongoing outbreak](https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak) (The Guardian); [CDC issues long-awaited measles alert as outbreaks widen](https://www.washingtonpost.com/health/2026/12/05/cdc-issues-long-awaited-measles-alert-outbreaks-widen/) (The Washington Post); [Indiana confirms first measles death linked to ongoing outbreak](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxwOVNqUm5HdHB0SzZyVEIxN2k5WkliNlIxTHhhSWZfVE9zQTJYcmxCYWFkNTAxS2U3X25QU0taOENBOUZQbmtYTlZsX01iLTFSTlhSRVF0dG1jLVBjWUI5N25Nc1BnWUFSMC1GRWpMajMxYU5DVl9kb1hsQ2tzUm1FaU90UWdQVVdIaXBXbnA0cTFkT00zaWhqQlRramVGWUdOcWln?oc=5) (nwitimes.com); [U.S. measles cases near 7,000 as New York reports a second death](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemQwSVpzV28yZ0hfcjFpdkNHVDNkNXExNWcxQ1M5elBqUzdvci13UTJzNWVWeW9BQVhkUW44bFQ3M0Q4V1doa0tsemdUR0JCV1ZyUVdydThBbGNjcXFGS0V1RUxTMm5aX2NsTS11SV9COWN3bmMxU1JBU1dMc29wUElBQ0xFbnh1MnNrY29DSXZaQ1QxekNZTTl3VHVpZDlXeU5xSnpCR2xCQQ?oc=5) (The Washington Post)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Ebola virus disease
-- Topic size: 54 item(s) across 49 source(s); 1 official/primary-source item(s).
+- Topic size: 53 item(s) across 46 source(s); 1 official/primary-source item(s).
 - Lead item: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News, 2026-12-04T17:36+01:00)
 - Detailed note: Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
-- Evidence notes: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Ebola outbreak tops 12,500 cases as Africa CDC warns of continuing spread](https://freepresskashmir.news/2026/12/05/ebola-outbreak-tops-12500-cases-as-africa-cdc-warns-of-continuing-spread/) (Free Press Kashmir); [Uganda confirms Ebola outbreak after Congolese man dies in Kampala](https://eyeradio.org/uganda-confirms-ebola-outbreak-after-congolese-man-dies-in-kampala/) (Eye Radio); [Congo's Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread](https://blavity.com/health/congo-ebola-outbreak-cases-exceed-12000) (Blavity News); [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) (Eye Radio)
+- Evidence notes: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Ebola outbreak tops 12,500 cases as Africa CDC warns of continuing spread](https://freepresskashmir.news/2026/12/05/ebola-outbreak-tops-12500-cases-as-africa-cdc-warns-of-continuing-spread/) (Free Press Kashmir); [Ebola outbreak tops 12,500 cases as response sees mixed progress - Africa CDC](https://eastleighvoice.co.ke/regional/431763/ebola-outbreak-tops-12500-cases-as-response-sees-mixed-progress-africa-cdc?amp\=1) (The Eastleigh Voice); [Uganda confirms Ebola outbreak after Congolese man dies in Kampala](https://eyeradio.org/uganda-confirms-ebola-outbreak-after-congolese-man-dies-in-kampala/) (Eye Radio); [Congo's Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread](https://blavity.com/health/congo-ebola-outbreak-cases-exceed-12000) (Blavity News)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 16 item(s) across 12 source(s); 1 official/primary-source item(s).
+- Topic size: 18 item(s) across 14 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: According to CHO data, the city recorded 1,045 cases and 10 fatalities as of November 21. To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Following a 78% year-over-year surge in dengue cases, the Iloilo City Health Office (CHO) is urging residents to seek medical attention immediately if they develop a fever or other symptoms.
 - Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) (CIDRAP); [Researchers estimate 34-fold rise in global dengue cases in past 35 years](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWNRWG1CTEhJekVfaGxQOXQtU1VUNndNNFdOQTNHU0pMYjhxemVwNDJLU1ZZTUhEcGNUdnM3UmpUMXgyUDFIczduTUJuaHRXV291Vjk0eVFLMTlNbUNvZVdzTUpQQWxYbEdWd0tuR2JleThFR3hsRWduSFMzcFRNYTlWWFpNTTI2MkJYV2FzYTJTc0xJb1VtSjlxRnZWTjNtbEg4?oc=5) (CIDRAP); [Philippines: Dengue cases rise in Iloilo City and Negros Occidental](https://outbreaknewstoday.substack.com/p/philippines-dengue-cases-rise-in) (Outbreak News Today); [India's Dengue Burden Was World's Highest In 2023; Recorded 30,800 Deaths: Lancet Study](https://www.ndtvprofit.com/india/indias-dengue-burden-was-worlds-highest-in-2023-recorded-30-800-deaths-lancet-study-12418900) (NDTV Profit)
@@ -81,20 +81,20 @@ Search window: 7 day(s) ending 2026-12-05
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
+### Miscellaneous signals
+- Topic size: 4 item(s) across 4 source(s); 2 official/primary-source item(s).
+- Lead item: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa, 2026-11-25T15:02+00:00)
+- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
+- Evidence notes: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa); [Honeymoon Turns Into Nightmare After Ebola Travel Rules Strand Couple in Africa for Days](https://news.ssbcrack.com/honeymoon-turns-into-nightmare-after-ebola-travel-rules-strand-couple-in-africa-for-days/) (SSBCrack); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama); [Economic burden and associated factors of laboratory‑confirmed influenza stratified by severity in Chongqing, China: A hospital‑based observational study.](https://pubmed.ncbi.nlm.nih.gov/43132654/) (PubMed Infectious Disease Search)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: These notes are limited to source text collected in this run.
+
 ### Historical epidemiology and ancient pathogens
 - Topic size: 4 item(s) across 3 source(s); 4 official/primary-source item(s).
 - Lead item: [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/) (PubMed Historical Epidemiology, 2026-12-03T00:00)
 - Detailed note: Fecal BCAAs were associated with gut microbial diversity and composition, along with 43 microbial species, including Akkermansia muciniphila , Methanobrevibacter smithii and Lachnospiraceae, and were inversely associated with skeletal muscle index (β ≈ -0.04; p = 0.006-0.011). Circulating BCAAs were dynamic postprandially, moderately heritable (h 2 = 0.23-0.52) and associated with the triglyceride-glucose index...
 - Evidence notes: [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/) (PubMed Historical Epidemiology); [The impact of reference genome divergence on ancient DNA damage detection in metagenomic contexts.](https://pubmed.ncbi.nlm.nih.gov/43109899/) (PubMed Ancient Pathogen Genomics); [A missense mutation in LTBP2 remodels extracellular matrix to augment BMP2 bioavailability and drive skeletal overgrowth.](https://pubmed.ncbi.nlm.nih.gov/43123608/) (PubMed Infectious Disease Search); [Circulating, fecal and intramuscular branched-chain amino acids show distinct associations with host genetics, skeletal muscle mass, and the gut microbiome.](https://pubmed.ncbi.nlm.nih.gov/43120668/) (PubMed Infectious Disease Search)
 - Why this topic matters now: It may shape how new evidence is framed before broader consensus forms. It also has value for historical epidemiology and blog-idea generation.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
-
-### Miscellaneous signals
-- Topic size: 3 item(s) across 3 source(s); 2 official/primary-source item(s).
-- Lead item: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa, 2026-11-25T15:02+00:00)
-- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama); [Economic burden and associated factors of laboratory‑confirmed influenza stratified by severity in Chongqing, China: A hospital‑based observational study.](https://pubmed.ncbi.nlm.nih.gov/43132654/) (PubMed Infectious Disease Search)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
 
@@ -439,12 +439,22 @@ Search window: 7 day(s) ending 2026-12-05
 ## Other notable readings
 - [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) | Texas Department of State Health Services News | Unknown | Policy, surveillance, and public health infrastructure
   Learn more about the Sunset process and provide feedback. Limited detail was available from feed metadata alone.
+- [Indiana reports state’s first measles-related death amid ongoing outbreak](https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak) | The Guardian | 2026-12-05T18:58+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [CDC issues long-awaited measles alert as outbreaks widen](https://www.washingtonpost.com/health/2026/12/05/cdc-issues-long-awaited-measles-alert-outbreaks-widen/) | The Washington Post | 2026-12-05T15:46+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Honeymoon Turns Into Nightmare After Ebola Travel Rules Strand Couple in Africa for Days](https://news.ssbcrack.com/honeymoon-turns-into-nightmare-after-ebola-travel-rules-strand-couple-in-africa-for-days/) | SSBCrack | 2026-12-05T15:09+00:00 | Outbreaks and emerging infections
+  The CDC first issued the orders on May 18 and has renewed them in 30-day increments. citizens who have been in Uganda, South Sudan or the Democratic Republic of the Congo during the previous 21 days are barred from entering the United States. A further 30-day order was issued Nov.
 - [Ebola outbreak tops 12,500 cases as Africa CDC warns of continuing spread](https://freepresskashmir.news/2026/12/05/ebola-outbreak-tops-12500-cases-as-africa-cdc-warns-of-continuing-spread/) | Free Press Kashmir | 2026-12-05T09:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [U.S. measles cases near 7,000 as New York reports a second death](https://www.washingtonpost.com/health/2026/12/04/us-measles-cases-near-7000-new-york-reports-second-death/) | The Washington Post | 2026-12-05T05:45+00:00 | Outbreaks and emerging infections
+- [Ebola outbreak tops 12,500 cases as response sees mixed progress - Africa CDC](https://eastleighvoice.co.ke/regional/431763/ebola-outbreak-tops-12500-cases-as-response-sees-mixed-progress-africa-cdc?amp\=1) | The Eastleigh Voice | 2026-12-05T04:10+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India](https://researchmatters.in/news/el-ninos-shadow-may-have-fed-a-2024-malaria-surge-in-two-low-risk-districts-of-northeast-india) | Research Matters | 2026-12-05T01:00+00:00 | Outbreaks and emerging infections
   In 2024, unlike other years, malaria cases shot up, with API values of 4.5 in Alipurduar and 35.9 in Kokrajhar. English Show stories in English हिंदी मराठी ಕನ್ನಡ தமிழ் తెలుగు অসমীয়া Reported malaria cases jumped more than 14-fold in Alipurduar and more than 14-fold in Kokrajhar in 2024. Malaria infection rates are falling in India, with the annual parasite incidence (API), the number of cases in 1000 people, below 1 since 2012.
+- [Indiana confirms first measles death linked to ongoing outbreak](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxwOVNqUm5HdHB0SzZyVEIxN2k5WkliNlIxTHhhSWZfVE9zQTJYcmxCYWFkNTAxS2U3X25QU0taOENBOUZQbmtYTlZsX01iLTFSTlhSRVF0dG1jLVBjWUI5N25Nc1BnWUFSMC1GRWpMajMxYU5DVl9kb1hsQ2tzUm1FaU90UWdQVVdIaXBXbnA0cTFkT00zaWhqQlRramVGWUdOcWln?oc=5) | nwitimes.com | 2026-12-04T23:55+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [U.S. measles cases near 7,000 as New York reports a second death](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemQwSVpzV28yZ0hfcjFpdkNHVDNkNXExNWcxQ1M5elBqUzdvci13UTJzNWVWeW9BQVhkUW44bFQ3M0Q4V1doa0tsemdUR0JCV1ZyUVdydThBbGNjcXFGS0V1RUxTMm5aX2NsTS11SV9COWN3bmMxU1JBU1dMc29wUElBQ0xFbnh1MnNrY29DSXZaQ1QxekNZTTl3VHVpZDlXeU5xSnpCR2xCQQ?oc=5) | The Washington Post | 2026-12-04T22:31+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Pakistan Confirms 12th Polio Case of 2026 Ahead of Final National Vaccination Drive](https://outbreaknewstoday.substack.com/p/pakistan-confirms-12th-polio-case) | Outbreak News Today | 2026-12-04T21:28+00:00 | Outbreaks and emerging infections
   Of the 12 cases confirmed nationwide in 2026: Khyber Pakhtunkhwa (10 cases): Four in Bannu, four in Khyber, one in Karak, and one in North Waziristan. Subscribe to Outbreak News TV on YouTube 2026 Case Breakdown While overall wild poliovirus transmission in Pakistan has declined since 2025, intense transmission persists in southern KP—particularly within the Bannu Division. This marks the fourth case reported in Bannu this year, an area where security-related access challenges have prevented some children from receiving the oral polio vaccine (OPV).
 - [New York Reports Second Measles Death in Current Outbreak](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJBeEU5Z0FybE52MEJFTHRQWGdVV1dBZUNSQ2lqUWdvNGhwMGd5MEpXVVNjYk1vS296UEVuYzhkZG9qdFRncDFnNE5PYldOZkZRRUxicXBlRTRyM1hTd2JBWFl4OXZzYkgzZ09qbXB6YjIzTkFDYTVRY2lRalFodjJLOWNzbGM1bm9xaGhkNHRxTDBtc0Fja095YUlhU2Npd1Itc21xTUNkdlRy?oc=5) | Bloomberg | 2026-12-04T18:20+00:00 | Outbreaks and emerging infections
@@ -466,16 +476,6 @@ Search window: 7 day(s) ending 2026-12-05
 - [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) | CIDRAP | 2026-12-03T18:17+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Disease Experts Propose National Criteria for What Counts as a Measles Death](https://news.google.com/rss/articles/CBMie0FVX3lxTE12cnBEdTduNllUYjFQZFY1NnI2dXF3MG1RS0s3VF9nMXdPVk5mV0FELTRRMFBFMnkzY2JCNTRzVVhfQUhFVWtzenR2bk4wVjExRHJTQ2JaanhPa3RxU2RsWDZFQmdOZUcxMjNZQUhxa1VldGpDRjMwQzNhbw?oc=5) | The New York Times | 2026-12-03T16:22+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Health officials redefine what counts as a measles death as cases mount](https://news.google.com/rss/articles/CBMiswFBVV95cUxNY1Rwd1M2SXpteU9oVnVzNkVidjEwMGQxQXBlUXdxcFhlVVpVX3JILWJJWjM0U2tNVlpfVVJST1VnZzVvMS16MzdaU0pnZWVVREJ0TWJHaE9xWktDM24xZUMzWmk2cThWQXJwc0QwNHc1eFRud0x4SG5uYy0yNVo2SGJvbml1VVgtOVQ2OFp6MXdUN2x0bzc1dkIzYmJlOGdFQnUzeGwtYXA1eFpZWGk2TkJFdw?oc=5) | The Washington Post | 2026-12-03T10:01+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/ebola-outbreak-risks-becoming-deadliest-record-irc-warns/story?id\=133305446) | ABC News - Breaking News, Latest News and Videos | 2026-12-03T04:46+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [CDC extends green card entry rule amid Ebola outbreak till May 2027](https://inshorts.com/en/news/cdc-extends-green-card-entry-rule-amid-ebola-outbreak-till-may-2027-1796269486409) | Inshorts | 2026-12-03T03:44+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says](https://sightmagazine.com.au/news/aid-cuts-neglected-infrastructure-worsened-congo-ebola-outbreak-oxfam-says/) | Sight Magazine | 2026-12-03T03:37+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [How many Americans have died of measles? CDC and states disagree on the toll](https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5) | NBC News | 2026-12-02T22:56+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
