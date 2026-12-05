@@ -8,22 +8,23 @@
       "CIDRAP",
       "Guardian",
       "NBC News",
+      "New York Times",
       "Reuters"
     ],
-    "metadata_only_count": 193,
+    "metadata_only_count": 198,
     "sources_cached": 0,
     "sources_failed": 0,
-    "sources_live": 215,
+    "sources_live": 218,
     "story_count_change": 6,
     "wrapper_only_count": 6
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 215,
+    "live": 218,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-04T19:38:32",
+  "generated_at": "2026-12-05T04:39:25",
   "source_failures": []
 }
