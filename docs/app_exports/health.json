@@ -1,19 +1,17 @@
 {
-  "degraded": true,
+  "degraded": false,
   "editor_summary": {
     "major_publisher_families_seen": [
       "ABC News",
-      "Associated Press",
       "CBS News",
       "CIDRAP",
       "Guardian",
       "NBC News",
-      "Reuters",
-      "STAT"
+      "Reuters"
     ],
-    "metadata_only_count": 183,
+    "metadata_only_count": 181,
     "sources_cached": 0,
-    "sources_failed": 1,
+    "sources_failed": 0,
     "sources_live": 204,
     "story_count_change": 6,
     "wrapper_only_count": 8
@@ -25,13 +23,6 @@
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-06T11:16:50",
-  "source_failures": [
-    {
-      "error": "403 Client Error: Forbidden for url: https://r.jina.ai/http://https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks",
-      "required": true,
-      "source": "FDA Foodborne Outbreaks",
-      "source_type": "html_list"
-    }
-  ]
+  "generated_at": "2026-12-06T17:32:39",
+  "source_failures": []
 }

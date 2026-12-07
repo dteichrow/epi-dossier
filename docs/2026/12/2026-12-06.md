@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-06
-Generated at: 2026-12-06T11:16
+Generated at: 2026-12-06T17:32
 Search window: 7 day(s) ending 2026-12-06
 
 ## Executive scan
@@ -12,10 +12,16 @@ Search window: 7 day(s) ending 2026-12-06
 - [Timing of War Exposure and Infant Temperament: A Prospective Investigation of Prenatal and Postnatal Effects.](https://pubmed.ncbi.nlm.nih.gov/43128891/) (PubMed Infectious Disease Search; 2026-12-01T00:00; Major epidemiology studies; relevance 5/5)
 - [The impact of reference genome divergence on ancient DNA damage detection in metagenomic contexts.](https://pubmed.ncbi.nlm.nih.gov/43109899/) (PubMed Ancient Pathogen Genomics; 2026-11-30T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa; 2026-11-27T16:06+00:00; Outbreaks and emerging infections; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (183), Policy, surveillance, and public health infrastructure (10), Major epidemiology studies (5)
-- Source health: 1 source(s) failed during collection: FDA Foodborne Outbreaks.
+- Category mix: Outbreaks and emerging infections (184), Policy, surveillance, and public health infrastructure (9), Major epidemiology studies (5)
 
 ## Ongoing stories and what changed
+### Ebola virus disease
+- Lead item: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News)
+- Newly tracked story cluster: 49 item(s) across 40 source(s).
+- Monitoring: Ebola disease: Multi-country outbreak 2026
+- DNE Africa now includes deaths or fatal cases in the story frame.
+- SMH.com.au now includes quarantine language.
+
 ### Polio and wastewater surveillance
 - Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa)
 - Newly tracked story cluster: 7 item(s) across 5 source(s).
@@ -25,19 +31,13 @@ Search window: 7 day(s) ending 2026-12-06
 
 ### Measles transmission and vaccination
 - Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News)
-- Newly tracked story cluster: 127 item(s) across 102 source(s).
+- Newly tracked story cluster: 124 item(s) across 100 source(s).
 - Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
-### Ebola virus disease
-- Lead item: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News)
-- Newly tracked story cluster: 46 item(s) across 40 source(s).
-- Monitoring: Ebola disease: Multi-country outbreak 2026
-- DNE Africa now includes deaths or fatal cases in the story frame.
-
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 9 item(s) across 7 source(s).
+- Newly tracked story cluster: 10 item(s) across 8 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The CSR Journal now includes deaths or fatal cases in the story frame.
 
@@ -50,7 +50,7 @@ Search window: 7 day(s) ending 2026-12-06
 
 ## Major topics
 ### Measles transmission and vaccination
-- Topic size: 127 item(s) across 102 source(s); 1 official/primary-source item(s).
+- Topic size: 124 item(s) across 100 source(s); 1 official/primary-source item(s).
 - Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News, Unknown)
 - Detailed note: Learn more about the Sunset process and provide feedback.
 - Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [RFK Jr.'s rhetoric and the expanding measles outbreak](https://www.cbsnews.com/news/rfk-jr-s-rhetoric-and-the-expanding-measles-outbreak/) (CBS News); [Indiana reports state’s first measles-related death amid ongoing outbreak](https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak) (The Guardian); [Pennsylvania surpasses 900 measles cases with 13 new confirmed infections: Officials - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/pennsylvania-surpasses-900-measles-cases-13-new-confirmed/story?id\=136818575) (ABC News - Breaking News, Latest News and Videos); [CDC issues long-awaited measles alert as outbreaks widen](https://www.washingtonpost.com/health/2026/12/05/cdc-issues-long-awaited-measles-alert-outbreaks-widen/) (The Washington Post)
@@ -58,18 +58,18 @@ Search window: 7 day(s) ending 2026-12-06
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Ebola virus disease
-- Topic size: 46 item(s) across 40 source(s); 1 official/primary-source item(s).
+- Topic size: 49 item(s) across 40 source(s); 1 official/primary-source item(s).
 - Lead item: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News, 2026-12-04T17:36+01:00)
-- Detailed note: Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
-- Evidence notes: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Ebola Outbreak in DR Congo Claims More Than 6,200 Lives as China, US Step Up Response](https://africa.dailynewsegypt.com/ebola-outbreak-in-dr-congo-claims-more-than-6200-lives-as-china-us-step-up-response/) (DNE Africa); [Violence in DR Congo is worsening Ebola outbreak, warns WHO chief](https://www.aol.com/articles/violence-dr-congo-worsening-ebola-141023000.html) (AOL.com); [Congo Ebola outbreak: WHO warns 6,000 deaths may rise](https://africa.dailynewsegypt.com/congo-ebola-outbreak-violence-who/) (DNE Africa); [WHO chief: Escalating violence in Congo could make Ebola outbreak almost impossible to contain](https://www.zaobao.com.sg/en/news/world/who-chief-escalating-violence-congo-could-make-ebola-outbreak-almost-impossible-contain) (联合早报)
+- Detailed note: Politics Health Two Ebola supply workers killed in DR Congo attack, WHO chief says By DNE Africa 4 Min Read Business Tunisia finance bill 2027 wins final parliamentary approval By DNE Africa December 6, 2026 Politics Nigeria’s Plateau attacks kill 80 as observers question vote By DNE Africa December 6, 2026 Business Business Ghana minimum guaranteed prices for farmers coming, Mahama says President Mahama says...
+- Evidence notes: [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Ebola Outbreak in DR Congo Claims More Than 6,200 Lives as China, US Step Up Response](https://africa.dailynewsegypt.com/ebola-outbreak-in-dr-congo-claims-more-than-6200-lives-as-china-us-step-up-response/) (DNE Africa); [NSW man to be quarantined after possibly contracting Ebola while working in Congo](https://www.smh.com.au/national/nsw/nsw-resident-to-be-quarantined-after-possibly-contracting-ebola-while-in-congo-20261207-p61k9o.html) (SMH.com.au); [Congo Ebola outbreak: WHO warns 6,000 deaths may rise](https://africa.dailynewsegypt.com/congo-ebola-outbreak-violence-who/) (DNE Africa); [Violence in DR Congo is worsening Ebola outbreak, warns WHO chief](https://www.yahoo.com/news/world/articles/violence-dr-congo-worsening-ebola-141023067.html) (Yahoo)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 9 item(s) across 7 source(s); 1 official/primary-source item(s).
+- Topic size: 10 item(s) across 8 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) (CIDRAP); [Researchers estimate 34-fold rise in global dengue cases in past 35 years](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWNRWG1CTEhJekVfaGxQOXQtU1VUNndNNFdOQTNHU0pMYjhxemVwNDJLU1ZZTUhEcGNUdnM3UmpUMXgyUDFIczduTUJuaHRXV291Vjk0eVFLMTlNbUNvZVdzTUpQQWxYbEdWd0tuR2JleThFR3hsRWduSFMzcFRNYTlWWFpNTTI2MkJYV2FzYTJTc0xJb1VtSjlxRnZWTjNtbEg4?oc=5) (CIDRAP); [India's Dengue Burden Was World's Highest In 2023; Recorded 30,800 Deaths: Lancet Study](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ25fU2YzNGc3R1kxMW1fQzJIQTdBUVh3VUVLbGlGdDZaQTV3SXVmSGh0M0J0NHE2R2dud09sUGQxZEt0elRUaGZPVTNadV85VFA4X1JPbXJ1NXR4alhUNXFiMk55S2kzbzZ0WDdpVW5fWlgtNTBmdDRIaXhwNXY2VFFIeUVMX2JicHVmYjljdlU4djM0NHctUk5BVEQ3QkU5QUF4SllTZ19PN1RSbHRndnNPZWx6emU1MWZyMjZoOFdEOUk?oc=5) (NDTV Profit); [Lancet Study Estimates 30,800 Dengue Deaths in India in 2023](https://news.google.com/rss/articles/CBMinwJBVV95cUxNVmRaTGNvWEhuU0xiQ1hXR2RqRkRjUDVMa1M1MmhuSDRtZnBvRm1FelBlb2lUb05nVXRCWWtiM2J3aDJkQTN2TkZTa0lJc2JMNm14SGQ2MTczREZISlU2QTYxS3Bjd001czFlaXgwWmREUkRwcUpadllDbzgtVzhtRDU2RTY4OWctMWZTd0NxUkFFRGtod3U2Z1Zrd2FZeVFnN0JlZURqNGVuZUVjYV9IWFltc0RKMVlna0pwVXl6Vk1lMThaMlRabFFRSTdTTHVCV0NONWM0SnVCd0lSaFhuN2gwcWNRckxTYVNqWUZaR21XR3dhRDluUE9sU21hZUdIQXhpd2RpMFdPZkdyUHZFcldPSnFLRVk2WUJUZ2lYNA?oc=5) (The CSR Journal)
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) (CIDRAP); [Researchers estimate 34-fold rise in global dengue cases in past 35 years](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWNRWG1CTEhJekVfaGxQOXQtU1VUNndNNFdOQTNHU0pMYjhxemVwNDJLU1ZZTUhEcGNUdnM3UmpUMXgyUDFIczduTUJuaHRXV291Vjk0eVFLMTlNbUNvZVdzTUpQQWxYbEdWd0tuR2JleThFR3hsRWduSFMzcFRNYTlWWFpNTTI2MkJYV2FzYTJTc0xJb1VtSjlxRnZWTjNtbEg4?oc=5) (CIDRAP); [India's Dengue Burden Was World's Highest In 2023; Recorded 30,800 Deaths: Lancet Study](https://www.ndtvprofit.com/india/indias-dengue-burden-was-worlds-highest-in-2023-recorded-30-800-deaths-lancet-study-12418900) (NDTV Profit); [Lancet Study Estimates 30,800 Dengue Deaths in India in 2023](https://news.google.com/rss/articles/CBMinwJBVV95cUxNVmRaTGNvWEhuU0xiQ1hXR2RqRkRjUDVMa1M1MmhuSDRtZnBvRm1FelBlb2lUb05nVXRCWWtiM2J3aDJkQTN2TkZTa0lJc2JMNm14SGQ2MTczREZISlU2QTYxS3Bjd001czFlaXgwWmREUkRwcUpadllDbzgtVzhtRDU2RTY4OWctMWZTd0NxUkFFRGtod3U2Z1Zrd2FZeVFnN0JlZURqNGVuZUVjYV9IWFltc0RKMVlna0pwVXl6Vk1lMThaMlRabFFRSTdTTHVCV0NONWM0SnVCd0lSaFhuN2gwcWNRckxTYVNqWUZaR21XR3dhRDluUE9sU21hZUdIQXhpd2RpMFdPZkdyUHZFcldPSnFLRVk2WUJUZ2lYNA?oc=5) (The CSR Journal)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -82,12 +82,12 @@ Search window: 7 day(s) ending 2026-12-06
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Miscellaneous signals
-- Topic size: 4 item(s) across 4 source(s); 2 official/primary-source item(s).
+- Topic size: 4 item(s) across 4 source(s); 1 official/primary-source item(s).
 - Lead item: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa, 2026-11-25T15:02+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa); [Ebola relief supply workers killed in Congo armed attack, WHO chief says](https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/) (STAT); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama); [Economic burden and associated factors of laboratory‑confirmed influenza stratified by severity in Chongqing, China: A hospital‑based observational study.](https://pubmed.ncbi.nlm.nih.gov/43132654/) (PubMed Infectious Disease Search)
+- Evidence notes: [WHO Namibia Biennial Report 2024-2025](https://www.afro.who.int/countries/namibia/publication/who-namibia-biennial-report-2024-2025) (WHO Regional Office for Africa); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama); [Iran’s influenza outbreak could be deadlier this winter as US siege bites](https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites) (Al Jazeera); [Norovirus in South Korea](https://outbreaknewstoday.substack.com/p/norovirus-in-south-korea) (Outbreak News Today)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Historical epidemiology and ancient pathogens
 - Topic size: 4 item(s) across 3 source(s); 4 official/primary-source item(s).
@@ -439,23 +439,23 @@ Search window: 7 day(s) ending 2026-12-06
 ## Other notable readings
 - [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) | Texas Department of State Health Services News | Unknown | Policy, surveillance, and public health infrastructure
   Learn more about the Sunset process and provide feedback. Limited detail was available from feed metadata alone.
-- [Ebola relief supply workers killed in Congo armed attack, WHO chief says](https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/) | STAT | 2026-12-06T18:50+00:00 | Outbreaks and emerging infections
+- [Ebola Outbreak in DR Congo Claims More Than 6,200 Lives as China, US Step Up Response](https://africa.dailynewsegypt.com/ebola-outbreak-in-dr-congo-claims-more-than-6200-lives-as-china-us-step-up-response/) | DNE Africa | 2026-12-06T23:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola Outbreak in DR Congo Claims More Than 6,200 Lives as China, US Step Up Response](https://africa.dailynewsegypt.com/ebola-outbreak-in-dr-congo-claims-more-than-6200-lives-as-china-us-step-up-response/) | DNE Africa | 2026-12-06T18:40+00:00 | Outbreaks and emerging infections
+- [NSW man to be quarantined after possibly contracting Ebola while working in Congo](https://www.smh.com.au/national/nsw/nsw-resident-to-be-quarantined-after-possibly-contracting-ebola-while-in-congo-20261207-p61k9o.html) | SMH.com.au | 2026-12-06T20:03+00:00 | Outbreaks and emerging infections
+  Updated December 7, 2026 — 9:26am , first published 7:03am You have reached your maximum number of saved items. 3 more will become available on the 1st of every month. A NSW man will be tested for Ebola after showing symptoms of the deadly disease after returning from a work trip to the Democratic Republic of Congo, where a major outbreak continues to spread .
+- [Congo Ebola outbreak: WHO warns 6,000 deaths may rise](https://africa.dailynewsegypt.com/congo-ebola-outbreak-violence-who/) | DNE Africa | 2026-12-06T18:40+00:00 | Outbreaks and emerging infections
+  Politics Health Two Ebola supply workers killed in DR Congo attack, WHO chief says By DNE Africa 4 Min Read Business Tunisia finance bill 2027 wins final parliamentary approval By DNE Africa December 6, 2026 Politics Nigeria’s Plateau attacks kill 80 as observers question vote By DNE Africa December 6, 2026 Business Business Ghana minimum guaranteed prices for farmers coming, Mahama says President Mahama says Ghana will set minimum guaranteed prices and change the… By DNE Africa 4 Min Read Business AfCFTA explained: how far Africa’s free trade area has come Business Dangote Group plans new investments in Egypt after Sisi talks Business Ghana illegal mining: Accra asks China for help as arrests rise Business Africa Energy Bank’s $5bn is modest against $200bn need, study says President Mahama says Ghana will set minimum guaranteed prices and change the… The head of the World Health Organization (WHO) warned on Sunday that escalating armed violence could make the Congo Ebola outbreak “almost impossible” to contain, saying fighting is speeding transmission as the death toll passes 6,000. He said the surge in fighting “greatly disrupts the Ebola response in Ituri, Haut-Uele and North Kivu”, the epicentre where more than 95% of new cases are reported. Tedros Adhanom Ghebreyesus said on X that the intensifying conflict, violence against civilians and targeted attacks on health workers “threaten to push this unprecedented outbreak out of control”, according to RFI , which cited AFP.
+- [RFK Jr.'s rhetoric and the expanding measles outbreak](https://www.cbsnews.com/news/rfk-jr-s-rhetoric-and-the-expanding-measles-outbreak/) | CBS News | 2026-12-06T15:25+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [RFK Jr.'s rhetoric and the expanding measles outbreak](https://www.cbsnews.com/news/rfk-jr-s-rhetoric-and-the-expanding-measles-outbreak/) | CBS News | 2026-12-06T18:36+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Bangladesh maintains vigilance over mpox, says no airport alert issued](https://www.aa.com.tr/en/asia-pacific/bangladesh-maintains-vigilance-over-mpox-says-no-airport-alert-issued/4149556) | Anadolu Ajansı | 2026-12-06T17:40+00:00 | Outbreaks and emerging infections
-  Bangladesh's Health Ministry said Sunday that no health alert had been issued at airports after it confirmed the first mpox case in a 50-year-old expat returnee. Sakhawat Hossain told reporters in the capital Dhaka that “alerts have been issued at all ports in the country, including airports.” One case has been detected in the country, and two individuals who came into contact with the patient have been placed in isolation, according to the minister. On Friday, Kazi Ahmed Zaki, Director of the Institute of Epidemiology, Disease Control and Research (IEDCR), told Anadolu that initial tests and symptoms confirmed an mpox infection.
-- [Violence in DR Congo is worsening Ebola outbreak, warns WHO chief](https://www.aol.com/articles/violence-dr-congo-worsening-ebola-141023000.html) | AOL.com | 2026-12-06T14:10+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Cholera fears grow in Yemen displacement camps as aid groups run short of funds](https://www.rfi.fr/en/international/20261206-cholera-fears-grow-in-yemen-displacement-camps-as-aid-groups-run-short-of-funds) | RFI | 2026-12-06T13:48+00:00 | Outbreaks and emerging infections
-  Cases have been reported in three camps where the Norwegian Refugee Council works in Amran province, its secretary-general Jan Egeland told RFI. More than 20 million people are estimated to need emergency aid, as fighting intensifies and prices spiral. News Science & Technology Business Culture Sports Environment en Français English Español Português Português do Brasil Hausa Kiswahili Mandenkan Fulfulde România Русский Українською Tiếng Việt ភាសាខ្មែរ 华语 華語 Հայերեն فارسی News Science & Technology Business Culture Sports Environment Cholera is spreading through camps for displaced people in northern Yemen, where United States and European funding cuts and sanctions on Houthi rebels – who control much of the region – have forced multiple aid groups to pull out.
-- [Congo Ebola outbreak: WHO warns 6,000 deaths may rise](https://africa.dailynewsegypt.com/congo-ebola-outbreak-violence-who/) | DNE Africa | 2026-12-06T13:20+00:00 | Outbreaks and emerging infections
+- [Bangladesh issues port alerts after first mpox case confirmed](https://www.trtworld.com/article/4f797e94f01e) | TRT World | 2026-12-06T14:55+00:00 | Outbreaks and emerging infections
+  Between January 1, 2022, and July 31, 2026, 145 countries and territories reported 190,683 confirmed mpox cases and 529 deaths, according to the WHO. About two-thirds of reported cases were in the WHO’s African Region. Bangladesh has issued health alerts at all ports, including airports, after confirming its first mpox case in a 50-year-old man who returned from Saudi Arabia.
+- [Violence in DR Congo is worsening Ebola outbreak, warns WHO chief](https://www.yahoo.com/news/world/articles/violence-dr-congo-worsening-ebola-141023067.html) | Yahoo | 2026-12-06T14:10+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [WHO chief: Escalating violence in Congo could make Ebola outbreak almost impossible to contain](https://www.zaobao.com.sg/en/news/world/who-chief-escalating-violence-congo-could-make-ebola-outbreak-almost-impossible-contain) | 联合早报 | 2026-12-06T13:14+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [The psychologists helping Congo’s Ebola patients survive isolation](https://www.spokesman.com/stories/2026/dec/06/the-psychologists-helping-congos-ebola-patients-su/) | The Spokesman-Review | 2026-12-06T10:00+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [The 17th Ebola virus disease outbreak continues to rage in the Democratic Republic of Congo](https://outbreaknewstoday.substack.com/p/the-17th-ebola-virus-disease-outbreak) | Outbreak News Today | 2026-12-05T23:15+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak: Over 12,500 cases, 6,100 deaths in Africa.](https://www.vietnam.vn/en/dich-ebola-hon-12-500-ca-mac-6-100-nguoi-khong-qua-khoi-o-chau-phi) | Vietnam.vn | 2026-12-05T20:11+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -469,13 +469,13 @@ Search window: 7 day(s) ending 2026-12-06
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak tops 12,500 cases as response sees mixed progress - Africa CDC](https://eastleighvoice.co.ke/regional/431763/ebola-outbreak-tops-12500-cases-as-response-sees-mixed-progress-africa-cdc) | The Eastleigh Voice | 2026-12-05T04:10+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [El Niño's shadow may have fed a 2024 malaria surge in two low-risk districts of northeast India](https://researchmatters.in/news/el-ninos-shadow-may-have-fed-a-2024-malaria-surge-in-two-low-risk-districts-of-northeast-india) | Research Matters | 2026-12-05T01:00+00:00 | Outbreaks and emerging infections
-  In 2024, unlike other years, malaria cases shot up, with API values of 4.5 in Alipurduar and 35.9 in Kokrajhar. English Show stories in English हिंदी मराठी ಕನ್ನಡ தமிழ் తెలుగు অসমীয়া Reported malaria cases jumped more than 14-fold in Alipurduar and more than 14-fold in Kokrajhar in 2024. Malaria infection rates are falling in India, with the annual parasite incidence (API), the number of cases in 1000 people, below 1 since 2012.
 - [Indiana confirms first measles death linked to ongoing outbreak](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmxwOVNqUm5HdHB0SzZyVEIxN2k5WkliNlIxTHhhSWZfVE9zQTJYcmxCYWFkNTAxS2U3X25QU0taOENBOUZQbmtYTlZsX01iLTFSTlhSRVF0dG1jLVBjWUI5N25Nc1BnWUFSMC1GRWpMajMxYU5DVl9kb1hsQ2tzUm1FaU90UWdQVVdIaXBXbnA0cTFkT00zaWhqQlRramVGWUdOcWln?oc=5) | nwitimes.com | 2026-12-04T23:55+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [U.S. measles cases near 7,000 as New York reports a second death](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemQwSVpzV28yZ0hfcjFpdkNHVDNkNXExNWcxQ1M5elBqUzdvci13UTJzNWVWeW9BQVhkUW44bFQ3M0Q4V1doa0tsemdUR0JCV1ZyUVdydThBbGNjcXFGS0V1RUxTMm5aX2NsTS11SV9COWN3bmMxU1JBU1dMc29wUElBQ0xFbnh1MnNrY29DSXZaQ1QxekNZTTl3VHVpZDlXeU5xSnpCR2xCQQ?oc=5) | The Washington Post | 2026-12-04T22:31+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijAFBVV95cUxObTZTMTlEMjQyUkJWcjI5NzMxOVRURnljT01fc055bjY1R0x0YnQ5d0dHMUMzeVU4NlRhdEpwRHZZLWM5OWk3T2NISmhPWWZGVDVXU25hdV9RWGU4T3RqNFVEMC11MHoyQUJMMUlVME4xc3RGY0JUdHhXTkZabWh0TUFCaVk4eTlEWU5IWNIBkgFBVV95cUxQdkZfU0c4MkpOSHhfbmdHa3g3dkkwSEF3WERlR002ck4yaG1qWDlTLVhIVl9LangxZHlJNWdhTUxMQzdpY1dCYXZRWUNTOFZWcXQxcUQ3Wm1jWkI5V3dHa1FobV9pRXFwREtlUWp1VmNraUE1bzZLa21hTkhpS0l1azhWMHF6a0F0QmlUWkgtQzQxQQ?oc=5) | ABC News - Breaking News, Latest News and Videos | 2026-12-04T22:07+00:00 | Outbreaks and emerging infections
+- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-04T22:07+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [New York state reports second measles-related death](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2xkRnl6ZVVDQ2JMamJJWlowN00tNU9wY1NsZDEydnNSSDZqZS1sS1hSOVZrZnAwRUZ6TEFrTUpsblR3REVqX2RQczAwLVl3cFVDTjRXYUZFQjJZZ2dEVnZ5R096Tmg2NlR6WVlmcDRUWk1CMGM5V1Zid1ZkX2xJZXAxdGcwdWtXNnRqcFVwVUc1TUZJNzVFNmM4UU1CR2dyTmlPZHhLR01FanpobF9oa0hNLUJ5X2MxNGwyZjVyUFA?oc=5) | Reuters | 2026-12-04T20:29+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -503,12 +503,12 @@ Search window: 7 day(s) ending 2026-12-06
   Journal/preprint server: mSystems
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43109899/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43109899/
-- [Economic burden and associated factors of laboratory‑confirmed influenza stratified by severity in Chongqing, China: A hospital‑based observational study.](https://pubmed.ncbi.nlm.nih.gov/43132654/)
+- [Barriers and facilitators to accessing antenatal care in times of health crises: Women's experiences from Mexico.](https://pubmed.ncbi.nlm.nih.gov/43121262/)
   Source: PubMed Infectious Disease Search
-  DOI: 10.1080/21645515.2026.2771728
-  Journal/preprint server: Human vaccines & immunotherapeutics
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43132654/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43132654/
+  DOI: 10.1080/17441692.2026.2748155
+  Journal/preprint server: Global public health
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43121262/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43121262/
 - [A missense mutation in LTBP2 remodels extracellular matrix to augment BMP2 bioavailability and drive skeletal overgrowth.](https://pubmed.ncbi.nlm.nih.gov/43123608/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1073/pnas.2609068123
@@ -527,6 +527,8 @@ Search window: 7 day(s) ending 2026-12-06
   Integrated approaches involving morphology, histology, imaging, paleoproteomics, and ancient DNA analysis further facilitate the investigation of ancient human health, diet, mobility, and pathogen evolution. Microorganisms, proteins, and genetic materials preserved in dental calculus, pulp, and cementum provide evidences for reconstructing the life and disease histories of past populations, in order to offer historical references for research on modern oral and systemic diseases. Heritable characteristics, including dental morphology, crown structure, and tooth size, can be used for population classification, assessment of biological affinity, and reconstruction of evolutionary sequences.
 - [The impact of reference genome divergence on ancient DNA damage detection in metagenomic contexts.](https://pubmed.ncbi.nlm.nih.gov/43109899/) | PubMed Ancient Pathogen Genomics
   Aligner choice also mattered, and BWA-aln with a mapping-quality threshold of 25 was the better choice to preserve the deamination signal on divergent references. Using empirical bacterial and viral data sets together with controlled simulations, we show that increasing reference divergence progressively reduces the apparent intensity and detectability of terminal C-to-T damage patterns, while low read count makes damage profiles noisier. Using empirical data and simulations, we show how reference divergence and read count shape the detectability of characteristic ancient DNA damage signals and how the choice of aligner and its mapping-quality threshold can further attenuate them.
+- [Ebola burial teams struggle to keep pace with deaths in eastern Congo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFFZQm5KWmFvSHpYLXZCeUVuUWVKUWRObzVfLTBpNW8xMnRVZTBxUmUyVE1oVFJtSFkyQUlZR1pXZUNNRFp3eXFHNFBkU0U3RDEtVGlqQlQ5NmtSdFNLR3Z4b1VkMjFwZHpTRl9udVVKamVjUTZ6Und0LVJqREV3QVk4U1htXzl4?oc=5) | Yahoo
+  Limited detail was available from feed metadata alone.
 - [A missense mutation in LTBP2 remodels extracellular matrix to augment BMP2 bioavailability and drive skeletal overgrowth.](https://pubmed.ncbi.nlm.nih.gov/43123608/) | PubMed Infectious Disease Search
   Genetic variants in latent transforming growth factor-β binding protein 2 (LTBP2) are associated with vertebral number and height across multiple species. Mechanistically, the p.T908M mutation weakened LTBP2 binding to fibulin-5 (FBLN5), driving ECM structural and functional remodeling that increased ECM-bound BMP2 sequestration and bioavailability, thereby activating BMP signaling and promoting chondrocyte proliferation. Importantly, decellularized mutant ECM alone was sufficient to induce proliferation of wild-type chondrocytes, establishing ECM remodeling as a causal driver rather than a passive consequence.
 - [Circulating, fecal and intramuscular branched-chain amino acids show distinct associations with host genetics, skeletal muscle mass, and the gut microbiome.](https://pubmed.ncbi.nlm.nih.gov/43120668/) | PubMed Infectious Disease Search
