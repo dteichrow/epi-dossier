@@ -1,75 +1,68 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-08
-Generated at: 2026-12-08T02:53
+Generated at: 2026-12-08T14:22
 Search window: 7 day(s) ending 2026-12-08
 
 ## Executive scan
+- [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR; 2026-12-08T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
+- [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) (WHO Regional Office for Africa; 2026-12-08T11:18+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa; 2026-12-07T15:40+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC; 2026-12-07T14:22+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
+- [[Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].](https://pubmed.ncbi.nlm.nih.gov/43150610/) (PubMed Historical Pathogen Case Studies; 2026-12-07T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News; 2026-12-04T17:36+01:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR; 2026-12-03T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974) (CDC MMWR; 2026-12-03T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
-- [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/) (PubMed Historical Epidemiology; 2026-12-03T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa; 2026-11-27T16:06+00:00; Outbreaks and emerging infections; relevance 5/5)
-- [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases; 2026-09-04T12:38-04:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (173), Policy, surveillance, and public health infrastructure (13), Occupational and environmental epidemiology (2)
+- Category mix: Outbreaks and emerging infections (180), Policy, surveillance, and public health infrastructure (13), Occupational and environmental epidemiology (4)
 
 ## Ongoing stories and what changed
+### Ebola virus disease
+- Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
+- Newly tracked story cluster: 52 item(s) across 45 source(s).
+- Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
+- Qazinform now explicitly uses investigation or monitoring language.
+- WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
+- The Eastleigh Voice now foregrounds vaccination or vaccine policy in the story.
+
+### Measles transmission and vaccination
+- Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News)
+- Newly tracked story cluster: 121 item(s) across 98 source(s).
+- Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
+- NBC News now includes deaths or fatal cases in the story frame.
+
 ### Polio and wastewater surveillance
 - Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa)
 - Newly tracked story cluster: 8 item(s) across 6 source(s).
 - Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
-- UrduPoint now explicitly uses investigation or monitoring language.
 - Envirotech Online now brings wastewater surveillance into the story.
-
-### Measles transmission and vaccination
-- Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News)
-- Newly tracked story cluster: 118 item(s) across 98 source(s).
-- Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
-- NBC News now includes deaths or fatal cases in the story frame.
-
-### Ebola virus disease
-- Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 48 item(s) across 41 source(s).
-- Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
-- WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
 - Newly tracked story cluster: 8 item(s) across 7 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
-- IntelliNews now foregrounds vaccination or vaccine policy in the story.
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Occupational and environmental epidemiology
-- Lead item: [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR)
-- Newly tracked story cluster: 4 item(s) across 3 source(s).
-- Monitoring: Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water
+- Lead item: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR)
+- Newly tracked story cluster: 5 item(s) across 3 source(s).
+- Monitoring: Surveillance Summaries: Pertussis Surveillance
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
 
 ## Major topics
 ### Measles transmission and vaccination
-- Topic size: 118 item(s) across 98 source(s); 1 official/primary-source item(s).
+- Topic size: 121 item(s) across 98 source(s); 1 official/primary-source item(s).
 - Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News, Unknown)
 - Detailed note: Learn more about the Sunset process and provide feedback.
-- Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [States urge CDC to raise measles death toll, adopt new definition](https://www.washingtonpost.com/health/2026/12/07/states-urge-cdc-raise-measles-death-toll-adopt-new-definition/) (The Washington Post); [Public Health Officials Standardize Definition of Measles Death](https://www.bloomberg.com/news/articles/2026-12-08/public-health-officials-standardize-definition-of-measles-death) (Bloomberg.com); [State health officials should make the call on measles deaths, US disease-tracking group says](https://apnews.com/article/measles-deaths-definition-alert-cfe52a05968e2383a20b71c6e3dff378) (AP News); [To settle grim debate, epidemiologists create new definition of measles deaths](https://www.nbcnews.com/health/health-news/settle-grim-debate-epidemiologists-create-new-definition-measles-death-rcna613321) (NBC News)
+- Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [What should count as a measles-associated death? Disease-tracking group finalizes definition - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/count-measles-death-disease-tracking-group-finalizes-definition/story?id\=138750397) (ABC News - Breaking News, Latest News and Videos); [CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’](https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths) (The Guardian); [To settle grim debate, epidemiologists create new definition of measles deaths](https://www.nbcnews.com/health/health-news/settle-grim-debate-epidemiologists-create-new-definition-measles-death-rcna613321) (NBC News); [CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her?](https://www.cidrap.umn.edu/measles/cidrap-op-ed-baby-girl-died-measles-why-won-t-cdc-say-whether-it-counted-her) (CIDRAP)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Ebola virus disease
-- Topic size: 48 item(s) across 41 source(s); 2 official/primary-source item(s).
+- Topic size: 52 item(s) across 45 source(s); 2 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak](https://www.guardonline.com/news/world/congo-schools-conduct-ebola-checks-and-awareness-programs-to-keep-children-safe-during-outbreak/article_bdcb42d4-6e10-5a8b-b20d-0521639f1098.html) (The Batesville Daily Guard); [Nigeria declares end to Ebola outbreak after 42-day period](https://ukrmedia.news/en/world/nigeria-declares-end-of-ebola-outbreak-42-days/) (UkrMedia News); [Nigeria declares Bundibugyo Ebola outbreak over after 42 days without a new case](https://casrai.org/news/nigeria-declares-bundibugyo-ebola-outbreak-over-42-days-2026) (CASRAI)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Nigeria declares Ebola outbreak over after 42-day monitoring period](https://qazinform.com/news/nigeria-declares-ebola-outbreak-over-after-42-day-monitoring-period-1c8c06) (Qazinform); [Third Ebola vaccine enters trial as DR Congo battles outbreak](https://eastleighvoice.co.ke/democratic-republic-of-congo/432973/third-ebola-vaccine-enters-trial-as-dr-congo-battles-outbreak) (The Eastleigh Voice); [FILE PHOTO: The psychologists helping Congo's Ebola patients survive isolation](https://lufkindailynews.com/news_reuters/top_news/file-photo-the-psychologists-helping-congos-ebola-patients-survive-isolation/image_1a0d1f98-6c18-57bd-ba87-2caf0861ccbc.html) (The Lufkin Daily News)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
-### Dengue and arboviruses
-- Topic size: 8 item(s) across 7 source(s); 1 official/primary-source item(s).
-- Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
-- Detailed note: Updated 27 Indonesia recorded 706,297 malaria cases in 2025, the highest total in the country’s history, Tanahair.net reports. Ministry of Health data show the figure rose 69% in two years, up from 418,546 cases in 2023. To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County .
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Indonesia’s malaria cases hit record high as climate warms](https://www.intellinews.com/indonesias-malaria-cases-hit-record-high-as-climate-warms-476891/) (IntelliNews); [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) (CIDRAP); [Bangladesh dengue outbreak update, Dengue Shock Syndrome emerges as major threat](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wWXU2X3NZRjF2SkJKV1l6VDZuVEI2bDFFbDdKVkYtMkl1WUdPZ3d0MUNrMnMwZW9fTFVLS0RmYTljVVBsVjJuTEtBblp1eEhMTWJhNXBuODJWXzlfNHY2MnRPcGx3cFdEUDJwZGhjSzBjc25MVmlhN3ljWFA1LUE?oc=5) (Outbreak News Today); [Dengue cases surge amid allegations of hospital negligence](https://www.thehitavada.com/Encyc/2026/12/8/dengue-cases-surge-amid-allegations-of-hospital-negligence.html) (The Hitavada)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Polio and wastewater surveillance
@@ -80,21 +73,29 @@ Search window: 7 day(s) ending 2026-12-08
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Miscellaneous signals
-- Topic size: 5 item(s) across 4 source(s); 3 official/primary-source item(s).
-- Lead item: [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC, 2026-12-07T14:22+00:00)
-- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC); [Has deadly Nipah moved beyond Kerala and Bengal? Telangana test holds the answer](https://www.indiatoday.in/health/story/nipah-virus-telangana-jagtial-suspected-cluster-deaths-tests-toddy-ban-3055689-2026-12-07) (India Today); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama); [Australia's Electronic Immunization Register-Lessons for Middle Income Countries.](https://pubmed.ncbi.nlm.nih.gov/43148182/) (PubMed Infectious Disease Search); [Economic burden and associated factors of laboratory‑confirmed influenza stratified by severity in Chongqing, China: A hospital‑based observational study.](https://pubmed.ncbi.nlm.nih.gov/43132654/) (PubMed Infectious Disease Search)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+### Dengue and arboviruses
+- Topic size: 8 item(s) across 7 source(s); 1 official/primary-source item(s).
+- Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
+- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) (CIDRAP); [How to avoid dengue as Florida outbreak rises to 693 cases](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpxWHZpNnZpUW5nZXhGMUdfbjlOaFUwc1p5Q1N5NUh3cldfMV9IaURmczZfN0lUVmZsX1hUNVFGb0lZMjUycFJjYzFQOHBBd0ZobWoxSENGclRMWk1tZXpRb1lSMUx1d1I4dGtlSEFNRkdZX0djbkt6SmxNdnJrQUtzSXN0MWZkRy1zZlVKNm9lVmlxYzc5bC1QTXBoY0dMblNUNTFxQXhvWjAwdjl4UmN3cndNd1BCVW0tZlV3?oc=5) (Sarasota Herald-Tribune); [Bangladesh dengue outbreak update, Dengue Shock Syndrome emerges as major threat](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wWXU2X3NZRjF2SkJKV1l6VDZuVEI2bDFFbDdKVkYtMkl1WUdPZ3d0MUNrMnMwZW9fTFVLS0RmYTljVVBsVjJuTEtBblp1eEhMTWJhNXBuODJWXzlfNHY2MnRPcGx3cFdEUDJwZGhjSzBjc25MVmlhN3ljWFA1LUE?oc=5) (Outbreak News Today); [Florida: Local dengue cases top 500 in Hillsborough County](https://news.google.com/rss/articles/CBMigAFBVV95cUxQbklfWUFoRnZGYVRZcDlnVU1PdUJlZmpVcFZNSGVvS0FDRFU3WVVIclV1bXhSY1c1N2F1NE5URnkwempuOUJwR0R2MHcxbXFURFNmRS1felJiSGRXcU1rd29WRGNOSjBQdndUc0ljSzFYbkk5ajJ4UWxDcGZMSHo0Tw?oc=5) (Outbreak News Today)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Occupational and environmental epidemiology
-- Topic size: 4 item(s) across 3 source(s); 2 official/primary-source item(s).
-- Lead item: [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR, 2026-12-03T18:00+00:00)
-- Detailed note: Hayes, MPH 4 ; John Le, PharmD 4 ; Jennifer Gunderman, MPH 6 ; Jennifer Doyle, MPH 6 ; Elizabeth Muana, MPH 6 ; Athena Bryce, MSW 6 ; Amy West, MSN 7 ; Amelia Hersey, MPAS 7 ; William Hurley 8 ; Jayson Hunt 9 ; Trina Attean 9 ; Ellen Taraschi, MSN 10 ; Shasta Newenham 10 ; Amy Cummings 10 ; Ashley Roberts 11 ; Brian Moynihan, MS 11 ; Jessica Taylor, MSN 12 ; Jonnathan Busko, MD 12 ; Scott J. Weekly / December 3,...
-- Evidence notes: [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR); [HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974) (CDC MMWR); [Suspected Nipah exposure puts Telangana districts on high alert](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDBISW5jZ0lOamxUdFZZRFRvSUF1REJzVzBrT0JxR3FTcFhWbUM0UmNNVkRFdzBNYXZNeEFoWUZwS01MSWdhcHlMOHFqZmxnQlZlYWR6SlhEVFE0cWhtci1OSnkxcDVubElob0sycDB2cVM4b293QWk2UXdLRmFZaHpiZV9yTldJMlFpYzNKclFEWEJpanEzM0pHdHNlcnhTaG5nbjhDMGRSTVJpNVHSAa4BQVVfeXFMTjAwSEluY2dJTmpsVHRWWURUb0lBdURCc1cwa09CcUdxU3BYVm1DNFJjTVZERXcwTWF2TXhBaFlGcEtNTElnYXB5TDhxamZsZ0JWZWFkekpYRFRRNHFobXItTkp5MXA1bmxJaG9LMnAwdnFTOG9vd0FpNlF3S0ZhWWh6YmVfck5XSTJRaWMzSnJRRFhCaWpxMzNKR3RzZXJ4U2huZ244QzBkUk1SaTVR?oc=5) (Free Press Kashmir); [OSHA investigating Worcester Resources amid infectious disease outbreak](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0hpZU1IVTRiTzFIcFhlcEk2dS1PTnNfNkU1RFlKRUFzOXFUN09uZWgtYzQtMkh0WFVsNUdnaHNoZVp2NllRVXhMVlRpNDVDQUZaLVlvVzdvYzlKRnRfYWFYYktuN2NoUDlVTHZReDVsZFZ4QkotcjNTX3pLVmR2QnNweUpNT3NTSGlQV0gwSzRDLUJtWGx5S0NlVElJRGhrOXcxQURR0gG6AUFVX3lxTFBqWHBmUDY2dVB3YWtQQUI0ZDFwTDlQR3lteDVJeHlVejRzZ211S3p3a2taWXZ0VkJhM0hpVmVVOWJrWDVrWXRuSFdLU0RaQW1KckhOQnV0NFVjQnROTmtubFQ1Rmw2RGNWUm1nYl9hdUpGRzV2UXZza0w5NDUxU0l5UkNKeG5lSnQ4NV8wTlNfVk9KdExuS0pHNVVkTHd1UEJFVnROTEprc0IxcENjQzdleDBaLWwwcDZtdw?oc=5) (WABI)
+- Topic size: 5 item(s) across 3 source(s); 3 official/primary-source item(s).
+- Lead item: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR, 2026-12-08T18:00+00:00)
+- Detailed note: Weekly / December 3, 2026 / 75(47);688â692 David Holcomb, PhD 1 ; Shanna Miko, DNP 1 ; Ashley Wais, MPH 2 ; Jarett Beaudoin, MD 2 ; Haley McKeel 1 ; Jordan Putney 1 ,3 ; Nancy Strockbine, PhD 1 ; Alexis Roundtree 1 ,4 ; Amy Kahler, MS 1 ; Mia Mattioli, PhD 1 ( View author affiliations ) Shiga toxin–producing Escherichia coli (STEC) O157:H7 can be present in untreated recreational waters, amplified in the...
+- Evidence notes: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR); [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR); [HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974) (CDC MMWR); [Suspected Nipah exposure puts Telangana districts on high alert](https://freepresskashmir.news/2026/12/07/suspected-nipah-exposure-puts-telangana-districts-on-high-alert/amp/) (Free Press Kashmir); [OSHA investigating Worcester Resources amid infectious disease outbreak](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0hpZU1IVTRiTzFIcFhlcEk2dS1PTnNfNkU1RFlKRUFzOXFUN09uZWgtYzQtMkh0WFVsNUdnaHNoZVp2NllRVXhMVlRpNDVDQUZaLVlvVzdvYzlKRnRfYWFYYktuN2NoUDlVTHZReDVsZFZ4QkotcjNTX3pLVmR2QnNweUpNT3NTSGlQV0gwSzRDLUJtWGx5S0NlVElJRGhrOXcxQURR0gG6AUFVX3lxTFBqWHBmUDY2dVB3YWtQQUI0ZDFwTDlQR3lteDVJeHlVejRzZ211S3p3a2taWXZ0VkJhM0hpVmVVOWJrWDVrWXRuSFdLU0RaQW1KckhOQnV0NFVjQnROTmtubFQ1Rmw2RGNWUm1nYl9hdUpGRzV2UXZza0w5NDUxU0l5UkNKeG5lSnQ4NV8wTlNfVk9KdExuS0pHNVVkTHd1UEJFVnROTEprc0IxcENjQzdleDBaLWwwcDZtdw?oc=5) (WABI)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Miscellaneous signals
+- Topic size: 3 item(s) across 3 source(s); 2 official/primary-source item(s).
+- Lead item: [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC, 2026-12-07T14:22+00:00)
+- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
+- Evidence notes: [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama); [Australia's Electronic Immunization Register-Lessons for Middle Income Countries.](https://pubmed.ncbi.nlm.nih.gov/43148182/) (PubMed Infectious Disease Search)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: These notes are limited to source text collected in this run.
 
 
 ## Last major outbreaks on file
@@ -334,6 +335,26 @@ Search window: 7 day(s) ending 2026-12-08
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
+### Surveillance Summaries: Pertussis Surveillance
+- Source: CDC MMWR
+- Date: 2026-12-08T18:00+00:00
+- URL: https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031
+- Category: Occupational and environmental epidemiology
+- Summary: This report describes data on confirmed and probably cases of pertussis in the U.S.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### Health Systems and Services Cluster: 2025 highlights
+- Source: WHO Regional Office for Africa
+- Date: 2026-12-08T11:18+00:00
+- URL: https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights
+- Category: Outbreaks and emerging infections
+- Summary: Areas covered Maternal, newborn, child, adolescent and healthy ageing Health workforce Governance and strategic planning Health financing Medicines, blood and health products Antimicrobial resistance Data, digital health and information Research and innovation Partnerships HSS 2025 KEY HIGHLIGHTS.pdf (19.1 MB) Related Health Topics Universal Health Coverage Results delivered with governments, donors, UN agencies, civil society, academia and media. Focus on equity, quality, financial protection and resilience.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - Source: WHO Regional Office for Africa
 - Date: 2026-12-07T15:40+00:00
@@ -352,6 +373,16 @@ Search window: 7 day(s) ending 2026-12-08
 - Summary: Limited usable detail remained after boilerplate cleanup.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Usable source detail was limited after cleanup.
+- Relevance score: 5/5
+
+### [Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].
+- Source: PubMed Historical Pathogen Case Studies
+- Date: 2026-12-07T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43150610/
+- Category: Historical epidemiology / ancient disease / paleopathology
+- Summary: The form of evidence has shifted from case-based conviction to probabilistic assessment, and the rise of RCTs to the top of the evidence hierarchy is a historical product of particular institutional contexts. This article examines that history through three epistemological questions: Who is qualified to determine efficacy? Whose interests do efficacy criteria serve?
+- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
 ### Ebola disease: Multi-country outbreak 2026
@@ -379,7 +410,7 @@ Search window: 7 day(s) ending 2026-12-08
 - Date: 2026-12-03T18:00+00:00
 - URL: https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974
 - Category: Occupational and environmental epidemiology
-- Summary: Hayes, MPH 4 ; John Le, PharmD 4 ; Jennifer Gunderman, MPH 6 ; Jennifer Doyle, MPH 6 ; Elizabeth Muana, MPH 6 ; Athena Bryce, MSW 6 ; Amy West, MSN 7 ; Amelia Hersey, MPAS 7 ; William Hurley 8 ; Jayson Hunt 9 ; Trina Attean 9 ; Ellen Taraschi, MSN 10 ; Shasta Newenham 10 ; Amy Cummings 10 ; Ashley Roberts 11 ; Brian Moynihan, MS 11 ; Jessica Taylor, MSN 12 ; Jonnathan Busko, MD 12 ; Scott J. Weekly / December 3, 2026 / 75(47);682â687 Please note: This report has been corrected. Price-Wharff, MSN, MPH 15 ; Puthiery Va, DO 15 ; Courtney Pladsen, DNP 15 ; Isaac Benowitz, MD 15 ; Tara B.
+- Summary: This report describes community interventions during an outbreak of HIV infections among people who inject drugs in Maine.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -404,80 +435,56 @@ Search window: 7 day(s) ending 2026-12-08
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
-- Source: Florida Department of Health Press Releases
-- Date: 2026-09-04T12:38-04:00
-- URL: https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/
-- Category: Policy, surveillance, and public health infrastructure
-- Summary: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
-- Source: Texas Department of State Health Services News
-- Date: Unknown
-- URL: https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak
-- Category: Policy, surveillance, and public health infrastructure
-- Summary: Learn more about the Sunset process and provide feedback. Limited detail was available from feed metadata alone.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Usable source detail was limited after cleanup. Publication timestamp was not reliably available.
-- Relevance score: 5/5
-
-### Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak
-- Source: The Batesville Daily Guard
-- Date: 2026-12-08T09:07+00:00
-- URL: https://www.guardonline.com/news/world/congo-schools-conduct-ebola-checks-and-awareness-programs-to-keep-children-safe-during-outbreak/article_bdcb42d4-6e10-5a8b-b20d-0521639f1098.html
-- Category: Outbreaks and emerging infections
-- Summary: Full week print subscribers are entitled to FREE unlimited online and eEdition access through the Daily Guard Online All-Access. If you have a subscription, please log in or sign up for an account on our website to continue. Get access to ALL of our site and our brand new electronic edition!
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 
 ## Other notable readings
-- [At least 4 dead in southern India in suspected Nipah outbreak](https://www.arabnews.com/world/at-least-4-dead-in-southern-india-in-suspected-nipah-outbreak-3015613) | Arab News | 2026-12-08T07:29+00:00 | Outbreaks and emerging infections
+- [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
+  To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
+- [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) | Texas Department of State Health Services News | Unknown | Policy, surveillance, and public health infrastructure
+  Learn more about the Sunset process and provide feedback. Limited detail was available from feed metadata alone.
+- [Nigeria declares Ebola outbreak over after 42-day monitoring period](https://qazinform.com/news/nigeria-declares-ebola-outbreak-over-after-42-day-monitoring-period-1c8c06) | Qazinform | 2026-12-08T20:37+00:00 | Outbreaks and emerging infections
+  Kazakhstan Regions Society Law and Order Culture Sport Politics President Government Parliament International Relations World Central Asia Eurasia Middle East America Africa The Nigerian government on Monday declared the country free of Ebola after completing a 42-day observation period without any secondary transmission of the Bundibugyo virus following the detection of an imported case, Xinhua reported. 7 marked exactly 42 days since the infected patient had left Nigeria. Muhammad Ali Pate, coordinating minister of health and social welfare, made the announcement in Abuja, the Nigerian capital, saying Nigeria had successfully contained the infection.
+- [What should count as a measles-associated death? Disease-tracking group finalizes definition - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/count-measles-death-disease-tracking-group-finalizes-definition/story?id\=138750397) | ABC News - Breaking News, Latest News and Videos | 2026-12-08T20:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Nigeria declares end to Ebola outbreak after 42-day period](https://ukrmedia.news/en/world/nigeria-declares-end-of-ebola-outbreak-42-days/) | UkrMedia News | 2026-12-08T06:07+00:00 | Outbreaks and emerging infections
+- [CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’](https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths) | The Guardian | 2026-12-08T20:20+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [States urge CDC to raise measles death toll, adopt new definition](https://www.washingtonpost.com/health/2026/12/07/states-urge-cdc-raise-measles-death-toll-adopt-new-definition/) | The Washington Post | 2026-12-08T05:59+00:00 | Outbreaks and emerging infections
+- [To settle grim debate, epidemiologists create new definition of measles deaths](https://www.nbcnews.com/health/health-news/settle-grim-debate-epidemiologists-create-new-definition-measles-death-rcna613321) | NBC News | 2026-12-08T20:17+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Nigeria declares Bundibugyo Ebola outbreak over after 42 days without a new case](https://casrai.org/news/nigeria-declares-bundibugyo-ebola-outbreak-over-42-days-2026) | CASRAI | 2026-12-08T05:02+00:00 | Outbreaks and emerging infections
+- [Third Ebola vaccine enters trial as DR Congo battles outbreak](https://eastleighvoice.co.ke/democratic-republic-of-congo/432973/third-ebola-vaccine-enters-trial-as-dr-congo-battles-outbreak) | The Eastleigh Voice | 2026-12-08T18:41+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Public Health Officials Standardize Definition of Measles Death](https://www.bloomberg.com/news/articles/2026-12-08/public-health-officials-standardize-definition-of-measles-death) | Bloomberg.com | 2026-12-08T03:26+00:00 | Outbreaks and emerging infections
+- [CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her?](https://www.cidrap.umn.edu/measles/cidrap-op-ed-baby-girl-died-measles-why-won-t-cdc-say-whether-it-counted-her) | CIDRAP | 2026-12-08T18:19+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [State health officials should make the call on measles deaths, US disease-tracking group says](https://apnews.com/article/measles-deaths-definition-alert-cfe52a05968e2383a20b71c6e3dff378) | AP News | 2026-12-08T03:03+00:00 | Outbreaks and emerging infections
+- [Prominent public health association tells CDC to count all measles-related deaths reported by states](https://www.cidrap.umn.edu/measles/prominent-public-health-association-tells-cdc-count-all-measles-related-deaths-reported) | CIDRAP | 2026-12-08T18:14+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola deaths reach three-month high as violence threatens Congo response](https://www.japantimes.co.jp/news/2026/12/08/world/science-health/ebola-death-high-violence-congo/) | The Japan Times | 2026-12-08T01:35+00:00 | Outbreaks and emerging infections
+- [India on Nipah virus alert after deaths reported in southern state](https://www.indiasnews.net/news/279490503/india-on-nipah-virus-alert-after-deaths-reported-in-southern-state) | India's News.Net | 2026-12-08T17:14+00:00 | Outbreaks and emerging infections
+  The Nipah virus can cause fever and brain inflammation and has a reported fatality rate of between 40% and 75%. Two more deaths were also likely linked to the deadly disease, according to reports. On Tuesday, officials in the southern state of Telangana reported two deaths from the Nipah virus.
+- [FILE PHOTO: The psychologists helping Congo's Ebola patients survive isolation](https://lufkindailynews.com/news_reuters/top_news/file-photo-the-psychologists-helping-congos-ebola-patients-survive-isolation/image_1a0d1f98-6c18-57bd-ba87-2caf0861ccbc.html) | The Lufkin Daily News | 2026-12-08T16:56+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [To settle grim debate, epidemiologists create new definition of measles deaths](https://www.nbcnews.com/health/health-news/settle-grim-debate-epidemiologists-create-new-definition-measles-death-rcna613321) | NBC News | 2026-12-08T01:34+00:00 | Outbreaks and emerging infections
+- [US state health officials agree on measles death definition after Kennedy controversy](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeEFCcHpqdU9OVGlDMTJTMENJMkUwM1ByX21lZzh2bDg5UF9WdEpHbnlLbHpGN2RhWTdlOXhvLVNNOUowVnN6LU9aNmxEX21CR0F6U3ZaVmZ1bFZ6NHp4VHFWak1vR1FQeXI2anhJcEY4S0pkeWFRVUpXMlpyUTB4TTE4QUllRlQ2bzVtcVVMQ1JVSEFHSEpuSV9vN1F2VmE3Z3NMd1RGb1lhUUdkclZDcTB3ZWVnNlRjMmc4dURyUFY?oc=5) | Reuters | 2026-12-08T16:30+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Public health leaders approve new definition for measles-associated deaths](https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/) | STAT | 2026-12-08T01:15+00:00 | Outbreaks and emerging infections
+- [UNICEF seeks Ebola vaccine supplies as outbreak in Congo worsens](https://www.reuters.com/business/healthcare-pharmaceuticals/unicef-seeks-ebola-vaccine-supplies-outbreak-congo-worsens-2026-12-08/) | Reuters | 2026-12-08T16:30+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Measles outbreaks expand amid mixed messages from RFK Jr.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGpnSkRwQXhDRzd0NnlZcVVJazdvZVF2bmtTckc3S1FRUDNmdVNFeVFjemplZDYtRFhxNUxTMmJSYlpQX2xKWTl2OHRlRGlRSXVvTzlqSkxHblNJOVhnSjlOblMyNTE3eWVoQWl0ekduVUQwOWVYRjN6b18xT3B0OFNTLU94Q2hNVmZXN1duXzA?oc=5) | CBS News | 2026-12-07T22:30+00:00 | Outbreaks and emerging infections
+- [Disease Experts Approve National Criteria for Measles Deaths](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFpkdVdvQVJPZkl4eVZ4RlNlVUlHRzZWS3VpV2xuSXVKbW50WUpjOFBwY2Z2Y3RleEk5NzFNanEtSndOcEY2VFhPQjB0WTRZU2J5Y3U4WTRnaHdzMWtFbzlLVDc3cTJZU1NwZDFsTE9yN1IyZGhINkhHOXRyQzNudllGZkpiaHplSTBzaw?oc=5) | The New York Times | 2026-12-08T16:15+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola deaths hit highest weekly toll in months](https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months) | CIDRAP | 2026-12-07T21:24+00:00 | Outbreaks and emerging infections
+- [A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right](https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo) | NPR | 2026-12-08T15:48+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola's deadly journey: From 1976 outbreaks to Kenya's first case](https://www.standardmedia.co.ke/health/health-science/article/2001559937/ebolas-deadly-journey-from-1976-outbreaks-to-kenyas-first-ca) | www.standardmedia.co.ke | 2026-12-07T21:00+00:00 | Outbreaks and emerging infections
+- [What counts as a measles death? US group says state officials should make the call](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX0xjYkt3QTRHNWtfVk8wQU9uWE8xVUNIaHI4YUQwNk02YlF6SUxZZW1YOVliT2ZWdE5mZk9pMlVKSkE5d3IzYTBPN1k0bVpKQzRSUGJSQ1BpanMyQ2VZREhQeTczZkhLV3MxQklDR2FSTFIzMTQ1LXhraTVna2lLR2c0eXZydkFBSWt0WkcwdEEyRThLZWFWaW1iMjRRaGFxNW15QUpodHl0RXppVUpVdGVMTzAzZV94aS1MN0diMzlvMjZ3SnB0SA?oc=5) | The Guardian | 2026-12-08T15:15+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [2 more children die of measles as US confronts a staggering 900 new cases](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFZsZmZCOGI3MmYteXExUUdiN0l0MnAtbnlmTFduaVJKalNtdGV2RDVYTmxyLTBvSGlNcGxmaWRFdnI5SExzSGNRQ0d0Z3UzNENDbG5yQ2owZGI2TXdmazFnMFJWNVJhZjdSMllPRXJCTWdHbjZZdTg0WW9KcWp0UTk4ZzQwYTgzeWp0ZlNlaEs2MUdYMHZiZnMyRjVHX1Fod2c?oc=5) | CIDRAP | 2026-12-07T20:56+00:00 | Outbreaks and emerging infections
+- [What counts as a measles-related death?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQaU12aHBBZ0tQMUcwdWNXQklMRG1Jakl6cDFQZVZTeWpxNXlZUzZEbm91Tkk2ZGgzOHE3ZzdYUUJKeTZZRjROVkVwVHpSbndhY2xxQlZwVEVBNHlFX213NVZWVi1mdXZZcU1HSldQODRxX05wTVRBWjhFQmFNNTBzdS1KdDdiV0NCS2lzemhpbk1BajExcGtFLWNHN1RzYy1lb3BNaFRsSmRNc1pseWk4?oc=5) | Politico | 2026-12-08T15:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Nigeria officially Ebola-free after 42 days with no new cases](https://www.cbc.ca/news/health/congo-ebola-outbreak-nigeria-9.7450901) | CBC | 2026-12-07T15:44+00:00 | Outbreaks and emerging infections
+- [Nigeria ends Ebola outbreak after stopping further transmission - WHO | Regional Office for Africa](https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission) | WHO | 2026-12-08T12:43+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Nigeria declares end to Ebola outbreak after 42 days without new cases](https://www.trtworld.com/article/cdabc95afc3f) | TRT World | 2026-12-07T14:34+00:00 | Outbreaks and emerging infections
+- [Authorities scramble to contain Nipah virus outbreak after three people die in India](https://www.telegraph.co.uk/global-health/science-and-disease/three-die-in-nipah-virus-outbreak-india/) | The Telegraph | 2026-12-08T11:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Nigeria declared Ebola-free after no new cases since October](https://www.inkl.com/news/nigeria-declared-ebola-free-after-no-new-cases-since-october) | inkl | 2026-12-07T13:51+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [What counts as a measles death? State officials’ update urges CDC to accept their total](https://news.google.com/rss/articles/CBMib0FVX3lxTE9oa3pCTHhIT3gxa21ZLVNPcmFWQW4zUXpaenlfVklMVDJpRVVyOVNMMW5lMUdoNGV2elc5XzZudmtPTmtKaE9kVWVxVWdGc3lEaUtfVTVTLWlrdG1SYy1IdWJtRWRFVkN4SmJ2VEFudw?oc=5) | CNN | 2026-12-07T13:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola outbreak eases in parts of DR Congo, but insecurity threatens containment](https://www.thehansindia.com/amp/news/international/ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment-1149284) | The Hans India | 2026-12-07T12:24+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Indonesia’s malaria cases hit record high as climate warms](https://www.intellinews.com/indonesias-malaria-cases-hit-record-high-as-climate-warms-476891/) | IntelliNews | 2026-12-07T11:33+00:00 | Outbreaks and emerging infections
-  Updated 27 Indonesia recorded 706,297 malaria cases in 2025, the highest total in the country’s history, Tanahair.net reports. Ministry of Health data show the figure rose 69% in two years, up from 418,546 cases in 2023. Over the past century, malaria cases have fallen while dengue cases have grown.
-- [Health minister declares Nigeria Ebola-free after 42 days with no new case](https://www.nst.com.my/amp/world/world/2026/12/1594318/health-minister-declares-nigeria-ebola-free-after-42-days-no-new-case) | NST Online | 2026-12-07T11:22+00:00 | Outbreaks and emerging infections
+- [Public health group releases new definition for measles-related death](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVZqeVVHeGl2XzMxTlF1V1FfMDJETkhvRFhsUVNKZnc5enkxLTZJbzlmS1JLQ3NOTzVqbU5mOVJTS3BvQUdiYmlYVFR5Nkh3a3dHRHdCanQ3QThjeVpIbGVRd0laM05OcnZUTWxsMVp4MTN4eFRfSC1QaVZzNUptRTlQTlZicHVLTmFBR1pZWkJBRTYtQndqd0laYUxXam9GUEkxS2pYTmtfak5kb2VyTXJfT0M?oc=5) | NPR | 2026-12-08T09:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
+- [[Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].](https://pubmed.ncbi.nlm.nih.gov/43150610/)
+  Source: PubMed Historical Pathogen Case Studies
+  DOI: 10.3724/zdxbyxb-2026-0380
+  Journal/preprint server: Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43150610/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43150610/
 - [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/)
   Source: PubMed Historical Epidemiology
   DOI: 10.3760/cma.j.cn112144-20260122-00041
@@ -490,14 +497,10 @@ Search window: 7 day(s) ending 2026-12-08
   Journal/preprint server: Health systems and reform
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43148182/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43148182/
-- [Economic burden and associated factors of laboratory‑confirmed influenza stratified by severity in Chongqing, China: A hospital‑based observational study.](https://pubmed.ncbi.nlm.nih.gov/43132654/)
-  Source: PubMed Infectious Disease Search
-  DOI: 10.1080/21645515.2026.2771728
-  Journal/preprint server: Human vaccines & immunotherapeutics
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43132654/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43132654/
 
 ## Historical epi / weird epi corner
+- [[Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].](https://pubmed.ncbi.nlm.nih.gov/43150610/) | PubMed Historical Pathogen Case Studies
+  The form of evidence has shifted from case-based conviction to probabilistic assessment, and the rise of RCTs to the top of the evidence hierarchy is a historical product of particular institutional contexts. This article examines that history through three epistemological questions: Who is qualified to determine efficacy? Whose interests do efficacy criteria serve?
 - [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/) | PubMed Historical Epidemiology
   Integrated approaches involving morphology, histology, imaging, paleoproteomics, and ancient DNA analysis further facilitate the investigation of ancient human health, diet, mobility, and pathogen evolution. Microorganisms, proteins, and genetic materials preserved in dental calculus, pulp, and cementum provide evidences for reconstructing the life and disease histories of past populations, in order to offer historical references for research on modern oral and systemic diseases. Heritable characteristics, including dental morphology, crown structure, and tooth size, can be used for population classification, assessment of biological affinity, and reconstruction of evolutionary sequences.
 
