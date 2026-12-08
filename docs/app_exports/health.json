@@ -1,35 +1,31 @@
 {
-  "degraded": true,
+  "degraded": false,
   "editor_summary": {
     "major_publisher_families_seen": [
       "ABC News",
+      "Associated Press",
       "CBS News",
       "CIDRAP",
+      "CNN",
       "Guardian",
       "NBC News",
-      "Reuters"
+      "Reuters",
+      "STAT"
     ],
-    "metadata_only_count": 179,
+    "metadata_only_count": 175,
     "sources_cached": 0,
-    "sources_failed": 1,
-    "sources_live": 198,
+    "sources_failed": 0,
+    "sources_live": 193,
     "story_count_change": 5,
     "wrapper_only_count": 9
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 198,
+    "live": 193,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-07T16:03:26",
-  "source_failures": [
-    {
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28public+health+OR+surveillance+OR+outbreak+OR+vaccine+policy+OR+wastewater+OR+antimicrobial+resistance%29+%28Reuters+OR+%22Associated+Press%22+OR+%22New+York+Times%22+OR+BBC+OR+STAT+OR+NPR+OR+CBC+OR+%22Washington+Post%22+OR+%22Wall+Street+Journal%22+OR+Guardian+OR+%22Financial+Times%22+OR+Bloomberg+OR+NBC+OR+CBS+OR+ABC+OR+Axios+OR+Politico%29&hl=en-US&gl=US&ceid=US:en",
-      "required": true,
-      "source": "Google News Global Health Reporting",
-      "source_type": "rss"
-    }
-  ]
+  "generated_at": "2026-12-08T02:53:34",
+  "source_failures": []
 }
