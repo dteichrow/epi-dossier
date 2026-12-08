@@ -7,30 +7,29 @@
       "CIDRAP",
       "Guardian",
       "NBC News",
-      "NPR",
       "Reuters"
     ],
-    "metadata_only_count": 183,
+    "metadata_only_count": 179,
     "sources_cached": 0,
     "sources_failed": 1,
-    "sources_live": 205,
-    "story_count_change": 6,
-    "wrapper_only_count": 8
+    "sources_live": 198,
+    "story_count_change": 5,
+    "wrapper_only_count": 9
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 205,
+    "live": 198,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-07T02:33:10",
+  "generated_at": "2026-12-07T16:03:26",
   "source_failures": [
     {
-      "error": "403 Client Error: Forbidden for url: https://r.jina.ai/http://https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28public+health+OR+surveillance+OR+outbreak+OR+vaccine+policy+OR+wastewater+OR+antimicrobial+resistance%29+%28Reuters+OR+%22Associated+Press%22+OR+%22New+York+Times%22+OR+BBC+OR+STAT+OR+NPR+OR+CBC+OR+%22Washington+Post%22+OR+%22Wall+Street+Journal%22+OR+Guardian+OR+%22Financial+Times%22+OR+Bloomberg+OR+NBC+OR+CBS+OR+ABC+OR+Axios+OR+Politico%29&hl=en-US&gl=US&ceid=US:en",
       "required": true,
-      "source": "FDA Foodborne Outbreaks",
-      "source_type": "html_list"
+      "source": "Google News Global Health Reporting",
+      "source_type": "rss"
     }
   ]
 }
