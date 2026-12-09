@@ -1,7 +1,7 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2026-12-08
-Generated at: 2026-12-08T23:09
-Search window: 7 day(s) ending 2026-12-08
+Date: 2026-12-09
+Generated at: 2026-12-09T14:26
+Search window: 7 day(s) ending 2026-12-09
 
 ## Executive scan
 - [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR; 2026-12-08T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
@@ -10,93 +10,92 @@ Search window: 7 day(s) ending 2026-12-08
 - [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC; 2026-12-07T14:22+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [[Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].](https://pubmed.ncbi.nlm.nih.gov/43150610/) (PubMed Historical Pathogen Case Studies; 2026-12-07T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News; 2026-12-04T17:36+01:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
+- [Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43157489/) (PubMed Historical Pathogen Case Studies; 2026-12-04T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR; 2026-12-03T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
-- [HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974) (CDC MMWR; 2026-12-03T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (179), Policy, surveillance, and public health infrastructure (14), Occupational and environmental epidemiology (4)
+- Category mix: Outbreaks and emerging infections (68), Policy, surveillance, and public health infrastructure (8), Occupational and environmental epidemiology (4)
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 52 item(s) across 45 source(s).
+- Newly tracked story cluster: 49 item(s) across 43 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
-- Qazinform now explicitly uses investigation or monitoring language.
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 - The Eastleigh Voice now foregrounds vaccination or vaccine policy in the story.
 
-### Occupational and environmental epidemiology
-- Lead item: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR)
-- Newly tracked story cluster: 5 item(s) across 3 source(s).
-- Monitoring: Surveillance Summaries: Pertussis Surveillance
-- CDC MMWR now includes deaths or fatal cases in the story frame.
-- CDC MMWR now foregrounds vaccination or vaccine policy in the story.
-
-### Measles transmission and vaccination
-- Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News)
-- Newly tracked story cluster: 116 item(s) across 94 source(s).
-- Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
-- NBC News now includes deaths or fatal cases in the story frame.
+### Polio and wastewater surveillance
+- Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa)
+- Newly tracked story cluster: 9 item(s) across 8 source(s).
+- Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
+- وكالة الأنباء السعودية now foregrounds vaccination or vaccine policy in the story.
+- Envirotech Online now brings wastewater surveillance into the story.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 12 item(s) across 10 source(s).
+- Newly tracked story cluster: 14 item(s) across 13 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
-### Polio and wastewater surveillance
-- Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 7 item(s) across 6 source(s).
-- Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
-- Envirotech Online now brings wastewater surveillance into the story.
+### Occupational and environmental epidemiology
+- Lead item: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR)
+- Newly tracked story cluster: 4 item(s) across 2 source(s).
+- Monitoring: Surveillance Summaries: Pertussis Surveillance
+- The linked sources provide the current reporting record; this entry does not establish a new development.
+
+### Historical epidemiology and ancient pathogens
+- Lead item: [Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43157489/) (PubMed Historical Pathogen Case Studies)
+- Newly tracked story cluster: 3 item(s) across 3 source(s).
+- Monitoring: Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.
+- PubMed Historical Epidemiology now explicitly uses investigation or monitoring language.
 
 
 ## Major topics
-### Measles transmission and vaccination
-- Topic size: 116 item(s) across 94 source(s); 1 official/primary-source item(s).
-- Lead item: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News, Unknown)
-- Detailed note: Learn more about the Sunset process and provide feedback.
-- Evidence notes: [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) (Texas Department of State Health Services News); [What should count as a measles-associated death? Disease-tracking group finalizes definition - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/count-measles-death-disease-tracking-group-finalizes-definition/story?id\=138750397) (ABC News - Breaking News, Latest News and Videos); [CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’](https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths) (The Guardian); [To settle grim debate, epidemiologists create new definition of measles deaths](https://www.nbcnews.com/health/health-news/settle-grim-debate-epidemiologists-create-new-definition-measles-death-rcna613321) (NBC News); [CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her?](https://www.cidrap.umn.edu/measles/cidrap-op-ed-baby-girl-died-measles-why-won-t-cdc-say-whether-it-counted-her) (CIDRAP)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
 ### Ebola virus disease
-- Topic size: 52 item(s) across 45 source(s); 2 official/primary-source item(s).
+- Topic size: 49 item(s) across 43 source(s); 2 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Burial failures in Congo Ebola outbreak deepen community distrust](https://dosyahaber.com/post/burial-failures-in-congo-ebola-outbreak-deepen-community-distrust-17537384600139) (Dosya Haber); [Nigeria declares Ebola outbreak over after 42-day monitoring period](https://qazinform.com/news/nigeria-declares-ebola-outbreak-over-after-42-day-monitoring-period-1c8c06) (Qazinform); [Third Ebola vaccine enters trial as DR Congo battles outbreak](https://eastleighvoice.co.ke/health/432973/third-ebola-vaccine-enters-trial-as-dr-congo-battles-outbreak) (The Eastleigh Voice)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [WHO Warns Fighting in the Congo Could Reverse Progress Against Ebola Outbreak](https://www.democracynow.org/2026/12/9/headlines/who_warns_renewed_fighting_in_the_congo_could_reverse_progress_against_ebola_outbreak) (Democracy Now!); [Australia's Suspected Ebola Case Tests Negative, but Malaria Is Confirmed](https://www.latintimes.com/nsw-ebola-case-ruled-out-malaria-confirmed-602409) (Latin Times); [Burial failures in Congo Ebola outbreak deepen community distrust](https://dosyahaber.com/post/burial-failures-in-congo-ebola-outbreak-deepen-community-distrust-17537384600139) (Dosya Haber)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 12 item(s) across 10 source(s); 1 official/primary-source item(s).
+- Topic size: 14 item(s) across 13 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) (CIDRAP); [Disease Outbreak News: Arboviral diseases (chikungunya, dengue, Zika) - Global](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa1V2Wk1Pdzl4UDZGTno2a1VUdEVCaE1zcVM2eUQtNzMwcm5iNEZkU0o4b2VjNVVwU0drcnJ6aTR3bHZDcjFYU0lvVUh1QXBqWndaYUtZa1BrS2l1RlpPaWZfVEJNeGdFenk0aFVvalBpckdzQ1oyM1ViTXBYSndlX0RYa2hpTHJIeFNNamxfZUtsUFd6a29uYnBKeWRUMGFIeUVIc1M5eGhUdw?oc=5) (ReliefWeb); [How to avoid dengue as Florida outbreak rises to 693 cases](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpxWHZpNnZpUW5nZXhGMUdfbjlOaFUwc1p5Q1N5NUh3cldfMV9IaURmczZfN0lUVmZsX1hUNVFGb0lZMjUycFJjYzFQOHBBd0ZobWoxSENGclRMWk1tZXpRb1lSMUx1d1I4dGtlSEFNRkdZX0djbkt6SmxNdnJrQUtzSXN0MWZkRy1zZlVKNm9lVmlxYzc5bC1QTXBoY0dMblNUNTFxQXhvWjAwdjl4UmN3cndNd1BCVW0tZlV3?oc=5) (Sarasota Herald-Tribune); [Dengue cases in Pakistan's Khyber Pakhtunkhwa surpass last year's total despite winter](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdExWSXF3Y1pRYTl2TEFiOVFpMHRLa1pUdjY1WG9XUGpYeEtSNFpNQm81NzRJTDdwSHc2ZTc2ZG1MRVNXcnl0SURwZ3JiMF85Q2h6NlJIX2ZQNEVzdXBFTVJEaGpQTW82eXBCcUJiLWFZNUxiekxubFRTRVpNa0Z2ZGo0M3ZLLUZjc2V0c0FBbmdBQzFQVEF3SVdvalRDUnpFNktoS192ZU9iWXNMWkQzOU51WDFuTXFFT0xnRXgzOGswUkxqU1dYeGZ2dkR1ck9qWWNF?oc=5) (ANI News)
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Dengue cases surge in Andes as El Niño threatens broader region](https://www.reuters.com/business/environment/dengue-cases-surge-andes-el-nio-threatens-broader-region-2026-12-09/) (Reuters); [Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5) (CIDRAP); [Florida: Local dengue cases top 500 in Hillsborough County](https://outbreaknewstoday.substack.com/p/florida-local-dengue-cases-top-500) (Outbreak News Today); [How to avoid dengue as Florida outbreak rises to 693 cases](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpxWHZpNnZpUW5nZXhGMUdfbjlOaFUwc1p5Q1N5NUh3cldfMV9IaURmczZfN0lUVmZsX1hUNVFGb0lZMjUycFJjYzFQOHBBd0ZobWoxSENGclRMWk1tZXpRb1lSMUx1d1I4dGtlSEFNRkdZX0djbkt6SmxNdnJrQUtzSXN0MWZkRy1zZlVKNm9lVmlxYzc5bC1QTXBoY0dMblNUNTFxQXhvWjAwdjl4UmN3cndNd1BCVW0tZlV3?oc=5) (Sarasota Herald-Tribune)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Polio and wastewater surveillance
-- Topic size: 7 item(s) across 6 source(s); 1 official/primary-source item(s).
+- Topic size: 9 item(s) across 8 source(s); 1 official/primary-source item(s).
 - Lead item: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa, 2026-11-27T16:06+00:00)
-- Detailed note: Download the bulletin to explore the work happening across the Region, the role of partnerships and country leadership, and how continued investments are helping reach more children, close immunity gaps and strengthen health systems. In each episode, two political heavyweights from across the EU face off to propose a diversity of opinions and spark conversations around the most important issues of EU affairs and...
-- Evidence notes: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa); [Measles genomes recovered from sewage: what whole-genome wastewater sequencing adds to outbreak tracking](https://news.google.com/rss/articles/CBMilwJBVV95cUxOUmdqZ3lfcTN1VTd2aGFyS3FZNXp6Z3B5WE1EVlFILWp6OHBuaWxtWEtzb1RjRFVwXy13REVBa1dsMXNUd3RQWjA0UjhSOHc2a3J6ZTFNdjJGVFFJMGhNNlYxdkllMEtKYVczUUdfSXFjX2FwNmhVazRXU2gwUnV5WjMxVTBONWRkcTM3NWFVNk5xTzlnRndfVnljMVdLYWthY1ZSemdlVUZ6dG02UGQzY2xQdVlGb2hNVzBzc2pOelFFUzJlaFo2b244TjlDZkQtZm9vcmF0cTZjM0pQaVlZZkJMbUhIWTdpcFdpQWV1LXQzdTZJblBpd1Z3QXY4cERCTXN1MWpLdDRFRnBfYkZmTnNBOWVlaG8?oc=5) (Envirotech Online); [Pakistan’s Final 2026 Polio Campaign to Reach More Than 45 Million Children](https://www.urdupoint.com/en/health/nationwide-polio-campaign-to-target-over-45-m-2305906.html) (UrduPoint); [The Stop Transmission of Polio (STOP) program contributes to sustain Polio eradication in South Sudan - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtS2tiZGFKWkNpaVg2d29Ca0dINEhuajFKdlh2TklYaGtMbGlrRlRVUUpaOE9XYzVXRzQ3Y2dJcjdvVTdEWVZjdHdrZHJtWDJHU092eThCUW5paTNvWllBdHpRSGk?oc=5) (WHO); [Zimbabwe Establishes Local Laboratory for Polio Surveillance | OMS | Bureau régional pour l'Afrique - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hT2JGS0drVjFQYVdINXczLVphODZtNUtqZmJZQ1M0N1Vkam5nTlFaQi01UXBXY1FqSy14dVJUcWNUVWo3dkpqcHlIc25CdTFITjZhUlQyZUF1c01MVkt1S19NSDdsQQ?oc=5) (WHO)
+- Detailed note: Download the bulletin to explore the work happening across the Region, the role of partnerships and country leadership, and how continued investments are helping reach more children, close immunity gaps and strengthen health systems.
+- Evidence notes: [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) (WHO Regional Office for Africa); [Measles genomes recovered from sewage: what whole-genome wastewater sequencing adds to outbreak tracking](https://www.envirotech-online.com/news/wastewater-analysis/155/international-environmental-technology/measles-sewage-whole-genome-wastewater-sequencing-outbreak-tracking-epidemiology/68864) (Envirotech Online); [Pakistan’s Final 2026 Polio Campaign to Reach More Than 45 Million Children](https://www.urdupoint.com/en/health/nationwide-polio-campaign-to-target-over-45-m-2305906.html) (UrduPoint); [The Stop Transmission of Polio (STOP) program contributes to sustain Polio eradication in South Sudan - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtS2tiZGFKWkNpaVg2d29Ca0dINEhuajFKdlh2TklYaGtMbGlrRlRVUUpaOE9XYzVXRzQ3Y2dJcjdvVTdEWVZjdHdrZHJtWDJHU092eThCUW5paTNvWllBdHpRSGk?oc=5) (WHO); [Wastewater sequencing enables scalable measles surveillance](https://news.google.com/rss/articles/CBMiX0FVX3lxTE83b2RlRWo2aUxuMnRXTTR2cXF6cGw2bXZYTnMtUUhrSkNzNy0xVlgzaTZaZlBZb243T0VoUHNYaVpEYzFaTThyVzlMekJ0cTFyZ3V4eHY4eklqVWlEc2NB?oc=5) (Nature)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Occupational and environmental epidemiology
-- Topic size: 5 item(s) across 3 source(s); 3 official/primary-source item(s).
+- Topic size: 4 item(s) across 2 source(s); 3 official/primary-source item(s).
 - Lead item: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR, 2026-12-08T18:00+00:00)
-- Detailed note: Weekly / December 3, 2026 / 75(47);688â692 David Holcomb, PhD 1 ; Shanna Miko, DNP 1 ; Ashley Wais, MPH 2 ; Jarett Beaudoin, MD 2 ; Haley McKeel 1 ; Jordan Putney 1 ,3 ; Nancy Strockbine, PhD 1 ; Alexis Roundtree 1 ,4 ; Amy Kahler, MS 1 ; Mia Mattioli, PhD 1 ( View author affiliations ) Shiga toxin–producing Escherichia coli (STEC) O157:H7 can be present in untreated recreational waters, amplified in the...
-- Evidence notes: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR); [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR); [HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974) (CDC MMWR); [Suspected Nipah exposure puts Telangana districts on high alert](https://freepresskashmir.news/2026/12/07/suspected-nipah-exposure-puts-telangana-districts-on-high-alert/amp/) (Free Press Kashmir); [OSHA investigating Worcester Resources amid infectious disease outbreak](https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0hpZU1IVTRiTzFIcFhlcEk2dS1PTnNfNkU1RFlKRUFzOXFUN09uZWgtYzQtMkh0WFVsNUdnaHNoZVp2NllRVXhMVlRpNDVDQUZaLVlvVzdvYzlKRnRfYWFYYktuN2NoUDlVTHZReDVsZFZ4QkotcjNTX3pLVmR2QnNweUpNT3NTSGlQV0gwSzRDLUJtWGx5S0NlVElJRGhrOXcxQURR0gG6AUFVX3lxTFBqWHBmUDY2dVB3YWtQQUI0ZDFwTDlQR3lteDVJeHlVejRzZ211S3p3a2taWXZ0VkJhM0hpVmVVOWJrWDVrWXRuSFdLU0RaQW1KckhOQnV0NFVjQnROTmtubFQ1Rmw2RGNWUm1nYl9hdUpGRzV2UXZza0w5NDUxU0l5UkNKeG5lSnQ4NV8wTlNfVk9KdExuS0pHNVVkTHd1UEJFVnROTEprc0IxcENjQzdleDBaLWwwcDZtdw?oc=5) (WABI)
+- Detailed note: This report describes data on confirmed and probably cases of pertussis in the U.S. This report describes community interventions during an outbreak of HIV infections among people who inject drugs in Maine. This report describes five STEC O157:H7 infections among children after exposure to untreated recreational water.
+- Evidence notes: [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR); [Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975) (CDC MMWR); [HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766974) (CDC MMWR); [OSHA investigating Worcester Resources amid infectious disease outbreak](https://www.wabi.tv/2026/12/07/osha-investigating-worcester-resources-amid-infectious-disease-outbreak/) (WABI)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
+### Historical epidemiology and ancient pathogens
+- Topic size: 3 item(s) across 3 source(s); 2 official/primary-source item(s).
+- Lead item: [Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43157489/) (PubMed Historical Pathogen Case Studies, 2026-12-04T00:00)
+- Detailed note: Following surgery, albendazole 400 mg twice daily (800 mg/day) was prescribed with meals for a planned six months, alongside periodic liver function tests and complete blood counts. Every effort was made to protect the patient's identity and confidentiality.clusion:Careful surgical management, appropriate antihelminthic therapy, and prolonged clinical and radiological follow-up are essential because osseous...
+- Evidence notes: [Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43157489/) (PubMed Historical Pathogen Case Studies); [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/) (PubMed Historical Epidemiology); [UN Health Chief Urges UN to Demand a Truce to Tackle Ebola Epidemic in Congo](https://www.usnews.com/news/world/articles/2026-12-09/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo) (U.S. News & World Report)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
+
 ### Miscellaneous signals
-- Topic size: 4 item(s) across 4 source(s); 2 official/primary-source item(s).
+- Topic size: 2 item(s) across 2 source(s); 1 official/primary-source item(s).
 - Lead item: [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC, 2026-12-07T14:22+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC); [Moderna’s Bundibugyo Ebola vaccine enters trial in DRC](https://www.cnbcafrica.com/2026/modernas-bundibugyo-ebola-vaccine-enters-trial-in-drc) (CNBC Africa); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama); [Australia's Electronic Immunization Register-Lessons for Middle Income Countries.](https://pubmed.ncbi.nlm.nih.gov/43148182/) (PubMed Infectious Disease Search)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Evidence notes: [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC); [Authorities race to contain spread of Nipah virus in southern India](https://www.reuters.com/business/healthcare-pharmaceuticals/authorities-race-contain-spread-nipah-southern-india-2026-12-09/) (Reuters)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 
 ## Last major outbreaks on file
@@ -341,7 +340,7 @@ Search window: 7 day(s) ending 2026-12-08
 - Date: 2026-12-08T18:00+00:00
 - URL: https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031
 - Category: Occupational and environmental epidemiology
-- Summary: However, after a low of fewer than 1,100 pertussis cases reported in 1976, a 99% reduction from the prevaccine era, pertussis incidence has increased over the past 50 years. Surveillance Summaries / December 10, 2026 / 75(8);1â13 Michelle M. Beginning in 2012, additional information was reported for pertussis-related deaths through a supplemental death worksheet, including clinical characteristics and clinical care received.
+- Summary: This report describes data on confirmed and probably cases of pertussis in the U.S.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -396,12 +395,22 @@ Search window: 7 day(s) ending 2026-12-08
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
+### Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.
+- Source: PubMed Historical Pathogen Case Studies
+- Date: 2026-12-04T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43157489/
+- Category: Historical epidemiology / ancient disease / paleopathology
+- Summary: Following surgery, albendazole 400 mg twice daily (800 mg/day) was prescribed with meals for a planned six months, alongside periodic liver function tests and complete blood counts. Every effort was made to protect the patient's identity and confidentiality.clusion:Careful surgical management, appropriate antihelminthic therapy, and prolonged clinical and radiological follow-up are essential because osseous echinococcosis is infiltrative and carries a substantial risk of local recurrence. A 47-year-old woman presented with activity-related pain and mild swelling of the proximal left leg, without trauma, fever, or constitutional symptoms.
+- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water
 - Source: CDC MMWR
 - Date: 2026-12-03T18:00+00:00
 - URL: https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=766975
 - Category: Occupational and environmental epidemiology
-- Summary: Weekly / December 3, 2026 / 75(47);688â692 David Holcomb, PhD 1 ; Shanna Miko, DNP 1 ; Ashley Wais, MPH 2 ; Jarett Beaudoin, MD 2 ; Haley McKeel 1 ; Jordan Putney 1 ,3 ; Nancy Strockbine, PhD 1 ; Alexis Roundtree 1 ,4 ; Amy Kahler, MS 1 ; Mia Mattioli, PhD 1 ( View author affiliations ) Shiga toxin–producing Escherichia coli (STEC) O157:H7 can be present in untreated recreational waters, amplified in the environment through circulation among wildlife, and persist in sediments. This report describes five STEC O157:H7 infections among children after exposure to untreated recreational water. A .gov website belongs to an official government organization in the United States.
+- Summary: This report describes five STEC O157:H7 infections among children after exposure to untreated recreational water.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -426,57 +435,47 @@ Search window: 7 day(s) ending 2026-12-08
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
-- Source: WHO Regional Office for Africa
-- Date: 2026-11-27T16:06+00:00
-- URL: https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026
-- Category: Outbreaks and emerging infections
-- Summary: Download the bulletin to explore the work happening across the Region, the role of partnerships and country leadership, and how continued investments are helping reach more children, close immunity gaps and strengthen health systems.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 
 ## Other notable readings
+- [WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)](https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026) | WHO Regional Office for Africa | 2026-11-27T16:06+00:00 | Outbreaks and emerging infections
+  Download the bulletin to explore the work happening across the Region, the role of partnerships and country leadership, and how continued investments are helping reach more children, close immunity gaps and strengthen health systems.
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
-- [News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....](https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak) | Texas Department of State Health Services News | Unknown | Policy, surveillance, and public health infrastructure
-  Learn more about the Sunset process and provide feedback. Limited detail was available from feed metadata alone.
-- [Moderna’s Bundibugyo Ebola vaccine enters trial in DRC](https://www.cnbcafrica.com/2026/modernas-bundibugyo-ebola-vaccine-enters-trial-in-drc) | CNBC Africa | 2026-12-08T22:39+00:00 | Outbreaks and emerging infections
+- [Dengue cases surge in Andes as El Niño threatens broader region](https://www.reuters.com/business/environment/dengue-cases-surge-andes-el-nio-threatens-broader-region-2026-12-09/) | Reuters | 2026-12-09T21:15+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [UN Health Chief Urges UN to Demand a Truce to Tackle Ebola Epidemic in Congo](https://www.usnews.com/news/world/articles/2026-12-09/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo) | U.S. News & World Report | 2026-12-09T20:23+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO Warns Fighting in the Congo Could Reverse Progress Against Ebola Outbreak](https://www.democracynow.org/2026/12/9/headlines/who_warns_renewed_fighting_in_the_congo_could_reverse_progress_against_ebola_outbreak) | Democracy Now! | 2026-12-09T16:06+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Authorities race to contain spread of Nipah virus in southern India](https://www.reuters.com/business/healthcare-pharmaceuticals/authorities-race-contain-spread-nipah-southern-india-2026-12-09/) | Reuters | 2026-12-09T15:26+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [India races to curb Nipah virus outbreak](https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak) | France 24 | 2026-12-09T13:33+00:00 | Outbreaks and emerging infections
+  Issued on: 09/12/2026 - 14:35 Modified: 09/12/2026 - 14:37 Authorities have quarantined over 400 people in southern India to contain the spread of the Nipah virus, launching sanitation drives and stepping ​up ‌testing after an outbreak in one district resulted in ⁠at least four deaths from the infection. Commonly spread to humans from infected bats or fruit contaminated by them, the Nipah ​virus can cause fever and brain inflammation and has a ​fatality rate of between 40% and 75%. One of your browser extensions seems to be blocking the video player from loading.
+- [Australia's Suspected Ebola Case Tests Negative, but Malaria Is Confirmed](https://www.latintimes.com/nsw-ebola-case-ruled-out-malaria-confirmed-602409) | Latin Times | 2026-12-09T02:16+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Burial failures in Congo Ebola outbreak deepen community distrust](https://dosyahaber.com/post/burial-failures-in-congo-ebola-outbreak-deepen-community-distrust-17537384600139) | Dosya Haber | 2026-12-08T22:18+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Nigeria declares Ebola outbreak over after 42-day monitoring period](https://qazinform.com/news/nigeria-declares-ebola-outbreak-over-after-42-day-monitoring-period-1c8c06) | Qazinform | 2026-12-08T20:37+00:00 | Outbreaks and emerging infections
+- [WHO warns of Ebola resurgence in eastern DR Congo as fighting cuts off health zones](https://www.intellinews.com/who-warns-of-ebola-resurgence-in-eastern-dr-congo-as-fighting-cuts-off-health-zones/) | IntelliNews | 2026-12-08T20:10+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [What should count as a measles-associated death? Disease-tracking group finalizes definition - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/count-measles-death-disease-tracking-group-finalizes-definition/story?id\=138750397) | ABC News - Breaking News, Latest News and Videos | 2026-12-08T20:37+00:00 | Outbreaks and emerging infections
+- [Third Ebola vaccine enters trial as DR Congo battles outbreak](https://eastleighvoice.co.ke/democratic-republic-of-congo/432973/third-ebola-vaccine-enters-trial-as-dr-congo-battles-outbreak) | The Eastleigh Voice | 2026-12-08T18:41+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’](https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths) | The Guardian | 2026-12-08T20:20+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [To settle grim debate, epidemiologists create new definition of measles deaths](https://www.nbcnews.com/health/health-news/settle-grim-debate-epidemiologists-create-new-definition-measles-death-rcna613321) | NBC News | 2026-12-08T20:17+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Third Ebola vaccine enters trial as DR Congo battles outbreak](https://eastleighvoice.co.ke/health/432973/third-ebola-vaccine-enters-trial-as-dr-congo-battles-outbreak) | The Eastleigh Voice | 2026-12-08T18:41+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [CIDRAP Op-Ed: A baby girl died of measles. Why won’t the CDC say whether it counted her?](https://www.cidrap.umn.edu/measles/cidrap-op-ed-baby-girl-died-measles-why-won-t-cdc-say-whether-it-counted-her) | CIDRAP | 2026-12-08T18:19+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Prominent public health association tells CDC to count all measles-related deaths reported by states](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEoxMnlCMURuVXVvN0FMbWtOZkdjczNUc0ozWmVrWkdOeXJEMV9iQUhhckZyRFBPbXl6X2xzdW1EaUwxbk5IUUZXcnVBWUxzV01qb1hZdHFTVkNCdzVscXlEQUl4T1ZMM2U5S2FGQUt2SksyUGZLMWVIWE9SQ1dZUUE4TjhOWFJla05VQjdTc1M3NGwtYUVBOU9Eb01IRFlKMkZkQWJ3cjRQNWVGamlieXk5eTkyUy12MmU1Rm5oWQ?oc=5) | CIDRAP | 2026-12-08T18:14+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [India on Nipah virus alert after deaths reported in southern state](https://www.indiasnews.net/news/279490503/india-on-nipah-virus-alert-after-deaths-reported-in-southern-state) | India's News.Net | 2026-12-08T17:14+00:00 | Outbreaks and emerging infections
-  The Nipah virus can cause fever and brain inflammation and has a reported fatality rate of between 40% and 75%. Two more deaths were also likely linked to the deadly disease, according to reports. On Tuesday, officials in the southern state of Telangana reported two deaths from the Nipah virus.
-- [FILE PHOTO: The psychologists helping Congo's Ebola patients survive isolation](https://lufkindailynews.com/news_reuters/top_news/file-photo-the-psychologists-helping-congos-ebola-patients-survive-isolation/image_1a0d1f98-6c18-57bd-ba87-2caf0861ccbc.html) | The Lufkin Daily News | 2026-12-08T16:56+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [US state health officials agree on measles death definition after Kennedy controversy](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeEFCcHpqdU9OVGlDMTJTMENJMkUwM1ByX21lZzh2bDg5UF9WdEpHbnlLbHpGN2RhWTdlOXhvLVNNOUowVnN6LU9aNmxEX21CR0F6U3ZaVmZ1bFZ6NHp4VHFWak1vR1FQeXI2anhJcEY4S0pkeWFRVUpXMlpyUTB4TTE4QUllRlQ2bzVtcVVMQ1JVSEFHSEpuSV9vN1F2VmE3Z3NMd1RGb1lhUUdkclZDcTB3ZWVnNlRjMmc4dURyUFY?oc=5) | Reuters | 2026-12-08T16:30+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [UNICEF seeks Ebola vaccine supplies as outbreak in Congo worsens](https://www.reuters.com/business/healthcare-pharmaceuticals/unicef-seeks-ebola-vaccine-supplies-outbreak-congo-worsens-2026-12-08/) | Reuters | 2026-12-08T16:30+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Disease Experts Approve National Criteria for Measles Deaths](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFpkdVdvQVJPZkl4eVZ4RlNlVUlHRzZWS3VpV2xuSXVKbW50WUpjOFBwY2Z2Y3RleEk5NzFNanEtSndOcEY2VFhPQjB0WTRZU2J5Y3U4WTRnaHdzMWtFbzlLVDc3cTJZU1NwZDFsTE9yN1IyZGhINkhHOXRyQzNudllGZkpiaHplSTBzaw?oc=5) | The New York Times | 2026-12-08T16:15+00:00 | Outbreaks and emerging infections
+- [DR Congo Ebola outbreak on track to surpass deadliest in history, says WHO](https://www.breakingnews.ie/world/dr-congo-ebola-outbreak-on-track-to-surpass-deadliest-in-history-says-who-1939228.html) | BreakingNews.ie | 2026-12-08T16:58+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right](https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo) | NPR | 2026-12-08T15:48+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [US measles death count climbs as cases surge](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGx1WHlrdkJQVnQ1d01GbTNCWElVZUtUenVEemJHUkc0S2E3cDdmQjhiNTFvY180S2MzNmkzbzM0ejZGYVpPeFgza3BFVVZzbG9wR2JwZmhYTWVmNzVQbXdSb051QWtHUU9hQ1A5WXJOcVpMN3QydkhVX1NqRWNfSkVTbG8tQUNYRzhaX1RBTl9kTWFMbG9hNHZB?oc=5) | Reuters | 2026-12-08T15:25+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [What counts as a measles death? US group says state officials should make the call](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX0xjYkt3QTRHNWtfVk8wQU9uWE8xVUNIaHI4YUQwNk02YlF6SUxZZW1YOVliT2ZWdE5mZk9pMlVKSkE5d3IzYTBPN1k0bVpKQzRSUGJSQ1BpanMyQ2VZREhQeTczZkhLV3MxQklDR2FSTFIzMTQ1LXhraTVna2lLR2c0eXZydkFBSWt0WkcwdEEyRThLZWFWaW1iMjRRaGFxNW15QUpodHl0RXppVUpVdGVMTzAzZV94aS1MN0diMzlvMjZ3SnB0SA?oc=5) | The Guardian | 2026-12-08T15:15+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [Nigeria ends Ebola outbreak after stopping further transmission - WHO | Regional Office for Africa](https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission) | WHO | 2026-12-08T12:43+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak](https://kdhnews.com/news/world/congo-schools-conduct-ebola-checks-and-awareness-programs-to-keep-children-safe-during-outbreak/article_d3d5a62c-68b9-5a35-ac9b-ebe799b21ce9.html) | The Killeen Daily Herald | 2026-12-08T09:07+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Nigeria Declared Ebola-Free After No New Cases Since October](https://allafrica.com/stories/202612080005.html) | allAfrica.com | 2026-12-08T05:01+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658) | ABC News - Breaking News, Latest News and Videos | 2026-12-07T21:53+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ebola deaths hit highest weekly toll in months](https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months) | CIDRAP | 2026-12-07T21:24+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ebola's deadly journey: From 1976 outbreaks to Kenya's first case](https://www.standardmedia.co.ke/health/health-science/article/2001559937/ebolas-deadly-journey-from-1976-outbreaks-to-kenyas-first-ca) | www.standardmedia.co.ke | 2026-12-07T21:00+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-07T19:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -486,29 +485,38 @@ Search window: 7 day(s) ending 2026-12-08
   Journal/preprint server: Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43150610/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43150610/
+- [Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43157489/)
+  Source: PubMed Historical Pathogen Case Studies
+  DOI: 10.2147/IMCRJ.S652605
+  Journal/preprint server: International medical case reports journal
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43157489/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43157489/
 - [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/)
   Source: PubMed Historical Epidemiology
   DOI: 10.3760/cma.j.cn112144-20260122-00041
   Journal/preprint server: Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43127880/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43127880/
-- [Australia's Electronic Immunization Register-Lessons for Middle Income Countries.](https://pubmed.ncbi.nlm.nih.gov/43148182/)
+- [Prevalence and clinical impact of hypocalcemia in pediatric COVID-19 patients: A cross-sectional study in Iran.](https://pubmed.ncbi.nlm.nih.gov/43156876/)
   Source: PubMed Infectious Disease Search
-  DOI: 10.1080/23288604.2026.2763150
-  Journal/preprint server: Health systems and reform
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43148182/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43148182/
+  DOI: 10.1007/s40200-026-02139-4
+  Journal/preprint server: Journal of diabetes and metabolic disorders
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43156876/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43156876/
 
 ## Historical epi / weird epi corner
 - [[Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].](https://pubmed.ncbi.nlm.nih.gov/43150610/) | PubMed Historical Pathogen Case Studies
   The form of evidence has shifted from case-based conviction to probabilistic assessment, and the rise of RCTs to the top of the evidence hierarchy is a historical product of particular institutional contexts. This article examines that history through three epistemological questions: Who is qualified to determine efficacy? Whose interests do efficacy criteria serve?
+- [Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43157489/) | PubMed Historical Pathogen Case Studies
+  Following surgery, albendazole 400 mg twice daily (800 mg/day) was prescribed with meals for a planned six months, alongside periodic liver function tests and complete blood counts. Every effort was made to protect the patient's identity and confidentiality.clusion:Careful surgical management, appropriate antihelminthic therapy, and prolonged clinical and radiological follow-up are essential because osseous echinococcosis is infiltrative and carries a substantial risk of local recurrence. A 47-year-old woman presented with activity-related pain and mild swelling of the proximal left leg, without trauma, fever, or constitutional symptoms.
 - [[Bioarchaeological research on human teeth].](https://pubmed.ncbi.nlm.nih.gov/43127880/) | PubMed Historical Epidemiology
   Integrated approaches involving morphology, histology, imaging, paleoproteomics, and ancient DNA analysis further facilitate the investigation of ancient human health, diet, mobility, and pathogen evolution. Microorganisms, proteins, and genetic materials preserved in dental calculus, pulp, and cementum provide evidences for reconstructing the life and disease histories of past populations, in order to offer historical references for research on modern oral and systemic diseases. Heritable characteristics, including dental morphology, crown structure, and tooth size, can be used for population classification, assessment of biological affinity, and reconstruction of evolutionary sequences.
 - [Burial failures in Congo Ebola outbreak deepen community distrust](https://dosyahaber.com/post/burial-failures-in-congo-ebola-outbreak-deepen-community-distrust-17537384600139) | Dosya Haber
   Limited detail was available from feed metadata alone.
+- [Kogi trains Rapid Response Team on safe burial of Ebola, VHF victims](https://kogistate.gov.ng/kogi-trains-rapid-response-team-on-safe-burial-of-ebola-vhf-victims/) | Kogi State Government
+  Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
-- Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
 - Occupational epidemiology angle: when workplace exposure reports become early-warning public-health signals.
 - Historical epi angle: how ancient-pathogen papers can sharpen modern outbreak interpretation.
 - Speculative: build a recurring segment on what official surveillance channels emphasized today versus what headlines emphasized.
