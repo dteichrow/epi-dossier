@@ -3,24 +3,25 @@
   "editor_summary": {
     "major_publisher_families_seen": [
       "ABC News",
+      "BBC",
       "CIDRAP",
       "NPR",
       "Reuters"
     ],
-    "metadata_only_count": 72,
+    "metadata_only_count": 73,
     "sources_cached": 0,
     "sources_failed": 0,
-    "sources_live": 86,
+    "sources_live": 89,
     "story_count_change": 6,
-    "wrapper_only_count": 8
+    "wrapper_only_count": 7
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 86,
+    "live": 89,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-09T14:26:52",
+  "generated_at": "2026-12-10T20:22:43",
   "source_failures": []
 }
