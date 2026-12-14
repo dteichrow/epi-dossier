@@ -1,7 +1,7 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2026-12-13
-Generated at: 2026-12-13T10:27
-Search window: 7 day(s) ending 2026-12-13
+Date: 2026-12-14
+Generated at: 2026-12-14T00:17
+Search window: 7 day(s) ending 2026-12-14
 
 ## Executive scan
 - [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies; 2026-12-11T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
@@ -12,7 +12,7 @@ Search window: 7 day(s) ending 2026-12-13
 - [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR; 2026-12-08T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) (WHO Regional Office for Africa; 2026-12-08T11:18+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa; 2026-12-07T15:40+00:00; Outbreaks and emerging infections; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (71), Policy, surveillance, and public health infrastructure (7), Historical epidemiology / ancient disease / paleopathology (4)
+- Category mix: Outbreaks and emerging infections (67), Policy, surveillance, and public health infrastructure (7), Historical epidemiology / ancient disease / paleopathology (3)
 
 ## Ongoing stories and what changed
 ### Occupational and environmental epidemiology
@@ -24,13 +24,13 @@ Search window: 7 day(s) ending 2026-12-13
 
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 46 item(s) across 39 source(s).
+- Newly tracked story cluster: 43 item(s) across 34 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 25 item(s) across 23 source(s).
+- Newly tracked story cluster: 26 item(s) across 25 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
@@ -40,27 +40,21 @@ Search window: 7 day(s) ending 2026-12-13
 - Monitoring: The Historical and Cultural Burden of Vitiligo.
 - PubMed Historical Pathogen Case Studies now explicitly uses investigation or monitoring language.
 
-### Tuberculosis and antimicrobial resistance
-- Lead item: [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 2 item(s) across 2 source(s).
-- Monitoring: Health Systems and Services Cluster: 2025 highlights
-- The linked sources provide the current reporting record; this entry does not establish a new development.
-
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 46 item(s) across 39 source(s); 2 official/primary-source item(s).
+- Topic size: 43 item(s) across 34 source(s); 2 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) (DW.com); [DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://eastleighvoice.co.ke/democratic-republic-of-congo/434190/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases) (The Eastleigh Voice); [Number of Ebola Cases in DR Congo Exceeds 13,000](https://www.maliweb.net/en/health/dr-congo-ebola-cases-exceed-13000-3122595.html) (Maliweb)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) (NDTV); [DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://eastleighvoice.co.ke/democratic-republic-of-congo/434190/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases) (The Eastleigh Voice); [Number of Ebola Cases in DR Congo Exceeds 13,000](https://www.maliweb.net/en/health/dr-congo-ebola-cases-exceed-13000-3122595.html) (Maliweb)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 25 item(s) across 23 source(s); 1 official/primary-source item(s).
+- Topic size: 26 item(s) across 25 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
-- Detailed note: Cumulative infections from the start of 2026 through week 48 reached 53,872, with weekly caseloads consistently hovering between 2,100 and 2,300 over recent months. Photo: VNA According to the municipal Centre for Disease Control (HCDC), the city recorded 2,317 new dengue cases in week 48 of 2026, up 3.4% from the previous four-week average. To date, 59 locally acquired dengue infections have been reported to the...
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Ho Chi Minh City’s dengue cases top 2,300 a week in unusual year-end surge - Tuoi Tre News | The News Gateway to Vietnam](https://news.tuoitre.vn/ho-chi-minh-citys-dengue-cases-top-2300-a-week-in-unusual-year-end-surge-103261213182225782.htm) (Tuoi Tre News); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) (The Guardian); [Is Florida's dengue outbreak over? Case rise slower after records set](https://www.heraldtribune.com/story/news/2026/12/10/florida-dengue-cases-reach-record-new-infections-slow/93179484007/) (Sarasota Herald-Tribune)
+- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Case rise slower after records set Sarasota Herald-Tribune Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Florida's dengue outbreak is waning, but experts worry the disease could be taking root - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/floridas-dengue-outbreak-waning-experts-worry-disease-taking-138853018) (ABC News - Breaking News, Latest News and Videos); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak) (The Guardian); [Is Florida's dengue outbreak over? Case rise slower after records set](https://www.heraldtribune.com/story/news/2026/12/10/florida-dengue-cases-reach-record-new-infections-slow/93179484007/) (Sarasota Herald-Tribune)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -80,14 +74,6 @@ Search window: 7 day(s) ending 2026-12-13
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Nipah virus disease
-- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [Nepal steps up surveillance after Nipah virus outbreak in India](https://asianews.network/nepal-steps-up-surveillance-after-nipah-virus-outbreak-in-india/) (Asia News Network, 2026-12-11T02:34+00:00)
-- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [Nepal steps up surveillance after Nipah virus outbreak in India](https://asianews.network/nepal-steps-up-surveillance-after-nipah-virus-outbreak-in-india/) (Asia News Network); [Five dead in India Nipah virus outbreak](https://thesun.my/news/five-dead-in-india-nipah-virus-outbreak/) (The Sun Malaysia)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
-
 ### Occupational and environmental epidemiology
 - Topic size: 2 item(s) across 1 source(s); 2 official/primary-source item(s).
 - Lead item: [Severe Pertussis](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036) (CDC MMWR, 2026-12-10T18:00+00:00)
@@ -95,6 +81,14 @@ Search window: 7 day(s) ending 2026-12-13
 - Evidence notes: [Severe Pertussis](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036) (CDC MMWR); [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Source diversity is limited so corroboration is thin. Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Nipah virus disease
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [India's Nipah outbreak focuses attention on vaccine options](https://pharmaphorum.com/news/indias-nipah-outbreak-focuses-attention-vaccine-options) (pharmaphorum, 2026-12-10T15:15+00:00)
+- Detailed note: As the number of deaths attributed to the outbreak of Nipah virus in India reaches five, with almost 700 cases suspected, public health measures are being stepped up to contain the threat.
+- Evidence notes: [India's Nipah outbreak focuses attention on vaccine options](https://pharmaphorum.com/news/indias-nipah-outbreak-focuses-attention-vaccine-options) (pharmaphorum); [Five dead in India Nipah virus outbreak](https://thesun.my/news/five-dead-in-india-nipah-virus-outbreak/) (The Sun Malaysia)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 
 ## Last major outbreaks on file
@@ -424,27 +418,21 @@ Search window: 7 day(s) ending 2026-12-13
 - Caveats / uncertainty: Usable source detail was limited after cleanup.
 - Relevance score: 5/5
 
-### [Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].
-- Source: PubMed Historical Pathogen Case Studies
-- Date: 2026-12-07T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/43150610/
-- Category: Historical epidemiology / ancient disease / paleopathology
-- Summary: The form of evidence has shifted from case-based conviction to probabilistic assessment, and the rise of RCTs to the top of the evidence hierarchy is a historical product of particular institutional contexts. This article examines that history through three epistemological questions: Who is qualified to determine efficacy? Whose interests do efficacy criteria serve?
-- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
+### Ebola disease: Multi-country outbreak 2026
+- Source: ECDC News
+- Date: 2026-12-04T17:36+01:00
+- URL: https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026
+- Category: Policy, surveillance, and public health infrastructure
+- Summary: Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
 
 ## Other notable readings
-- [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) | ECDC News | 2026-12-04T17:36+01:00 | Policy, surveillance, and public health infrastructure
-  Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
-- [Delivering protection against polio and cholera amid conflict in Sudan](https://www.emro.who.int/sdn/sudan-news/delivering-protection-against-polio-and-cholera-amid-conflict-in-sudan.html) | World Health Organization (WHO) | 2026-12-13T12:22+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ho Chi Minh City’s dengue cases top 2,300 a week in unusual year-end surge - Tuoi Tre News | The News Gateway to Vietnam](https://news.tuoitre.vn/ho-chi-minh-citys-dengue-cases-top-2300-a-week-in-unusual-year-end-surge-103261213182225782.htm) | Tuoi Tre News | 2026-12-13T11:20+00:00 | Outbreaks and emerging infections
-  Cumulative infections from the start of 2026 through week 48 reached 53,872, with weekly caseloads consistently hovering between 2,100 and 2,300 over recent months. Photo: VNA According to the municipal Centre for Disease Control (HCDC), the city recorded 2,317 new dengue cases in week 48 of 2026, up 3.4% from the previous four-week average. Dengue fever infections in Ho Chi Minh City remain at an alarming level of more than 2,300 cases per week in December, defying traditional year-end declines due to climate change, unseasonal rains, and shifting community immunity.
-- [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-12T17:00+00:00 | Outbreaks and emerging infections
+- [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) | NDTV | 2026-12-14T04:57+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://eastleighvoice.co.ke/democratic-republic-of-congo/434190/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases) | The Eastleigh Voice | 2026-12-12T16:30+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -454,27 +442,33 @@ Search window: 7 day(s) ending 2026-12-13
   Limited detail was available from feed metadata alone.
 - [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) | PBS | 2026-12-11T22:13+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
+- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-11T21:58+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [DR Congo: Ebola cases top 13,000 as fighting hampers response](https://news.un.org/en/story/2026/12/1168991) | UN News | 2026-12-11T20:03+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) | The Guardian | 2026-12-11T18:56+00:00 | Outbreaks and emerging infections
+- [Florida's dengue outbreak is waning, but experts worry the disease could be taking root - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/floridas-dengue-outbreak-waning-experts-worry-disease-taking-138853018) | ABC News - Breaking News, Latest News and Videos | 2026-12-11T19:03+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak) | The Guardian | 2026-12-11T18:56+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Congo’s Ebola cases exceed 13,000 as insecurity hampers the response](https://www.cnbcafrica.com/2026/congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response) | CNBC Africa | 2026-12-11T16:57+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola Outbreak In DR Congo Worsens With 13,000 Confirmed Cases Amid Attacks On Health Workers](https://saharareporters.com/2026/12/11/ebola-outbreak-dr-congo-worsens-13000-confirmed-cases-amid-attacks-health-workers) | Sahara Reporters | 2026-12-11T16:41+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
+- [DR Congo Ebola cases top 13,000 as insecurity plagues affected areas](https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas) | Al Jazeera | 2026-12-11T15:06+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Ebola outbreak in Congo tops 13,000 confirmed cases - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888) | ABC News - Breaking News, Latest News and Videos | 2026-12-11T13:55+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola outbreak in Congo worsens as cases top 13,000](https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000) | Euronews | 2026-12-11T12:50+00:00 | Policy, surveillance, and public health infrastructure
+- [Ebola outbreak in Congo worsens as cases top 13,000](https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000) | Euronews.com | 2026-12-11T12:50+00:00 | Policy, surveillance, and public health infrastructure
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak in Congo tops 13,000 confirmed cases](https://kdhnews.com/living/health/ebola-outbreak-in-congo-tops-13-000-confirmed-cases/article_3278ea01-14e0-5be8-b43c-291f3c3d221f.html) | The Killeen Daily Herald | 2026-12-11T12:46+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola cases in Democratic Republic of Congo surpass 13,000](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzJySjBXTFY4M2dTNzZCOWcxX0NqeHBwcTh5Y21lTF95RVhfTGFiOGQtSUx6eHNUTU5UX21SZ1g3WlNhYWU0NDZJb19ad1hTWmJnbTZBdl9WSm0zb3RXSTFoT2dnZlhoX2ZjVnpNNnhpV0pQLTRpYkJCOHlXY3dxcG9ncDZSclJIUS1JaVFqMHVHY2xOLTJOUl9HWFRQVzNHWWkzd1A5SQ?oc=5) | Türkiye Today | 2026-12-11T11:07+00:00 | Outbreaks and emerging infections
+- [DR Congo Ebola Outbreak Exceeds 13,000 Cases as Death Toll Rises](https://allafrica.com/view/group/main/main/id/00099141.html) | allAfrica.com | 2026-12-11T12:15+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ebola cases in Democratic Republic of Congo surpass 13,000](https://www.turkiyetoday.com/lifestyle/ebola-cases-in-democratic-republic-of-congo-surpass-13000-3234310) | Türkiye Today | 2026-12-11T11:07+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Confirmed Ebola cases in DR Congo top 13,000: authorities](https://iol.co.za/news/africa/2026-12-11-confirmed-ebola-cases-in-dr-congo-top-13000-authorities/) | IOL | 2026-12-11T09:47+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [In the DRC, the Ebola epidemic passes 13,000 cases as armed violence hampers the health response](https://www.letemps.ch/en/world/africa/in-the-drc-the-ebola-epidemic-passes-13-000-cases-as-armed-violence-hampers-the-health-response) | Le Temps | 2026-12-11T08:54+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Nepal steps up surveillance after Nipah virus outbreak in India](https://asianews.network/nepal-steps-up-surveillance-after-nipah-virus-outbreak-in-india/) | Asia News Network | 2026-12-11T02:34+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -502,12 +496,6 @@ Search window: 7 day(s) ending 2026-12-13
   Journal/preprint server: Journal of child & adolescent trauma
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43169089/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43169089/
-- [[Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].](https://pubmed.ncbi.nlm.nih.gov/43150610/)
-  Source: PubMed Historical Pathogen Case Studies
-  DOI: 10.3724/zdxbyxb-2026-0380
-  Journal/preprint server: Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43150610/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43150610/
 
 ## Historical epi / weird epi corner
 - [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) | PubMed Historical Pathogen Case Studies
@@ -516,8 +504,8 @@ Search window: 7 day(s) ending 2026-12-13
   Advances in ancient pathogen genomics are now revealing not just the presence of past pathogens and disease outbreaks but also coinfections and diverse pathogen lineages-some extinct-with different geographical distributions than their modern relatives. Ancient DNA is unearthing the hidden narratives of culturally consequential infectious agents, and future research promises to provide even greater insights, as we take advantage of the palaeoproteome and ancient RNA. Archaeoscience is proving to be a powerful tool for revealing the biological and social dimensions of infectious disease as we prepare for future pandemic threats.
 - [Traditional Applications, Phytochemistry, Pharmacological Effects, Toxicity and Quality Control of Gleditsiae Spina: A Review.](https://pubmed.ncbi.nlm.nih.gov/43160453/) | PubMed Historical Pathogen Case Studies
   To date, 181 compounds have been identified, including flavonoids, terpenoids, steroids, phenylpropanoids, phenolic acids and other aromatic compounds, and aliphatic compounds. Related literature was searched across multiple bibliographic databases and publisher platforms using Gleditsiae Spina and its source plant as search terms, with the search conducted through November 2026. However, the available evidence is derived predominantly from in vitro experiments and crude extract studies, while in vivo validation of individual compounds and investigations into structure-activity relationships remain limited.
-- [[Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].](https://pubmed.ncbi.nlm.nih.gov/43150610/) | PubMed Historical Pathogen Case Studies
-  The form of evidence has shifted from case-based conviction to probabilistic assessment, and the rise of RCTs to the top of the evidence hierarchy is a historical product of particular institutional contexts. This article examines that history through three epistemological questions: Who is qualified to determine efficacy? Whose interests do efficacy criteria serve?
+- [DR Congo Ebola cases top 13,000 as insecurity plagues affected areas](https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas) | Al Jazeera
+  Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
 - Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
