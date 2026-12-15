@@ -10,20 +10,20 @@
       "PBS",
       "Reuters"
     ],
-    "metadata_only_count": 68,
+    "metadata_only_count": 67,
     "sources_cached": 0,
     "sources_failed": 0,
-    "sources_live": 80,
+    "sources_live": 79,
     "story_count_change": 4,
     "wrapper_only_count": 5
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 80,
+    "live": 79,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-14T00:17:56",
+  "generated_at": "2026-12-14T21:40:17",
   "source_failures": []
 }

@@ -1,20 +1,27 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-14
-Generated at: 2026-12-14T00:17
+Generated at: 2026-12-14T21:40
 Search window: 7 day(s) ending 2026-12-14
 
 ## Executive scan
+- [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies; 2026-12-14T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies; 2026-12-11T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Severe Pertussis](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036) (CDC MMWR; 2026-12-10T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Ancient evolution of human pathogens.](https://pubmed.ncbi.nlm.nih.gov/43165683/) (PubMed Historical Epidemiology; 2026-12-10T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- [Traditional Applications, Phytochemistry, Pharmacological Effects, Toxicity and Quality Control of Gleditsiae Spina: A Review.](https://pubmed.ncbi.nlm.nih.gov/43160453/) (PubMed Historical Pathogen Case Studies; 2026-12-09T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
+- [Traditional applications, phytochemistry, pharmacological effects, toxicity and quality control of Gleditsiae Spina: A review.](https://pubmed.ncbi.nlm.nih.gov/43160453/) (PubMed Historical Pathogen Case Studies; 2026-12-09T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Good Enough Fathering: Fathers' Wartime Experiences and Perceptions of Parenthood.](https://pubmed.ncbi.nlm.nih.gov/43169089/) (PubMed Infectious Disease Search; 2026-12-09T00:00; Major epidemiology studies; relevance 5/5)
 - [Surveillance Summaries: Pertussis Surveillance](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767031) (CDC MMWR; 2026-12-08T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) (WHO Regional Office for Africa; 2026-12-08T11:18+00:00; Outbreaks and emerging infections; relevance 5/5)
-- [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa; 2026-12-07T15:40+00:00; Outbreaks and emerging infections; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (67), Policy, surveillance, and public health infrastructure (7), Historical epidemiology / ancient disease / paleopathology (3)
+- Category mix: Outbreaks and emerging infections (66), Policy, surveillance, and public health infrastructure (6), Historical epidemiology / ancient disease / paleopathology (4)
 
 ## Ongoing stories and what changed
+### Historical epidemiology and ancient pathogens
+- Lead item: [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies)
+- Newly tracked story cluster: 4 item(s) across 2 source(s).
+- Monitoring: MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.
+- PubMed Historical Pathogen Case Studies now explicitly uses investigation or monitoring language.
+- PubMed Historical Pathogen Case Studies now foregrounds vaccination or vaccine policy in the story.
+
 ### Occupational and environmental epidemiology
 - Lead item: [Severe Pertussis](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036) (CDC MMWR)
 - Newly tracked story cluster: 2 item(s) across 1 source(s).
@@ -24,53 +31,39 @@ Search window: 7 day(s) ending 2026-12-14
 
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 43 item(s) across 34 source(s).
+- Newly tracked story cluster: 42 item(s) across 35 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 26 item(s) across 25 source(s).
+- Newly tracked story cluster: 26 item(s) across 26 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The linked sources provide the current reporting record; this entry does not establish a new development.
-
-### Historical epidemiology and ancient pathogens
-- Lead item: [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies)
-- Newly tracked story cluster: 3 item(s) across 2 source(s).
-- Monitoring: The Historical and Cultural Burden of Vitiligo.
-- PubMed Historical Pathogen Case Studies now explicitly uses investigation or monitoring language.
 
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 43 item(s) across 34 source(s); 2 official/primary-source item(s).
+- Topic size: 42 item(s) across 35 source(s); 2 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) (NDTV); [DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://eastleighvoice.co.ke/democratic-republic-of-congo/434190/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases) (The Eastleigh Voice); [Number of Ebola Cases in DR Congo Exceeds 13,000](https://www.maliweb.net/en/health/dr-congo-ebola-cases-exceed-13000-3122595.html) (Maliweb)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) (DW.com); [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) (NDTV); [DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://eastleighvoice.co.ke/democratic-republic-of-congo/434190/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases) (The Eastleigh Voice)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 26 item(s) across 25 source(s); 1 official/primary-source item(s).
+- Topic size: 26 item(s) across 26 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
-- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Case rise slower after records set Sarasota Herald-Tribune Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Florida's dengue outbreak is waning, but experts worry the disease could be taking root - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/floridas-dengue-outbreak-waning-experts-worry-disease-taking-138853018) (ABC News - Breaking News, Latest News and Videos); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak) (The Guardian); [Is Florida's dengue outbreak over? Case rise slower after records set](https://www.heraldtribune.com/story/news/2026/12/10/florida-dengue-cases-reach-record-new-infections-slow/93179484007/) (Sarasota Herald-Tribune)
+- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Case rise slower after records set Bradenton Herald Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Florida's dengue outbreak is waning, but experts worry the disease could be taking root - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/floridas-dengue-outbreak-waning-experts-worry-disease-taking-138853018) (ABC News - Breaking News, Latest News and Videos); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak) (The Guardian); [Is Florida's dengue outbreak over? Case rise slower after records set](https://www.bradenton.com/news/state/florida/article318499357.html) (Bradenton Herald)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Historical epidemiology and ancient pathogens
-- Topic size: 3 item(s) across 2 source(s); 3 official/primary-source item(s).
-- Lead item: [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies, 2026-12-11T00:00)
-- Detailed note: Vitiligo is a chronic autoimmune disease affecting 0.5-1% of the global population, yet it continues to be misclassified as a cosmetic condition despite well-documented psychosocial burden, including high rates of depression, anxiety, and quality of life impairment. To date, 181 compounds have been identified, including flavonoids, terpenoids, steroids, phenylpropanoids, phenolic acids and other aromatic...
-- Evidence notes: [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies); [Ancient evolution of human pathogens.](https://pubmed.ncbi.nlm.nih.gov/43165683/) (PubMed Historical Epidemiology); [Traditional Applications, Phytochemistry, Pharmacological Effects, Toxicity and Quality Control of Gleditsiae Spina: A Review.](https://pubmed.ncbi.nlm.nih.gov/43160453/) (PubMed Historical Pathogen Case Studies)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It also has value for historical epidemiology and blog-idea generation.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
-
-### Miscellaneous signals
-- Topic size: 3 item(s) across 3 source(s); 2 official/primary-source item(s).
-- Lead item: [Good Enough Fathering: Fathers' Wartime Experiences and Perceptions of Parenthood.](https://pubmed.ncbi.nlm.nih.gov/43169089/) (PubMed Infectious Disease Search, 2026-12-09T00:00)
-- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Good Enough Fathering: Fathers' Wartime Experiences and Perceptions of Parenthood.](https://pubmed.ncbi.nlm.nih.gov/43169089/) (PubMed Infectious Disease Search); [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC); [Kuwait restricts entry for travellers from three African nations over Ebola concerns](https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html) (Onmanorama)
+- Topic size: 4 item(s) across 2 source(s); 4 official/primary-source item(s).
+- Lead item: [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies, 2026-12-14T00:00)
+- Detailed note: Eligible contacts, paucibacillary patients and multibacillary patients who have completed ≥6 months of multidrug therapy (MDT) will receive two MIP doses at 0 and 6 months, whereas newly diagnosed multibacillary patients and those who have received less than 6 months of MDT will receive three MIP doses at 0, 6 and 12 months. Clinical Trials Registry-India (CTRI/2024/12/078292), prospectively registered on 18...
+- Evidence notes: [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies); [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies); [Ancient evolution of human pathogens.](https://pubmed.ncbi.nlm.nih.gov/43165683/) (PubMed Historical Epidemiology); [Traditional applications, phytochemistry, pharmacological effects, toxicity and quality control of Gleditsiae Spina: A review.](https://pubmed.ncbi.nlm.nih.gov/43160453/) (PubMed Historical Pathogen Case Studies)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
@@ -82,13 +75,21 @@ Search window: 7 day(s) ending 2026-12-14
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Source diversity is limited so corroboration is thin. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Nipah virus disease
-- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [India's Nipah outbreak focuses attention on vaccine options](https://pharmaphorum.com/news/indias-nipah-outbreak-focuses-attention-vaccine-options) (pharmaphorum, 2026-12-10T15:15+00:00)
-- Detailed note: As the number of deaths attributed to the outbreak of Nipah virus in India reaches five, with almost 700 cases suspected, public health measures are being stepped up to contain the threat.
-- Evidence notes: [India's Nipah outbreak focuses attention on vaccine options](https://pharmaphorum.com/news/indias-nipah-outbreak-focuses-attention-vaccine-options) (pharmaphorum); [Five dead in India Nipah virus outbreak](https://thesun.my/news/five-dead-in-india-nipah-virus-outbreak/) (The Sun Malaysia)
+### Miscellaneous signals
+- Topic size: 2 item(s) across 2 source(s); 2 official/primary-source item(s).
+- Lead item: [Good Enough Fathering: Fathers' Wartime Experiences and Perceptions of Parenthood.](https://pubmed.ncbi.nlm.nih.gov/43169089/) (PubMed Infectious Disease Search, 2026-12-09T00:00)
+- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
+- Evidence notes: [Good Enough Fathering: Fathers' Wartime Experiences and Perceptions of Parenthood.](https://pubmed.ncbi.nlm.nih.gov/43169089/) (PubMed Infectious Disease Search); [Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity](https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/) (Africa CDC)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
+- Caveats / uncertainty: These notes are limited to source text collected in this run.
+
+### Polio and wastewater surveillance
+- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
+- Lead item: [Pakistan: Two polio workers shot dead in Khyber Pakhtunkhwa's Bajaur](https://www.thehawk.in/news/world/pakistan/pakistan-two-polio-workers-shot-dead-in-khyber-pakhtunkhwas-bajaur) (The Hawk, 2026-12-14T09:46+00:00)
+- Detailed note: Cluster remains active across 1 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [Pakistan: Two polio workers shot dead in Khyber Pakhtunkhwa's Bajaur](https://www.thehawk.in/news/world/pakistan/pakistan-two-polio-workers-shot-dead-in-khyber-pakhtunkhwas-bajaur) (The Hawk)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 
 ## Last major outbreaks on file
@@ -328,6 +329,16 @@ Search window: 7 day(s) ending 2026-12-14
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
+### MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.
+- Source: PubMed Historical Pathogen Case Studies
+- Date: 2026-12-14T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43187200/
+- Category: Historical epidemiology / ancient disease / paleopathology
+- Summary: Eligible contacts, paucibacillary patients and multibacillary patients who have completed ≥6 months of multidrug therapy (MDT) will receive two MIP doses at 0 and 6 months, whereas newly diagnosed multibacillary patients and those who have received less than 6 months of MDT will receive three MIP doses at 0, 6 and 12 months. Clinical Trials Registry-India (CTRI/2024/12/078292), prospectively registered on 18 December 2024. Approximately 600 leprosy index patients and up to 12 000 eligible contacts will be enrolled.
+- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### The Historical and Cultural Burden of Vitiligo.
 - Source: PubMed Historical Pathogen Case Studies
 - Date: 2026-12-11T00:00
@@ -358,7 +369,7 @@ Search window: 7 day(s) ending 2026-12-14
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Traditional Applications, Phytochemistry, Pharmacological Effects, Toxicity and Quality Control of Gleditsiae Spina: A Review.
+### Traditional applications, phytochemistry, pharmacological effects, toxicity and quality control of Gleditsiae Spina: A review.
 - Source: PubMed Historical Pathogen Case Studies
 - Date: 2026-12-09T00:00
 - URL: https://pubmed.ncbi.nlm.nih.gov/43160453/
@@ -418,20 +429,16 @@ Search window: 7 day(s) ending 2026-12-14
 - Caveats / uncertainty: Usable source detail was limited after cleanup.
 - Relevance score: 5/5
 
-### Ebola disease: Multi-country outbreak 2026
-- Source: ECDC News
-- Date: 2026-12-04T17:36+01:00
-- URL: https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026
-- Category: Policy, surveillance, and public health infrastructure
-- Summary: Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 
 ## Other notable readings
+- [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) | ECDC News | 2026-12-04T17:36+01:00 | Policy, surveillance, and public health infrastructure
+  Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
+- [Pakistan: Two polio workers shot dead in Khyber Pakhtunkhwa's Bajaur](https://www.thehawk.in/news/world/pakistan/pakistan-two-polio-workers-shot-dead-in-khyber-pakhtunkhwas-bajaur) | The Hawk | 2026-12-14T09:46+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-14T06:28+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) | NDTV | 2026-12-14T04:57+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://eastleighvoice.co.ke/democratic-republic-of-congo/434190/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases) | The Eastleigh Voice | 2026-12-12T16:30+00:00 | Outbreaks and emerging infections
@@ -454,11 +461,7 @@ Search window: 7 day(s) ending 2026-12-14
   Limited detail was available from feed metadata alone.
 - [Ebola Outbreak In DR Congo Worsens With 13,000 Confirmed Cases Amid Attacks On Health Workers](https://saharareporters.com/2026/12/11/ebola-outbreak-dr-congo-worsens-13000-confirmed-cases-amid-attacks-health-workers) | Sahara Reporters | 2026-12-11T16:41+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [DR Congo Ebola cases top 13,000 as insecurity plagues affected areas](https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas) | Al Jazeera | 2026-12-11T15:06+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [Ebola outbreak in Congo tops 13,000 confirmed cases - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888) | ABC News - Breaking News, Latest News and Videos | 2026-12-11T13:55+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola outbreak in Congo worsens as cases top 13,000](https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000) | Euronews.com | 2026-12-11T12:50+00:00 | Policy, surveillance, and public health infrastructure
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak in Congo tops 13,000 confirmed cases](https://kdhnews.com/living/health/ebola-outbreak-in-congo-tops-13-000-confirmed-cases/article_3278ea01-14e0-5be8-b43c-291f3c3d221f.html) | The Killeen Daily Herald | 2026-12-11T12:46+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -468,10 +471,14 @@ Search window: 7 day(s) ending 2026-12-14
   Limited detail was available from feed metadata alone.
 - [Confirmed Ebola cases in DR Congo top 13,000: authorities](https://iol.co.za/news/africa/2026-12-11-confirmed-ebola-cases-in-dr-congo-top-13000-authorities/) | IOL | 2026-12-11T09:47+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [In the DRC, the Ebola epidemic passes 13,000 cases as armed violence hampers the health response](https://www.letemps.ch/en/world/africa/in-the-drc-the-ebola-epidemic-passes-13-000-cases-as-armed-violence-hampers-the-health-response) | Le Temps | 2026-12-11T08:54+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
+- [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/)
+  Source: PubMed Historical Pathogen Case Studies
+  DOI: 10.1136/bmjopen-2026-121185
+  Journal/preprint server: BMJ open
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43187200/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43187200/
 - [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/)
   Source: PubMed Historical Pathogen Case Studies
   DOI: 10.1007/s13555-026-01998-2
@@ -484,7 +491,7 @@ Search window: 7 day(s) ending 2026-12-14
   Journal/preprint server: Science (New York, N.Y.)
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43165683/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43165683/
-- [Traditional Applications, Phytochemistry, Pharmacological Effects, Toxicity and Quality Control of Gleditsiae Spina: A Review.](https://pubmed.ncbi.nlm.nih.gov/43160453/)
+- [Traditional applications, phytochemistry, pharmacological effects, toxicity and quality control of Gleditsiae Spina: A review.](https://pubmed.ncbi.nlm.nih.gov/43160453/)
   Source: PubMed Historical Pathogen Case Studies
   DOI: 10.1016/j.jep.2026.122771
   Journal/preprint server: Journal of ethnopharmacology
@@ -498,14 +505,14 @@ Search window: 7 day(s) ending 2026-12-14
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43169089/
 
 ## Historical epi / weird epi corner
+- [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) | PubMed Historical Pathogen Case Studies
+  Eligible contacts, paucibacillary patients and multibacillary patients who have completed ≥6 months of multidrug therapy (MDT) will receive two MIP doses at 0 and 6 months, whereas newly diagnosed multibacillary patients and those who have received less than 6 months of MDT will receive three MIP doses at 0, 6 and 12 months. Clinical Trials Registry-India (CTRI/2024/12/078292), prospectively registered on 18 December 2024. Approximately 600 leprosy index patients and up to 12 000 eligible contacts will be enrolled.
 - [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) | PubMed Historical Pathogen Case Studies
   Vitiligo is a chronic autoimmune disease affecting 0.5-1% of the global population, yet it continues to be misclassified as a cosmetic condition despite well-documented psychosocial burden, including high rates of depression, anxiety, and quality of life impairment. For example, historical and contemporary literature documents karmic and religious interpretations in parts of South Asia and the Middle East; supernatural explanations and confusion with leprosy in studied populations in sub-Saharan Africa; naturalistic medical explanations in historical Chinese texts; and the influence of racial attitudes on experiences of vitiligo in the USA. References to vitiligo-like depigmentation have been documented independently across ancient civilizations since 1500 BCE, yet cultural interpretations diverge considerably.
 - [Ancient evolution of human pathogens.](https://pubmed.ncbi.nlm.nih.gov/43165683/) | PubMed Historical Epidemiology
   Advances in ancient pathogen genomics are now revealing not just the presence of past pathogens and disease outbreaks but also coinfections and diverse pathogen lineages-some extinct-with different geographical distributions than their modern relatives. Ancient DNA is unearthing the hidden narratives of culturally consequential infectious agents, and future research promises to provide even greater insights, as we take advantage of the palaeoproteome and ancient RNA. Archaeoscience is proving to be a powerful tool for revealing the biological and social dimensions of infectious disease as we prepare for future pandemic threats.
-- [Traditional Applications, Phytochemistry, Pharmacological Effects, Toxicity and Quality Control of Gleditsiae Spina: A Review.](https://pubmed.ncbi.nlm.nih.gov/43160453/) | PubMed Historical Pathogen Case Studies
+- [Traditional applications, phytochemistry, pharmacological effects, toxicity and quality control of Gleditsiae Spina: A review.](https://pubmed.ncbi.nlm.nih.gov/43160453/) | PubMed Historical Pathogen Case Studies
   To date, 181 compounds have been identified, including flavonoids, terpenoids, steroids, phenylpropanoids, phenolic acids and other aromatic compounds, and aliphatic compounds. Related literature was searched across multiple bibliographic databases and publisher platforms using Gleditsiae Spina and its source plant as search terms, with the search conducted through November 2026. However, the available evidence is derived predominantly from in vitro experiments and crude extract studies, while in vivo validation of individual compounds and investigations into structure-activity relationships remain limited.
-- [DR Congo Ebola cases top 13,000 as insecurity plagues affected areas](https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas) | Al Jazeera
-  Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
 - Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
