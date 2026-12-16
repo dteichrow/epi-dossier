@@ -1,9 +1,10 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-16
-Generated at: 2026-12-16T05:46
+Generated at: 2026-12-16T14:13
 Search window: 7 day(s) ending 2026-12-16
 
 ## Executive scan
+- [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies; 2026-12-16T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR; 2026-12-15T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC; 2026-12-15T14:05+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa; 2026-12-15T10:46+00:00; Outbreaks and emerging infections; relevance 5/5)
@@ -11,34 +12,34 @@ Search window: 7 day(s) ending 2026-12-16
 - [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
 - [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies; 2026-12-14T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Epidemiological and spatial dynamics of novel vector-borne viral and bacterial emergence: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43188431/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
-- [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies; 2026-12-11T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (67), Historical epidemiology / ancient disease / paleopathology (5), Policy, surveillance, and public health infrastructure (5)
+- Category mix: Outbreaks and emerging infections (71), Historical epidemiology / ancient disease / paleopathology (6), Policy, surveillance, and public health infrastructure (4)
 - Source health: 2 source(s) failed during collection: CIDRAP, California Department of Public Health News.
 
 ## Ongoing stories and what changed
+### Historical epidemiology and ancient pathogens
+- Lead item: [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies)
+- Newly tracked story cluster: 5 item(s) across 2 source(s).
+- Monitoring: Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.
+- PubMed Historical Pathogen Case Studies now explicitly uses investigation or monitoring language.
+- PubMed Historical Pathogen Case Studies now foregrounds vaccination or vaccine policy in the story.
+
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 36 item(s) across 28 source(s).
+- Newly tracked story cluster: 38 item(s) across 30 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 30 item(s) across 28 source(s).
+- Newly tracked story cluster: 31 item(s) across 29 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Occupational and environmental epidemiology
 - Lead item: [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR)
-- Newly tracked story cluster: 4 item(s) across 2 source(s).
+- Newly tracked story cluster: 3 item(s) across 2 source(s).
 - Monitoring: Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns
 - CDC MMWR now mentions possible human-to-human transmission.
-
-### Historical epidemiology and ancient pathogens
-- Lead item: [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies)
-- Newly tracked story cluster: 4 item(s) across 2 source(s).
-- Monitoring: Plague columns - signs of the sacralization of the landscape.
-- PubMed Historical Pathogen Case Studies now foregrounds vaccination or vaccine policy in the story.
 
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [Therapeutic Drug Monitoring and Treatment Outcomes in Intestinal Tuberculosis: A Prospective Cohort Study with Historical Controls.](https://pubmed.ncbi.nlm.nih.gov/43190138/) (PubMed Historical Pathogen Case Studies)
@@ -49,44 +50,36 @@ Search window: 7 day(s) ending 2026-12-16
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 36 item(s) across 28 source(s); 2 official/primary-source item(s).
+- Topic size: 38 item(s) across 30 source(s); 2 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [DRC Ebola outbreak 'growing exponentially,' UN says](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MV2lHX3IwbjVBZWZiR0FTbEpuOEJTdFo0SThSbC1XZm5oSEc4RHhIaFJvaU8zVF9Ma2FhQ28tNjRkdzVaQkR6OWZiRkJzTXN6QnpsaXVhR3QzN240RG1KeWhIb3dDeGdXM1Rv0gFrQVVfeXFMTmJlSVlWaDE2elVYbEttRXN4V3RKbVNYSVY2WlctMjA2VGlzUGp3QzNSeHc5VnBCYlo3alJZc0VtcWR6bG1yb1BMd2lKTVc2WEFTai1IOWRpajhkX25VWUtjWUlXdWxLNERKTW8?oc=5) (DW.com); [Fatality rate in Congo's Ebola outbreak reaches 50%](https://www.reuters.com/business/healthcare-pharmaceuticals/fatality-rate-congos-ebola-outbreak-reaches-50-2026-12-15/) (Reuters); [Doctors Without Borders says health post attacked in DRC amid Ebola outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id\=138936778) (ABC News - Breaking News, Latest News and Videos)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Fatality rate in Congo’s Ebola outbreak reaches 50 percent](https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745) (Arab News); [World News: Uganda Arrests Opposition Leader, Ghana Passes LGBTQ Bill, Ebola Outbreak Worsens - YouTube](https://t.co/vjxptUaphL) (Howl.Link); [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) (DW.com)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 30 item(s) across 28 source(s); 1 official/primary-source item(s).
+- Topic size: 31 item(s) across 29 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
-- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Case rise slower after records set Bradenton Herald Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) (The Guardian); [Is Florida's dengue outbreak over? Case rise slower after records set](https://www.bradenton.com/news/state/florida/article318499357.html) (Bradenton Herald); [Reconstructed 35-year record shows dengue cases grew faster than estimated](https://news.google.com/rss/articles/CBMioAFBVV95cUxNN253ekdYUzNxS05XMDRnWnBxQzlDOEVRM3NobHhRYzVoT0xkNFBkRmt6MXBTRFhyc3RJWlU3UVVVcmo4OC1zRzlzTGFtV0kzQng0azFaLXVCRGdjSUxudUhtbnhfcWdZRURZT2dNN2Q5YVQ3TEg2enlVWF9fRWdJTGo3a09WUVU4NTM1cjQ5UmE5Rl9qeW1LUW1Xb2I5cmha?oc=5) (Bioengineer.org)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
-### Occupational and environmental epidemiology
-- Topic size: 4 item(s) across 2 source(s); 4 official/primary-source item(s).
-- Lead item: [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR, 2026-12-15T18:00+00:00)
-- Detailed note: Surveillance Summaries / December 17, 2026 / 75(9);1â13 Shanna Miko, DNP 1 ; Taylor A. Emergence, or detection, of EVBDs in vectors prior to animals or humans was dominant (34.0%), followed by emergence in humans (17.0%), and animals (14.9%). NORS reports include data on outbreak etiology; counts of primary cases, earliest illness onset date, hospitalizations, and deaths; primary transmission mode; exposures...
-- Evidence notes: [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR); [Epidemiological and spatial dynamics of novel vector-borne viral and bacterial emergence: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43188431/) (PubMed Infectious Disease Search); [Severe Pertussis](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036) (CDC MMWR); [Hazard identification of dermal microbial exposure in waste sorting workers: skin microbiota diversity and an environmental-skin interface.](https://pubmed.ncbi.nlm.nih.gov/43165341/) (PubMed Infectious Disease Search)
+- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . This happens to be part of a wider response across Al-Ferdos and 10 other displacement camps in the governorate. The response combines malaria prevention, community awareness, mosquito breeding site reduction and mobile clinic services providing malaria and dengue case management.
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Saudi Arabia: Displaced families at Al-Ferdos camp in Aden getting nets for protection against malaria](https://tanzaniatimes.net/saudi-arabia-displaced-families-at-al-ferdos-camp-in-aden-getting-nets-for-protection-against-malaria/) (The Tanzania Times); [Three dengue deaths, 614 hospitalised in 24hrs](https://tob.news/three-dengue-deaths-614-hospitalised-in-24hrs/) (Daily Times Of Bangladesh); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Reconstructed 35-year record shows dengue cases grew faster than estimated](https://news.google.com/rss/articles/CBMioAFBVV95cUxNN253ekdYUzNxS05XMDRnWnBxQzlDOEVRM3NobHhRYzVoT0xkNFBkRmt6MXBTRFhyc3RJWlU3UVVVcmo4OC1zRzlzTGFtV0kzQng0azFaLXVCRGdjSUxudUhtbnhfcWdZRURZT2dNN2Q5YVQ3TEg2enlVWF9fRWdJTGo3a09WUVU4NTM1cjQ5UmE5Rl9qeW1LUW1Xb2I5cmha?oc=5) (Bioengineer.org)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Historical epidemiology and ancient pathogens
-- Topic size: 4 item(s) across 2 source(s); 4 official/primary-source item(s).
-- Lead item: [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies, 2026-12-15T00:00)
+- Topic size: 5 item(s) across 2 source(s); 5 official/primary-source item(s).
+- Lead item: [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies, 2026-12-16T00:00)
 - Detailed note: Eligible contacts, paucibacillary patients and multibacillary patients who have completed ≥6 months of multidrug therapy (MDT) will receive two MIP doses at 0 and 6 months, whereas newly diagnosed multibacillary patients and those who have received less than 6 months of MDT will receive three MIP doses at 0, 6 and 12 months. Clinical Trials Registry-India (CTRI/2024/12/078292), prospectively registered on 18...
-- Evidence notes: [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies); [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies); [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies); [Ancient evolution of human pathogens.](https://pubmed.ncbi.nlm.nih.gov/43165683/) (PubMed Historical Epidemiology)
+- Evidence notes: [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies); [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies); [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies); [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies); [Ancient evolution of human pathogens.](https://pubmed.ncbi.nlm.nih.gov/43165683/) (PubMed Historical Epidemiology)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Miscellaneous signals
-- Topic size: 3 item(s) across 3 source(s); 3 official/primary-source item(s).
-- Lead item: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC, 2026-12-15T14:05+00:00)
-- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Antibiotic resistance and biofilm formation of Pseudomonas aeruginosa isolated from patients with chronic suppurative otitis media in Jordan: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43182659/) (PubMed Infectious Disease Search)
+### Occupational and environmental epidemiology
+- Topic size: 3 item(s) across 2 source(s); 3 official/primary-source item(s).
+- Lead item: [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR, 2026-12-15T18:00+00:00)
+- Detailed note: Surveillance Summaries / December 17, 2026 / 75(9);1â13 Shanna Miko, DNP 1 ; Taylor A. Emergence, or detection, of EVBDs in vectors prior to animals or humans was dominant (34.0%), followed by emergence in humans (17.0%), and animals (14.9%). NORS reports include data on outbreak etiology; counts of primary cases, earliest illness onset date, hospitalizations, and deaths; primary transmission mode; exposures...
+- Evidence notes: [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR); [Epidemiological and spatial dynamics of novel vector-borne viral and bacterial emergence: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43188431/) (PubMed Infectious Disease Search); [Severe Pertussis](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036) (CDC MMWR)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Nipah virus disease
 - Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
@@ -95,6 +88,14 @@ Search window: 7 day(s) ending 2026-12-16
 - Evidence notes: [As Nipah spreads in India, Nepal’s outbreak preparedness comes under scrutiny](https://kathmandupost.com/health/2026/12/16/as-nipah-spreads-in-india-nepal-s-outbreak-preparedness-comes-under-scrutiny) (The Kathmandu Post); [Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?](https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html) (CNBC)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting.
+
+### Miscellaneous signals
+- Topic size: 2 item(s) across 2 source(s); 2 official/primary-source item(s).
+- Lead item: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC, 2026-12-15T14:05+00:00)
+- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
+- Evidence notes: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: These notes are limited to source text collected in this run.
 
 
 ## Last major outbreaks on file
@@ -334,6 +335,16 @@ Search window: 7 day(s) ending 2026-12-16
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
+### Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.
+- Source: PubMed Historical Pathogen Case Studies
+- Date: 2026-12-16T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43196284/
+- Category: Historical epidemiology / ancient disease / paleopathology
+- Summary: We describe a 2-month-old infant referred with suspected skeletal dysplasia and osteogenesis imperfecta after radiographs revealed diffuse periosteal reaction and metaphyseal abnormalities affecting multiple long bones. The infant was treated with a 10-day course of intravenous aqueous penicillin G, leading to rapid clinical improvement and progressive recovery of limb function. Recognizing this treatable infectious etiology is essential, as timely diagnosis allows curative therapy and prevents unnecessary genetic investigations or misdiagnosis.
+- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns
 - Source: CDC MMWR
 - Date: 2026-12-15T18:00+00:00
@@ -424,18 +435,10 @@ Search window: 7 day(s) ending 2026-12-16
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Ancient evolution of human pathogens.
-- Source: PubMed Historical Epidemiology
-- Date: 2026-12-10T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/43165683/
-- Category: Historical epidemiology / ancient disease / paleopathology
-- Summary: Advances in ancient pathogen genomics are now revealing not just the presence of past pathogens and disease outbreaks but also coinfections and diverse pathogen lineages-some extinct-with different geographical distributions than their modern relatives. Ancient DNA is unearthing the hidden narratives of culturally consequential infectious agents, and future research promises to provide even greater insights, as we take advantage of the palaeoproteome and ancient RNA. Archaeoscience is proving to be a powerful tool for revealing the biological and social dimensions of infectious disease as we prepare for future pandemic threats.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 
 ## Other notable readings
+- [Ancient evolution of human pathogens.](https://pubmed.ncbi.nlm.nih.gov/43165683/) | PubMed Historical Epidemiology | 2026-12-10T00:00 | Historical epidemiology / ancient disease / paleopathology
+  Advances in ancient pathogen genomics are now revealing not just the presence of past pathogens and disease outbreaks but also coinfections and diverse pathogen lineages-some extinct-with different geographical distributions than their modern relatives. Ancient DNA is unearthing the hidden narratives of culturally consequential infectious agents, and future research promises to provide even greater insights, as we take advantage of the palaeoproteome and ancient RNA. Archaeoscience is proving to be a powerful tool for revealing the biological and social dimensions of infectious disease as we prepare for future pandemic threats.
 - [Therapeutic Drug Monitoring and Treatment Outcomes in Intestinal Tuberculosis: A Prospective Cohort Study with Historical Controls.](https://pubmed.ncbi.nlm.nih.gov/43190138/) | PubMed Historical Pathogen Case Studies | 2026-12-10T00:00 | Historical epidemiology / ancient disease / paleopathology
   The TDM group showed higher treatment success (95.1% vs 82.5%; risk difference 12.6%, 95% CI 1.3%-27.3%), faster symptom resolution, and fewer adverse drug reactions (12.3% vs 27.5%). Non-TDM strategy (aOR 3.68; 95% CI 1.18-11.48) and extensive disease on CT (aOR 4.02; 95% CI 1.28-12.61) were associated with unfavorable outcomes. Subtherapeutic concentrations were common (isoniazid 35.8%, rifampicin 59.3%), and dose adjustment was required in 62 of 81 patients (14 isoniazid only, 33 rifampicin only, and 15 both drugs).
 - [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) | WHO Regional Office for Africa | 2026-12-08T11:18+00:00 | Outbreaks and emerging infections
@@ -446,38 +449,42 @@ Search window: 7 day(s) ending 2026-12-16
   Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
-- [DRC Ebola outbreak 'growing exponentially,' UN says](https://news.google.com/rss/articles/CBMia0FVX3lxTE5MV2lHX3IwbjVBZWZiR0FTbEpuOEJTdFo0SThSbC1XZm5oSEc4RHhIaFJvaU8zVF9Ma2FhQ28tNjRkdzVaQkR6OWZiRkJzTXN6QnpsaXVhR3QzN240RG1KeWhIb3dDeGdXM1Rv0gFrQVVfeXFMTmJlSVlWaDE2elVYbEttRXN4V3RKbVNYSVY2WlctMjA2VGlzUGp3QzNSeHc5VnBCYlo3alJZc0VtcWR6bG1yb1BMd2lKTVc2WEFTai1IOWRpajhkX25VWUtjWUlXdWxLNERKTW8?oc=5) | DW.com | 2026-12-16T05:44+00:00 | Outbreaks and emerging infections
+- [Fatality rate in Congo’s Ebola outbreak reaches 50 percent](https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745) | Arab News | 2026-12-16T17:53+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [World News: Uganda Arrests Opposition Leader, Ghana Passes LGBTQ Bill, Ebola Outbreak Worsens - YouTube](https://t.co/vjxptUaphL) | Howl.Link | 2026-12-16T16:23+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Saudi Arabia: Displaced families at Al-Ferdos camp in Aden getting nets for protection against malaria](https://tanzaniatimes.net/saudi-arabia-displaced-families-at-al-ferdos-camp-in-aden-getting-nets-for-protection-against-malaria/) | The Tanzania Times | 2026-12-16T08:33+00:00 | Outbreaks and emerging infections
+  This happens to be part of a wider response across Al-Ferdos and 10 other displacement camps in the governorate. The response combines malaria prevention, community awareness, mosquito breeding site reduction and mobile clinic services providing malaria and dengue case management. The World Health Organization (WHO) is supporting the distribution of long-lasting insecticidal nets to displaced families at the Al-Ferdos camp in Aden.
+- [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-16T05:44+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [As Nipah spreads in India, Nepal’s outbreak preparedness comes under scrutiny](https://kathmandupost.com/health/2026/12/16/as-nipah-spreads-in-india-nepal-s-outbreak-preparedness-comes-under-scrutiny) | The Kathmandu Post | 2026-12-16T01:02+00:00 | Outbreaks and emerging infections
   Around 700 people suspected of having come into contact with infected individuals have also been quarantined, according to the media report. The case fatality rate is nearly 72 percent, which is extremely high. Despite being at considerable risk of deadly disease outbreaks, Nepal remains poorly equipped to contain them if they occur, they say.
-- [Fatality rate in Congo's Ebola outbreak reaches 50%](https://www.reuters.com/business/healthcare-pharmaceuticals/fatality-rate-congos-ebola-outbreak-reaches-50-2026-12-15/) | Reuters | 2026-12-15T17:06+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [Doctors Without Borders says health post attacked in DRC amid Ebola outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id\=138936778) | ABC News - Breaking News, Latest News and Videos | 2026-12-15T16:53+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Uganda confirms two new Ebola cases in Kampala](https://eyeradio.org/uganda-confirms-two-new-ebola-cases-in-kampala/) | Eye Radio | 2026-12-15T15:00+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Case Fatality Rate Reaches 50% Of Congo's Ebola Outbreak](https://www.ndtv.com/health/case-fatality-rate-reaches-50-of-congos-ebola-outbreak-12467781) | NDTV | 2026-12-15T13:26+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [DR Congo suffers deadliest week in its Ebola outbreak](https://www.cidrap.umn.edu/ebola/dr-congo-suffers-deadliest-week-its-ebola-outbreak) | CIDRAP | 2026-12-14T23:29+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600](https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response) | CIDRAP | 2026-12-14T21:42+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://news.google.com/rss/articles/CBMixwFBVV95cUxObkJTUkc0VFFuQ0xWWGFkeG5GTXJvcWhISHF1RG9rTVBWT2hpd0JfNUlFMHJRTlJBUzg0QWdfbWZLMHhWQk5rb1lHNVBWZkdsTkduUFVJNGVGYXpGbDUwSTBiV2tXRUszTDRWMThBdnpZZXNyWTVRLXpJTkxfWkt4OTRyOVVrWjUwdDgxOGNYRlN4ZHc2dHpHNGhsdG9ZQk1zeEdxX2FHd1JiM0phckJHS3lBNDRxOHdyMjRPOENpeTRwU2ZLVF9V?oc=5) | NDTV | 2026-12-14T04:57+00:00 | Outbreaks and emerging infections
+- [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) | NDTV | 2026-12-14T04:57+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Three dengue deaths, 614 hospitalised in 24hrs](https://tob.news/three-dengue-deaths-614-hospitalised-in-24hrs/) | Daily Times Of Bangladesh | 2026-12-13T11:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Number of Ebola Cases in DR Congo Exceeds 13,000](https://www.maliweb.net/en/health/dr-congo-ebola-cases-exceed-13000-3122595.html) | Maliweb | 2026-12-12T16:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-12T10:23+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) | PBS | 2026-12-11T22:13+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) | The Guardian | 2026-12-11T18:56+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo’s Ebola cases exceed 13,000 as insecurity hampers the response](https://www.cnbcafrica.com/2026/congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response) | CNBC Africa | 2026-12-11T16:57+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola Outbreak In DR Congo Worsens With 13,000 Confirmed Cases Amid Attacks On Health Workers](https://saharareporters.com/2026/12/11/ebola-outbreak-dr-congo-worsens-13000-confirmed-cases-amid-attacks-health-workers) | Sahara Reporters | 2026-12-11T16:41+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola outbreak in Congo tops 13,000 confirmed cases - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888) | ABC News - Breaking News, Latest News and Videos | 2026-12-11T13:55+00:00 | Outbreaks and emerging infections
+- [Confirmed Ebola cases in DR Congo top 13,000: authorities](https://iol.co.za/news/africa/2026-12-11-confirmed-ebola-cases-in-dr-congo-top-13000-authorities/) | IOL | 2026-12-12T15:36+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
+- [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/)
+  Source: PubMed Historical Pathogen Case Studies
+  DOI: 10.1177/00099228261515238
+  Journal/preprint server: Clinical pediatrics
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43196284/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43196284/
 - [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/)
   Source: PubMed Historical Pathogen Case Studies
   DOI: 10.1016/j.clindermatol.2026.12.008
@@ -520,20 +527,10 @@ Search window: 7 day(s) ending 2026-12-16
   Journal/preprint server: Infection and drug resistance
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43190138/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43190138/
-- [Hazard identification of dermal microbial exposure in waste sorting workers: skin microbiota diversity and an environmental-skin interface.](https://pubmed.ncbi.nlm.nih.gov/43165341/)
-  Source: PubMed Infectious Disease Search
-  DOI: 10.1080/22423982.2026.2761109
-  Journal/preprint server: International journal of circumpolar health
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43165341/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43165341/
-- [Antibiotic resistance and biofilm formation of Pseudomonas aeruginosa isolated from patients with chronic suppurative otitis media in Jordan: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43182659/)
-  Source: PubMed Infectious Disease Search
-  DOI: 10.1080/20565623.2026.2775887
-  Journal/preprint server: Future science OA
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43182659/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43182659/
 
 ## Historical epi / weird epi corner
+- [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) | PubMed Historical Pathogen Case Studies
+  We describe a 2-month-old infant referred with suspected skeletal dysplasia and osteogenesis imperfecta after radiographs revealed diffuse periosteal reaction and metaphyseal abnormalities affecting multiple long bones. The infant was treated with a 10-day course of intravenous aqueous penicillin G, leading to rapid clinical improvement and progressive recovery of limb function. Recognizing this treatable infectious etiology is essential, as timely diagnosis allows curative therapy and prevents unnecessary genetic investigations or misdiagnosis.
 - [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) | PubMed Historical Pathogen Case Studies
   The main purpose of art at the time of the plague was to bring the believer closer to a punishing deity and provide suitable warnings. The plague column on Vienna's Graben has become the prototype of a series of cloud pyramids in Central Europe. The countermeasures taken at the time are partly reminiscent of the measures taken for the Corona epidemic.
 - [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) | PubMed Historical Pathogen Case Studies
