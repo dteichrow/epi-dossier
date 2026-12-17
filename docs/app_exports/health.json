@@ -3,7 +3,6 @@
   "editor_summary": {
     "major_publisher_families_seen": [
       "ABC News",
-      "Associated Press",
       "BBC",
       "CIDRAP",
       "NPR",
@@ -13,18 +12,18 @@
     "metadata_only_count": 64,
     "sources_cached": 0,
     "sources_failed": 2,
-    "sources_live": 81,
+    "sources_live": 84,
     "story_count_change": 4,
-    "wrapper_only_count": 7
+    "wrapper_only_count": 9
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 81,
+    "live": 84,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-17T08:32:34",
+  "generated_at": "2026-12-17T12:48:14",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
