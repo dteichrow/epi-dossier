@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-17
-Generated at: 2026-12-17T01:42
+Generated at: 2026-12-17T08:32
 Search window: 7 day(s) ending 2026-12-17
 
 ## Executive scan
@@ -12,7 +12,7 @@ Search window: 7 day(s) ending 2026-12-17
 - [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies; 2026-12-14T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Epidemiological and spatial dynamics of novel vector-borne viral and bacterial emergence: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43188431/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
 - [The Historical and Cultural Burden of Vitiligo.](https://pubmed.ncbi.nlm.nih.gov/43171060/) (PubMed Historical Pathogen Case Studies; 2026-12-11T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (71), Policy, surveillance, and public health infrastructure (6), Historical epidemiology / ancient disease / paleopathology (4)
+- Category mix: Outbreaks and emerging infections (67), Policy, surveillance, and public health infrastructure (6), Historical epidemiology / ancient disease / paleopathology (4)
 - Source health: 2 source(s) failed during collection: CIDRAP, California Department of Public Health News.
 
 ## Ongoing stories and what changed
@@ -25,15 +25,15 @@ Search window: 7 day(s) ending 2026-12-17
 
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 39 item(s) across 31 source(s).
+- Newly tracked story cluster: 35 item(s) across 29 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 31 item(s) across 28 source(s).
+- Newly tracked story cluster: 30 item(s) across 28 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
-- NDTV now includes deaths or fatal cases in the story frame.
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Occupational and environmental epidemiology
 - Lead item: [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR)
@@ -44,18 +44,18 @@ Search window: 7 day(s) ending 2026-12-17
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 39 item(s) across 31 source(s); 2 official/primary-source item(s).
+- Topic size: 35 item(s) across 29 source(s); 2 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Fatality rate in Congo’s Ebola outbreak reaches 50 percent](https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745) (Arab News); [World News: Uganda Arrests Opposition Leader, Ghana Passes LGBTQ Bill, Ebola Outbreak Worsens - YouTube](https://t.co/vjxptUaphL) (Howl.Link); [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) (DW.com)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Doctors Without Borders says health post attacked in DRC amid Ebola outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id\=138936778) (ABC News - Breaking News, Latest News and Videos); [Uganda confirms two new Ebola cases in Kampala](https://eyeradio.org/uganda-confirms-two-new-ebola-cases-in-kampala/) (Eye Radio); [Case Fatality Rate Reaches 50% Of Congo's Ebola Outbreak](https://www.ndtv.com/health/case-fatality-rate-reaches-50-of-congos-ebola-outbreak-12467781) (NDTV)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 31 item(s) across 28 source(s); 1 official/primary-source item(s).
+- Topic size: 30 item(s) across 28 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Reconstructed 35-year record shows dengue cases grew faster than estimated](https://news.google.com/rss/articles/CBMioAFBVV95cUxNN253ekdYUzNxS05XMDRnWnBxQzlDOEVRM3NobHhRYzVoT0xkNFBkRmt6MXBTRFhyc3RJWlU3UVVVcmo4OC1zRzlzTGFtV0kzQng0azFaLXVCRGdjSUxudUhtbnhfcWdZRURZT2dNN2Q5YVQ3TEg2enlVWF9fRWdJTGo3a09WUVU4NTM1cjQ5UmE5Rl9qeW1LUW1Xb2I5cmha?oc=5) (Bioengineer.org); [Vietnam’s Ho Chi Minh City dengue cases top 2,300 a week in unusual year-end surge](https://asianews.network/vietnams-ho-chi-minh-city-dengue-cases-top-2300-a-week-in-unusual-year-end-surge/) (Asia News Network); [Brazil: Dengue and chikungunya in Minas Gerais 2026](https://outbreaknewstoday.substack.com/p/brazil-dengue-and-chikungunya-in-c75) (Outbreak News Today)
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Reconstructed 35-year record shows dengue cases grew faster than estimated](https://news.google.com/rss/articles/CBMioAFBVV95cUxNN253ekdYUzNxS05XMDRnWnBxQzlDOEVRM3NobHhRYzVoT0xkNFBkRmt6MXBTRFhyc3RJWlU3UVVVcmo4OC1zRzlzTGFtV0kzQng0azFaLXVCRGdjSUxudUhtbnhfcWdZRURZT2dNN2Q5YVQ3TEg2enlVWF9fRWdJTGo3a09WUVU4NTM1cjQ5UmE5Rl9qeW1LUW1Xb2I5cmha?oc=5) (Bioengineer.org); [In Some Regions, El Niño Is Dramatically Driving Up Dengue Cases](https://eos.org/research-and-developments/in-some-regions-el-nino-is-dramatically-driving-up-dengue-cases) (Eos); [Peru declares health emergency as El Niño drives surge in dengue cases](https://www.zaobao.com.sg/en/news/world/peru-declares-health-emergency-el-nino-drives-surge-dengue-cases) (联合早报)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -75,21 +75,21 @@ Search window: 7 day(s) ending 2026-12-17
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Nipah virus disease
-- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [As Nipah spreads in India, Nepal’s outbreak preparedness comes under scrutiny](https://kathmandupost.com/health/2026/12/16/as-nipah-spreads-in-india-nepal-s-outbreak-preparedness-comes-under-scrutiny) (The Kathmandu Post, 2026-12-16T01:02+00:00)
-- Detailed note: Authorities in India's southern state of Telangana are rushing to contain the spread of the deadly Nipah virus, quarantining nearly 700 people with five reported deaths . The Nipah virus is largely transmitted to humans from animals such as fruit bats or pigs and has an estimated case fatality rate of 40% to 75%: WHO. Around 700 people suspected of having come into contact with infected individuals have also been...
-- Evidence notes: [As Nipah spreads in India, Nepal’s outbreak preparedness comes under scrutiny](https://kathmandupost.com/health/2026/12/16/as-nipah-spreads-in-india-nepal-s-outbreak-preparedness-comes-under-scrutiny) (The Kathmandu Post); [Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?](https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html) (CNBC)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting.
-
 ### Miscellaneous signals
-- Topic size: 2 item(s) across 2 source(s); 2 official/primary-source item(s).
+- Topic size: 3 item(s) across 3 source(s); 2 official/primary-source item(s).
 - Lead item: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC, 2026-12-15T14:05+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa)
+- Evidence notes: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Quick takes: Nipah in India, federal vaccine group to meet, funds for new antibiotic](https://www.cidrap.umn.edu/childhood-vaccines/quick-takes-nipah-india-federal-vaccine-group-meet-funds-new-antibiotic) (CIDRAP)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Polio and wastewater surveillance
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [CDC Adds Australia to Polio Travel Alert as Global Cases Persist](https://www.limapagi.id/en/cdc-polio-travel-alert-australia) (Limapagi, 2026-12-10T18:00+00:00)
+- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [CDC Adds Australia to Polio Travel Alert as Global Cases Persist](https://www.limapagi.id/en/cdc-polio-travel-alert-australia) (Limapagi); [Taiwan Requires Polio Vaccination for Certain Visa Applicants](https://eiglaw.com/taiwan-requires-polio-vaccination-for-certain-visa-applicants/) (Erickson Immigration Group)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 
 ## Last major outbreaks on file
@@ -437,12 +437,6 @@ Search window: 7 day(s) ending 2026-12-17
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
 - [Anthrax From Hippo Meat Kills 5 and Puts Dozens in Hospital in Kenya’s Kilifi County](https://www.natureworldnews.com/articles/74546/20261216/anthrax-hippo-meat-kills-5-puts-dozens-hospital-kenyas-kilifi-county.htm) | Nature World News | 2026-12-17T01:15+00:00 | Outbreaks and emerging infections
   Kilifi County health official Peter Mwarogo said 23 people were in hospital and that more than 1,000 people in the area are believed to have eaten the meat, according to reporting by CBS News and the Associated Press updated on 16 December. A child died on 9 December, two more people died on 12 December and another on 13 December. Hospital admissions rose from 14 to 26 by 13 December, according to The Standard, while CBS and AP gave a figure of 23 people in hospital when officials spoke on Tuesday.
-- [Fatality rate in Congo’s Ebola outbreak reaches 50 percent](https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745) | Arab News | 2026-12-16T17:53+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [World News: Uganda Arrests Opposition Leader, Ghana Passes LGBTQ Bill, Ebola Outbreak Worsens - YouTube](https://t.co/vjxptUaphL) | Howl.Link | 2026-12-16T16:23+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-16T05:44+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [As Nipah spreads in India, Nepal’s outbreak preparedness comes under scrutiny](https://kathmandupost.com/health/2026/12/16/as-nipah-spreads-in-india-nepal-s-outbreak-preparedness-comes-under-scrutiny) | The Kathmandu Post | 2026-12-16T01:02+00:00 | Outbreaks and emerging infections
   Around 700 people suspected of having come into contact with infected individuals have also been quarantined, according to the media report. The case fatality rate is nearly 72 percent, which is extremely high. Limited detail was available from feed metadata alone.
 - [Doctors Without Borders says health post attacked in DRC amid Ebola outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id\=138936778) | ABC News - Breaking News, Latest News and Videos | 2026-12-15T16:53+00:00 | Outbreaks and emerging infections
@@ -455,13 +449,11 @@ Search window: 7 day(s) ending 2026-12-17
   Limited detail was available from feed metadata alone.
 - [Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600](https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response) | CIDRAP | 2026-12-14T21:42+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) | NDTV | 2026-12-14T04:57+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola still holds secrets 50 years on, as DRC's worst outbreak continues](https://www.modernghana.com/news/1553012/ebola-still-holds-secrets-50-years-on-as-drcs.html) | Modern Ghana | 2026-12-12T21:37+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [Number of Ebola Cases in DR Congo Exceeds 13,000](https://www.maliweb.net/en/health/dr-congo-ebola-cases-exceed-13000-3122595.html) | Maliweb | 2026-12-12T16:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Confirmed Ebola cases in DR Congo top 13,000: authorities](https://iol.co.za/news/africa/2026-12-11-confirmed-ebola-cases-in-dr-congo-top-13000-authorities/) | IOL | 2026-12-12T15:36+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ebola still holds secrets 50 years on, as DRC's worst outbreak continues](https://www.rfi.fr/en/africa/20261212-ebola-still-holds-secrets-50-years-on-as-dr-congo-battles-its-worst-outbreak) | RFI | 2026-12-12T15:33+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-12T10:23+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -469,7 +461,15 @@ Search window: 7 day(s) ending 2026-12-17
   Limited detail was available from feed metadata alone.
 - [Ebola Outbreak In DR Congo Worsens With 13,000 Confirmed Cases Amid Attacks On Health Workers](https://saharareporters.com/2026/12/11/ebola-outbreak-dr-congo-worsens-13000-confirmed-cases-amid-attacks-health-workers) | Sahara Reporters | 2026-12-11T16:41+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola outbreak in Congo tops 13,000 confirmed cases](https://www.chicagotribune.com/2026/12/11/ebola-outbreak-in-congo/) | Chicago Tribune | 2026-12-11T16:38+00:00 | Outbreaks and emerging infections
+- [Ebola outbreak in Congo tops 13,000 confirmed cases](https://apnews.com/article/congo-ebola-outbreak-death-toll-7a07ad57121926020b555aecd57a5fe5) | AP News | 2026-12-11T12:46+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases](https://www.dw.com/en/dr-congos-worst-ebola-outbreak-surpasses-13000-confirmed-cases/a-80199445) | DW.com | 2026-12-11T11:30+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [In the DRC, the Ebola epidemic passes 13,000 cases as armed violence hampers the health response](https://www.letemps.ch/en/world/africa/in-the-drc-the-ebola-epidemic-passes-13-000-cases-as-armed-violence-hampers-the-health-response) | Le Temps | 2026-12-11T08:54+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Congo's Ebola cases exceed 13,000 as insecurity hampers the response](https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/) | Reuters | 2026-12-10T23:53+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Quick takes: Nipah in India, federal vaccine group to meet, funds for new antibiotic](https://www.cidrap.umn.edu/childhood-vaccines/quick-takes-nipah-india-federal-vaccine-group-meet-funds-new-antibiotic) | CIDRAP | 2026-12-10T18:54+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -527,8 +527,6 @@ Search window: 7 day(s) ending 2026-12-17
   Vitiligo is a chronic autoimmune disease affecting 0.5-1% of the global population, yet it continues to be misclassified as a cosmetic condition despite well-documented psychosocial burden, including high rates of depression, anxiety, and quality of life impairment. For example, historical and contemporary literature documents karmic and religious interpretations in parts of South Asia and the Middle East; supernatural explanations and confusion with leprosy in studied populations in sub-Saharan Africa; naturalistic medical explanations in historical Chinese texts; and the influence of racial attitudes on experiences of vitiligo in the USA. References to vitiligo-like depigmentation have been documented independently across ancient civilizations since 1500 BCE, yet cultural interpretations diverge considerably.
 - [Maternal antibiotic exposure and congenital malformations: a comprehensive pharmacovigilance study using FAERS and CVAR databases.](https://pubmed.ncbi.nlm.nih.gov/43199137/) | PubMed Infectious Disease Search
   Furthermore, 5 positive signals involving 4 specific antibiotics within the 3 previous categories was detected, including: minocycline (musculoskeletal system: 7.09, 6.50-7.74); doxycycline (digestive system: 11.81, 9.99-13.96; other malformations: 4.12, 3.55-4.78), levofloxacin (digestive system: 25.23, 21.61-29.44), and azithromycin (digestive system: 3.39, 2.87-4.01). A total of 5 positive signals involving 3 antibiotic categories were identified, including: tetracyclines (musculoskeletal system: PRR [presented as an example] 3.92, 95% CI 3.61-4.25; digestive system: 6.49, 5.48-7.70; other malformations: 2.58, 2.24-2.97), quinolones (digestive system: 5.86, 5.01-6.85), and macrolides (digestive system: 2.14, 1.89-2.43). In ADEs database, there were 283,779 pregnancy-related reports, including 29,270 (10.31%) involving antibiotic use.
-- [Kogi trains Rapid Response Team on safe burial of Ebola, VHF victims](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnNZMWZYUVRKal96Sl9naWtRWUhBcmwycWZCT0NjWjJkWktUMnc1TlRJTXI1R0hBSGhUY1I0VTlPZTlldm1pM1hGRXRWalNMY2lvV2dqaEUzTjFjTk5UekNkTzh2X09RVXlkZ1ZxbzdiV2hqM1J4d2FxYU1QSEJHelRkZm82emlzQTB6ZVZFY0UxcmpZME9vZQ?oc=5) | Kogi State Government
-  Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
 - Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
