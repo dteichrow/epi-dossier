@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-16
-Generated at: 2026-12-16T14:13
+Generated at: 2026-12-16T18:49
 Search window: 7 day(s) ending 2026-12-16
 
 ## Executive scan
@@ -12,7 +12,7 @@ Search window: 7 day(s) ending 2026-12-16
 - [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
 - [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies; 2026-12-14T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Epidemiological and spatial dynamics of novel vector-borne viral and bacterial emergence: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43188431/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (71), Historical epidemiology / ancient disease / paleopathology (6), Policy, surveillance, and public health infrastructure (4)
+- Category mix: Outbreaks and emerging infections (68), Historical epidemiology / ancient disease / paleopathology (6), Policy, surveillance, and public health infrastructure (5)
 - Source health: 2 source(s) failed during collection: CIDRAP, California Department of Public Health News.
 
 ## Ongoing stories and what changed
@@ -25,13 +25,13 @@ Search window: 7 day(s) ending 2026-12-16
 
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 38 item(s) across 30 source(s).
+- Newly tracked story cluster: 38 item(s) across 29 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 31 item(s) across 29 source(s).
+- Newly tracked story cluster: 30 item(s) across 29 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
@@ -50,18 +50,18 @@ Search window: 7 day(s) ending 2026-12-16
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 38 item(s) across 30 source(s); 2 official/primary-source item(s).
+- Topic size: 38 item(s) across 29 source(s); 2 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Fatality rate in Congo’s Ebola outbreak reaches 50 percent](https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745) (Arab News); [World News: Uganda Arrests Opposition Leader, Ghana Passes LGBTQ Bill, Ebola Outbreak Worsens - YouTube](https://t.co/vjxptUaphL) (Howl.Link); [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) (DW.com)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Ebola disease: Multi-country outbreak 2026](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026) (ECDC News); [Fatality rate in Congo’s Ebola outbreak reaches 50 percent](https://www.arabnews.com/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3016745) (Arab News); [World News: Uganda Arrests Opposition Leader, Ghana Passes LGBTQ Bill, Ebola Outbreak Worsens - YouTube](https://t.co/vjxptUaphL) (Howl.Link); [Kenya Intensifies Ebola Surveillance Ahead of Dec 23 Outbreak Deadline](https://capitalfm.africa/kenya-intensifies-ebola-surveillance-ahead-of-dec-23-outbreak-deadline/) (Capital FM Africa)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 31 item(s) across 29 source(s); 1 official/primary-source item(s).
+- Topic size: 30 item(s) across 29 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . This happens to be part of a wider response across Al-Ferdos and 10 other displacement camps in the governorate. The response combines malaria prevention, community awareness, mosquito breeding site reduction and mobile clinic services providing malaria and dengue case management.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Saudi Arabia: Displaced families at Al-Ferdos camp in Aden getting nets for protection against malaria](https://tanzaniatimes.net/saudi-arabia-displaced-families-at-al-ferdos-camp-in-aden-getting-nets-for-protection-against-malaria/) (The Tanzania Times); [Three dengue deaths, 614 hospitalised in 24hrs](https://tob.news/three-dengue-deaths-614-hospitalised-in-24hrs/) (Daily Times Of Bangladesh); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Reconstructed 35-year record shows dengue cases grew faster than estimated](https://news.google.com/rss/articles/CBMioAFBVV95cUxNN253ekdYUzNxS05XMDRnWnBxQzlDOEVRM3NobHhRYzVoT0xkNFBkRmt6MXBTRFhyc3RJWlU3UVVVcmo4OC1zRzlzTGFtV0kzQng0azFaLXVCRGdjSUxudUhtbnhfcWdZRURZT2dNN2Q5YVQ3TEg2enlVWF9fRWdJTGo3a09WUVU4NTM1cjQ5UmE5Rl9qeW1LUW1Xb2I5cmha?oc=5) (Bioengineer.org)
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Saudi Arabia: Displaced families at Al-Ferdos camp in Aden getting nets for protection against malaria](https://tanzaniatimes.net/saudi-arabia-displaced-families-at-al-ferdos-camp-in-aden-getting-nets-for-protection-against-malaria/) (The Tanzania Times); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Reconstructed 35-year record shows dengue cases grew faster than estimated](https://bioengineer.org/reconstructed-35-year-record-shows-dengue-cases-grew-faster-than-estimated/) (Bioengineer.org); [Sudan’s Emergency Ops Centre: 450 dengue cases as malaria affects 12 states in one week](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOWhmeXl2cXFKS2VhSzVTOVlzcGI4NHVDcDRuY3ZocFQzZTQ4SHZ0UUo0c0E1VDRLamxzY0U5TXl4eTlKOGxwUVh0QVB3ZnVvOEIzVTRfQUhCbnlQZUZsUkh0TE9kNG5Oc25uQXV4QnhXcVp4d1BITU4wOXlIclhvSmZXd25LSFJLWmxtbm9QLVFsazk5WHBZbzJsMlBCVEF1MVlYc0Y1bGtRTXUyMmRCOG1xNFJXYjJUalh0SnM1UXdMRndGLXFpbUNuaG1fbWM?oc=5) (Dabanga Radio TV Online)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -453,6 +453,8 @@ Search window: 7 day(s) ending 2026-12-16
   Limited detail was available from feed metadata alone.
 - [World News: Uganda Arrests Opposition Leader, Ghana Passes LGBTQ Bill, Ebola Outbreak Worsens - YouTube](https://t.co/vjxptUaphL) | Howl.Link | 2026-12-16T16:23+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
+- [Kenya Intensifies Ebola Surveillance Ahead of Dec 23 Outbreak Deadline](https://capitalfm.africa/kenya-intensifies-ebola-surveillance-ahead-of-dec-23-outbreak-deadline/) | Capital FM Africa | 2026-12-16T12:38+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Saudi Arabia: Displaced families at Al-Ferdos camp in Aden getting nets for protection against malaria](https://tanzaniatimes.net/saudi-arabia-displaced-families-at-al-ferdos-camp-in-aden-getting-nets-for-protection-against-malaria/) | The Tanzania Times | 2026-12-16T08:33+00:00 | Outbreaks and emerging infections
   This happens to be part of a wider response across Al-Ferdos and 10 other displacement camps in the governorate. The response combines malaria prevention, community awareness, mosquito breeding site reduction and mobile clinic services providing malaria and dengue case management. The World Health Organization (WHO) is supporting the distribution of long-lasting insecticidal nets to displaced families at the Al-Ferdos camp in Aden.
 - [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-16T05:44+00:00 | Outbreaks and emerging infections
@@ -470,8 +472,6 @@ Search window: 7 day(s) ending 2026-12-16
 - [Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600](https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response) | CIDRAP | 2026-12-14T21:42+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Doctors Without Borders Health Post Attacked Amid Ebola Outbreak In Congo Displacement Camp](https://www.ndtv.com/health/doctors-without-borders-health-post-attacked-amid-ebola-outbreak-in-congo-displacement-camp-12459195) | NDTV | 2026-12-14T04:57+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Three dengue deaths, 614 hospitalised in 24hrs](https://tob.news/three-dengue-deaths-614-hospitalised-in-24hrs/) | Daily Times Of Bangladesh | 2026-12-13T11:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Number of Ebola Cases in DR Congo Exceeds 13,000](https://www.maliweb.net/en/health/dr-congo-ebola-cases-exceed-13000-3122595.html) | Maliweb | 2026-12-12T16:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -541,6 +541,8 @@ Search window: 7 day(s) ending 2026-12-16
   Advances in ancient pathogen genomics are now revealing not just the presence of past pathogens and disease outbreaks but also coinfections and diverse pathogen lineages-some extinct-with different geographical distributions than their modern relatives. Ancient DNA is unearthing the hidden narratives of culturally consequential infectious agents, and future research promises to provide even greater insights, as we take advantage of the palaeoproteome and ancient RNA. Archaeoscience is proving to be a powerful tool for revealing the biological and social dimensions of infectious disease as we prepare for future pandemic threats.
 - [Therapeutic Drug Monitoring and Treatment Outcomes in Intestinal Tuberculosis: A Prospective Cohort Study with Historical Controls.](https://pubmed.ncbi.nlm.nih.gov/43190138/) | PubMed Historical Pathogen Case Studies
   The TDM group showed higher treatment success (95.1% vs 82.5%; risk difference 12.6%, 95% CI 1.3%-27.3%), faster symptom resolution, and fewer adverse drug reactions (12.3% vs 27.5%). Non-TDM strategy (aOR 3.68; 95% CI 1.18-11.48) and extensive disease on CT (aOR 4.02; 95% CI 1.28-12.61) were associated with unfavorable outcomes. Subtherapeutic concentrations were common (isoniazid 35.8%, rifampicin 59.3%), and dose adjustment was required in 62 of 81 patients (14 isoniazid only, 33 rifampicin only, and 15 both drugs).
+- [Kogi trains Rapid Response Team on safe burial of Ebola, VHF victims](https://kogistate.gov.ng/kogi-trains-rapid-response-team-on-safe-burial-of-ebola-vhf-victims/) | Kogi State Government
+  Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
 - Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.

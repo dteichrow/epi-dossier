@@ -6,24 +6,23 @@
       "BBC",
       "CIDRAP",
       "NPR",
-      "PBS",
-      "Reuters"
+      "PBS"
     ],
-    "metadata_only_count": 66,
+    "metadata_only_count": 63,
     "sources_cached": 0,
     "sources_failed": 2,
-    "sources_live": 85,
+    "sources_live": 83,
     "story_count_change": 5,
-    "wrapper_only_count": 7
+    "wrapper_only_count": 8
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 85,
+    "live": 83,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-16T14:13:02",
+  "generated_at": "2026-12-16T18:49:20",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
@@ -32,7 +31,7 @@
       "source_type": "rss"
     },
     {
-      "error": "404 Client Error: Not Found for url: https://www.cdph.ca.gov/Programs/OPA/",
+      "error": "404 Client Error: Not Found for url: https://www.cdph.ca.gov/assets/comms/",
       "required": true,
       "source": "California Department of Public Health News",
       "source_type": "html_list"
