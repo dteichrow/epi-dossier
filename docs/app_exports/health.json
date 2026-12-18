@@ -7,33 +7,26 @@
       "BBC",
       "CIDRAP",
       "Guardian",
-      "NPR",
       "New York Times",
       "PBS",
       "Reuters"
     ],
-    "metadata_only_count": 65,
+    "metadata_only_count": 61,
     "sources_cached": 0,
-    "sources_failed": 3,
-    "sources_live": 85,
+    "sources_failed": 2,
+    "sources_live": 79,
     "story_count_change": 5,
-    "wrapper_only_count": 6
+    "wrapper_only_count": 7
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 85,
+    "live": 79,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-18T09:54:58",
+  "generated_at": "2026-12-18T13:56:35",
   "source_failures": [
-    {
-      "error": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
-      "required": true,
-      "source": "Africa CDC",
-      "source_type": "rss"
-    },
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
       "required": true,
