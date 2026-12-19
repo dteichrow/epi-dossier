@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-18
-Generated at: 2026-12-18T17:17
+Generated at: 2026-12-18T22:58
 Search window: 7 day(s) ending 2026-12-18
 
 ## Executive scan
@@ -12,8 +12,8 @@ Search window: 7 day(s) ending 2026-12-18
 - [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa; 2026-12-15T10:46+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies; 2026-12-15T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (73), Policy, surveillance, and public health infrastructure (5), Major epidemiology studies (4)
-- Source health: 3 source(s) failed during collection: CIDRAP, FDA Foodborne Outbreaks, California Department of Public Health News.
+- Category mix: Outbreaks and emerging infections (75), Policy, surveillance, and public health infrastructure (5), Major epidemiology studies (4)
+- Source health: 2 source(s) failed during collection: CIDRAP, California Department of Public Health News.
 
 ## Ongoing stories and what changed
 ### Historical epidemiology and ancient pathogens
@@ -31,7 +31,7 @@ Search window: 7 day(s) ending 2026-12-18
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 25 item(s) across 24 source(s).
+- Newly tracked story cluster: 27 item(s) across 26 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - NDTV now includes deaths or fatal cases in the story frame.
 
@@ -58,10 +58,10 @@ Search window: 7 day(s) ending 2026-12-18
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 25 item(s) across 24 source(s); 1 official/primary-source item(s).
+- Topic size: 27 item(s) across 26 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Dengue outbreak strains hospitals in Bangladesh amid unusual weather](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbG1jMDJkajdxWi1mQ3NXSFUweEx2N0V0TGxFOG8tUS1nd1QwcERJbjREblBOU0Roc1VkWkY2WWZGX3V2RjZjNHhianJSZjY3MTljbmpnbUhmUk9odV9iSjZvcmxTUWJTWi1nWTNtWEphckdwRXdsR2dQMDdIU2JVZnBXRkZ3UWpxMjRqV3htU2tuTVVOT0ZQdHYxdkRDVWRjdkQ0V0lERzBHcFNuYXJXaNIBtgFBVV95cUxNajltVVhWMDEzM0dVZm5NRXJsZGdOMGg0c0VWZXF0OXJjd3ZuZ3NKTHlKcUFWWjZnWXNEdElOZFpSM0RDa0NLX25nSWpDaVA0RlFMXzRqV1JuWUJhc3IyNlR3a0FaSnA1VmduTVphdElCYnNLR1dtemNnb0tzOFkwcmZ6andJUEN4TjRIbVBtOTZWeWlNMlJhRVpIajFkRmx2eFo3UjI5Z1BrcllpajRxWGpCVUhaZw?oc=5) (Al Jazeera); [Vietnam: Ho Chi Minh City reports year-end dengue surge](https://outbreaknewstoday.substack.com/p/vietnam-ho-chi-minh-city-reports-216) (Outbreak News Today)
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Peru declares health emergency as El Niño drives surge in dengue cases](https://www.zaobao.com.sg/en/news/world/peru-declares-health-emergency-el-nino-drives-surge-dengue-cases) (联合早报); [Dengue outbreak strains hospitals in Bangladesh amid unusual weather](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbG1jMDJkajdxWi1mQ3NXSFUweEx2N0V0TGxFOG8tUS1nd1QwcERJbjREblBOU0Roc1VkWkY2WWZGX3V2RjZjNHhianJSZjY3MTljbmpnbUhmUk9odV9iSjZvcmxTUWJTWi1nWTNtWEphckdwRXdsR2dQMDdIU2JVZnBXRkZ3UWpxMjRqV3htU2tuTVVOT0ZQdHYxdkRDVWRjdkQ0V0lERzBHcFNuYXJXaNIBtgFBVV95cUxNajltVVhWMDEzM0dVZm5NRXJsZGdOMGg0c0VWZXF0OXJjd3ZuZ3NKTHlKcUFWWjZnWXNEdElOZFpSM0RDa0NLX25nSWpDaVA0RlFMXzRqV1JuWUJhc3IyNlR3a0FaSnA1VmduTVphdElCYnNLR1dtemNnb0tzOFkwcmZ6andJUEN4TjRIbVBtOTZWeWlNMlJhRVpIajFkRmx2eFo3UjI5Z1BrcllpajRxWGpCVUhaZw?oc=5) (Al Jazeera)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -453,6 +453,8 @@ Search window: 7 day(s) ending 2026-12-18
   Limited detail was available from feed metadata alone.
 - [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) | The Guardian | 2026-12-18T13:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
+- [United Nations High Commissioner for Refugees (UNHCR) warns Ebola outbreak threatens displaced communities in Democratic Republic of the Congo (DRC) and beyond](https://africa.com/apo/united-nations-high-commissioner-for-refugees-unhcr-warns-ebola-outbreak-threatens-displaced-communities-in-democratic-republic-of-the-congo-drc-and-beyond) | Africa.com | 2026-12-18T08:35+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Western Equatoria: No Ebola cases, border surveillance tightened](https://eyeradio.org/western-equatoria-no-ebola-cases-border-surveillance-tightened/) | Eye Radio | 2026-12-18T06:44+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-17T23:35+00:00 | Outbreaks and emerging infections
@@ -474,8 +476,6 @@ Search window: 7 day(s) ending 2026-12-18
 - [Fatality rate in Congo's Ebola outbreak reaches 50%](https://www.reuters.com/business/healthcare-pharmaceuticals/fatality-rate-congos-ebola-outbreak-reaches-50-2026-12-15/) | Reuters | 2026-12-15T17:06+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Doctors Without Borders says health post attacked in DRC amid Ebola outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id\=138936778) | ABC News - Breaking News, Latest News and Videos | 2026-12-15T16:53+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Uganda confirms two new Ebola cases in Kampala](https://eyeradio.org/uganda-confirms-two-new-ebola-cases-in-kampala/) | Eye Radio | 2026-12-15T15:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
