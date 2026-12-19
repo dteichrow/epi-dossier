@@ -7,31 +7,38 @@
       "BBC",
       "CIDRAP",
       "Guardian",
+      "NPR",
       "New York Times",
       "PBS",
       "Reuters"
     ],
-    "metadata_only_count": 61,
+    "metadata_only_count": 69,
     "sources_cached": 0,
-    "sources_failed": 2,
-    "sources_live": 79,
+    "sources_failed": 3,
+    "sources_live": 88,
     "story_count_change": 5,
     "wrapper_only_count": 7
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 79,
+    "live": 88,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-18T13:56:35",
+  "generated_at": "2026-12-18T17:17:44",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
       "required": true,
       "source": "CIDRAP",
       "source_type": "rss"
+    },
+    {
+      "error": "403 Client Error: Forbidden for url: https://r.jina.ai/http://https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks",
+      "required": true,
+      "source": "FDA Foodborne Outbreaks",
+      "source_type": "html_list"
     },
     {
       "error": "404 Client Error: Not Found for url: https://www.cdph.ca.gov/assets/comms/",
