@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-20
-Generated at: 2026-12-20T12:02
+Generated at: 2026-12-20T15:29
 Search window: 7 day(s) ending 2026-12-20
 
 ## Executive scan
@@ -25,15 +25,15 @@ Search window: 7 day(s) ending 2026-12-20
 
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 55 item(s) across 45 source(s).
+- Newly tracked story cluster: 56 item(s) across 47 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 26 item(s) across 24 source(s).
+- Newly tracked story cluster: 25 item(s) across 24 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
-- The Times of India now foregrounds vaccination or vaccine policy in the story.
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Occupational and environmental epidemiology
 - Lead item: [Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135) (CDC MMWR)
@@ -50,15 +50,15 @@ Search window: 7 day(s) ending 2026-12-20
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 55 item(s) across 45 source(s); 1 official/primary-source item(s).
+- Topic size: 56 item(s) across 47 source(s); 1 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [Half of Confirmed Ebola Patients Die in DR Congo Outbreak](https://www.tovima.com/world/half-of-confirmed-ebola-patients-die-in-dr-congo-outbreak/) (tovima.com); [IMF unlocks $755 million for DRC as Ebola outbreak spreads](https://sundayworld.co.za/africa/imf-unlocks-755-million-for-drc-as-ebola-outbreak-spreads/) (Johannesburg Sunday World); [Liberia: Ebola treatment centre sets a new pace - WHO | Regional Office for Africa](https://www.afro.who.int/pt/node/2423?form\=FUNKUKTZPCK) (WHO); [IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak](https://www.ghanaweb.com/GhanaHomePage/africa/IMF-unlocks-755-million-dollars-for-DR-Congo-amid-Ebola-outbreak-2066838) (GhanaWeb)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [WHO calls for end to violence as Ebola outbreak persists in DR Congo](https://peopledaily.digital/news/who-calls-for-end-to-violence-as-ebola-outbreak-persists-in-dr-congo) (People Daily); [Half of Confirmed Ebola Patients Die in DR Congo Outbreak](https://www.tovima.com/world/half-of-confirmed-ebola-patients-die-in-dr-congo-outbreak/) (tovima.com); [IMF unlocks $755 million for DRC as Ebola outbreak spreads](https://sundayworld.co.za/africa/imf-unlocks-755-million-for-drc-as-ebola-outbreak-spreads/) (Johannesburg Sunday World); [Liberia: Ebola treatment centre sets a new pace - WHO | Regional Office for Africa](https://www.afro.who.int/pt/node/2423?form\=FUNKUKTZPCK) (WHO)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 26 item(s) across 24 source(s); 1 official/primary-source item(s).
+- Topic size: 25 item(s) across 24 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
 - Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) (The Guardian); [Dengue outbreak strains hospitals in Bangladesh amid unusual weather](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbG1jMDJkajdxWi1mQ3NXSFUweEx2N0V0TGxFOG8tUS1nd1QwcERJbjREblBOU0Roc1VkWkY2WWZGX3V2RjZjNHhianJSZjY3MTljbmpnbUhmUk9odV9iSjZvcmxTUWJTWi1nWTNtWEphckdwRXdsR2dQMDdIU2JVZnBXRkZ3UWpxMjRqV3htU2tuTVVOT0ZQdHYxdkRDVWRjdkQ0V0lERzBHcFNuYXJXaNIBtgFBVV95cUxNajltVVhWMDEzM0dVZm5NRXJsZGdOMGg0c0VWZXF0OXJjd3ZuZ3NKTHlKcUFWWjZnWXNEdElOZFpSM0RDa0NLX25nSWpDaVA0RlFMXzRqV1JuWUJhc3IyNlR3a0FaSnA1VmduTVphdElCYnNLR1dtemNnb0tzOFkwcmZ6andJUEN4TjRIbVBtOTZWeWlNMlJhRVpIajFkRmx2eFo3UjI5Z1BrcllpajRxWGpCVUhaZw?oc=5) (Al Jazeera)
@@ -443,13 +443,13 @@ Search window: 7 day(s) ending 2026-12-20
   During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared with weeks 43 – 45), reported cases decreased by 4.8% and deaths by 3.1%; the decrease is confined to Ituri and Tshopo. The proportion of deaths occurring in the community was 63% (157 of 250), after 66% in week 47.
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
-- [Half of Confirmed Ebola Patients Die in DR Congo Outbreak](https://www.tovima.com/world/half-of-confirmed-ebola-patients-die-in-dr-congo-outbreak/) | tovima.com | 2026-12-20T11:36+00:00 | Outbreaks and emerging infections
+- [WHO calls for end to violence as Ebola outbreak persists in DR Congo](https://peopledaily.digital/news/who-calls-for-end-to-violence-as-ebola-outbreak-persists-in-dr-congo) | People Daily | 2026-12-20T22:43+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Half of Confirmed Ebola Patients Die in DR Congo Outbreak](https://www.tovima.com/world/half-of-confirmed-ebola-patients-die-in-dr-congo-outbreak/) | tovima.com | 2026-12-20T20:04+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [IMF unlocks $755 million for DRC as Ebola outbreak spreads](https://sundayworld.co.za/africa/imf-unlocks-755-million-for-drc-as-ebola-outbreak-spreads/) | Johannesburg Sunday World | 2026-12-20T10:20+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Liberia: Ebola treatment centre sets a new pace - WHO | Regional Office for Africa](https://www.afro.who.int/pt/node/2423?form\=FUNKUKTZPCK) | WHO | 2026-12-20T08:53+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak](https://www.ghanaweb.com/GhanaHomePage/africa/IMF-unlocks-755-million-dollars-for-DR-Congo-amid-Ebola-outbreak-2066838) | GhanaWeb | 2026-12-20T08:48+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak](https://www.islamtimes.com/en/news/1318989/imf-provides-755-million-in-funding-to-dr-congo-amid-major-ebola-outbreak) | اسلام تايمز | 2026-12-20T07:38+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -461,9 +461,9 @@ Search window: 7 day(s) ending 2026-12-20
   Limited detail was available from feed metadata alone.
 - [Ebola cases top 13,400 at 7-month mark: Africa CDC](https://eastleighvoice.co.ke/health/436837/ebola-cases-top-13400-at-7-month-mark-africa-cdc?amp\=1) | The Eastleigh Voice | 2026-12-19T20:15+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-19T16:45+00:00 | Outbreaks and emerging infections
+- [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/ebola-outbreak-risks-becoming-deadliest-record-irc-warns/story?id\=133305446) | ABC News - Breaking News, Latest News and Videos | 2026-12-19T19:35+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700](https://myrepublica.nagariknetwork.com/news/who-chief-presses-for-ebola-truces-in-dr-congo-as-death-toll-tops-6700-81-39.html) | myRepublica | 2026-12-19T12:30+00:00 | Outbreaks and emerging infections
+- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-19T16:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [IMF Adds $530 Million to Congo Loan Programs Amid Ebola Outbreak](https://www.tradingview.com/news/binance_news:508ab86c3094b:0-imf-adds-530-million-to-congo-loan-programs-amid-ebola-outbreak/) | TradingView | 2026-12-19T11:39+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
