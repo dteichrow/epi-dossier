@@ -1,7 +1,7 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2026-12-19
-Generated at: 2026-12-19T20:51
-Search window: 7 day(s) ending 2026-12-19
+Date: 2026-12-20
+Generated at: 2026-12-20T02:47
+Search window: 7 day(s) ending 2026-12-20
 
 ## Executive scan
 - [Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135) (CDC MMWR; 2026-12-17T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
@@ -12,7 +12,7 @@ Search window: 7 day(s) ending 2026-12-19
 - [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa; 2026-12-15T10:46+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies; 2026-12-15T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (80), Policy, surveillance, and public health infrastructure (5), Major epidemiology studies (4)
+- Category mix: Outbreaks and emerging infections (91), Major epidemiology studies (4), Policy, surveillance, and public health infrastructure (4)
 - Source health: 2 source(s) failed during collection: CIDRAP, California Department of Public Health News.
 
 ## Ongoing stories and what changed
@@ -25,13 +25,13 @@ Search window: 7 day(s) ending 2026-12-19
 
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 50 item(s) across 41 source(s).
+- Newly tracked story cluster: 59 item(s) across 49 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 24 item(s) across 22 source(s).
+- Newly tracked story cluster: 22 item(s) across 21 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
@@ -41,24 +41,24 @@ Search window: 7 day(s) ending 2026-12-19
 - Monitoring: Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site
 - CDC MMWR now explicitly uses investigation or monitoring language.
 
-### Rift Valley fever
-- Lead item: [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search)
+### Tuberculosis and antimicrobial resistance
+- Lead item: [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) (WHO Regional Office for Africa)
 - Newly tracked story cluster: 3 item(s) across 3 source(s).
-- Monitoring: Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.
-- The linked sources provide the current reporting record; this entry does not establish a new development.
+- Monitoring: Health Systems and Services Cluster: 2025 highlights
+- The Hindu now foregrounds vaccination or vaccine policy in the story.
 
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 50 item(s) across 41 source(s); 1 official/primary-source item(s).
+- Topic size: 59 item(s) across 49 source(s); 1 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [DR Congo battles deadliest Ebola outbreak in its history](https://qazinform.com/news/dr-congo-battles-deadliest-ebola-outbreak-in-its-history-af3380) (Qazinform); [IMF Provides $755 Million in Financing to DR Congo amid Escalating Ebola Outbreak](https://see.news/imf-provides-755-million-in-financing-to-dr-congo-amid-escalating-ebola-outbreak) (Sada Elbalad English); [IMF approves $755 million in funding for DR Congo amid Ebola outbreak](https://www.thecitizen.co.tz/tanzania/news/africa/imf-approves-755-million-in-funding-for-dr-congo-amid-ebola-outbreak-11255372) (The Citizen); [IMF Makes $755 Million Available to DR Congo Amid Ebola Outbreak](https://www.jordannews.jo/Section-112/Economy/IMF-Makes-755-Million-Available-to-DR-Congo-Amid-Ebola-Outbreak-60262) (www.jordannews.jo)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak](https://www.ghanaweb.com/GhanaHomePage/africa/IMF-unlocks-755-million-dollars-for-DR-Congo-amid-Ebola-outbreak-2066838) (GhanaWeb); [American doctor tests positive for Ebola in Democratic Republic of Congo outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/drc-ebola-outbreak-affecting-small-number-americans-cdc/story?id\=133061121) (ABC News - Breaking News, Latest News and Videos); [IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak](https://www.islamtimes.com/en/news/1318989/imf-provides-755-million-in-funding-to-dr-congo-amid-major-ebola-outbreak) (اسلام تايمز); [WHO chief urges six-month ceasefire as Congo battles its deadliest Ebola outbreak](https://www.thenews.com.pk/latest/1428370-who-chief-urges-six-month-ceasefire-as-congo-battles-its-deadliest-ebola-outbreak) (The News International)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 24 item(s) across 22 source(s); 1 official/primary-source item(s).
+- Topic size: 22 item(s) across 21 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
 - Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
 - Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) (The Guardian); [Florida adds 33 dengue cases as outbreak stretches into December](https://www.tallahassee.com/story/news/2026/12/18/florida-dengue-outbreak-december-update/93292200007/) (Tallahassee Democrat)
@@ -69,7 +69,7 @@ Search window: 7 day(s) ending 2026-12-19
 - Topic size: 6 item(s) across 6 source(s); 3 official/primary-source item(s).
 - Lead item: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC, 2026-12-15T14:05+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.com/news/articles/cm04w2vdw7d0o) (BBC); [Ebola in Australia? What the experts say](https://www.medicalrepublic.com.au/ebola-in-australia-what-the-experts-say/131670) (Medical Republic); [Peru declares national emergency in face of infectious diseases linked to El Niño](https://www.washingtonpost.com/video/climate-environment/peru-declares-national-emergency-in-face-of-infectious-diseases-linked-to-el-nino/2026/12/15/599aca98-9fff-4d9f-99f9-7e81d81947e8_video.html) (The Washington Post)
+- Evidence notes: [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) (Africa CDC); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Ebola in Australia? What the experts say](https://www.medicalrepublic.com.au/ebola-in-australia-what-the-experts-say/131670) (Medical Republic); [Peru declares national emergency in face of infectious diseases linked to El Niño](https://www.washingtonpost.com/video/climate-environment/peru-declares-national-emergency-in-face-of-infectious-diseases-linked-to-el-nino/2026/12/15/599aca98-9fff-4d9f-99f9-7e81d81947e8_video.html) (The Washington Post); [Antibiotic resistance and biofilm formation of Pseudomonas aeruginosa isolated from patients with chronic suppurative otitis media in Jordan: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43182659/) (PubMed Infectious Disease Search)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -81,6 +81,14 @@ Search window: 7 day(s) ending 2026-12-19
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
+### Tuberculosis and antimicrobial resistance
+- Topic size: 3 item(s) across 3 source(s); 1 official/primary-source item(s).
+- Lead item: [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) (WHO Regional Office for Africa, 2026-12-08T11:18+00:00)
+- Detailed note: Geographic accessibility contributed 14.2% of mean absolute Shapley additive explanation (SHAP) values and ranked third of nine domains, but removal changed ROC-AUC by only 0.002 (95% CI -0.001 to 0.005). Patient delay has been widely studied, but its determinants vary across health systems, socioeconomic contexts, and geographic settings 7 , 8 , 9 , 10 , 11 . Areas covered Maternal, newborn, child, adolescent...
+- Evidence notes: [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) (WHO Regional Office for Africa); [Fine-scale geographic accessibility is associated with delayed entry into tuberculosis care in mountainous China](https://www.nature.com/articles/s41598-026-85007-8) (Nature); [Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more](https://www.thehindu.com/sci-tech/health/health-wrap-episode-64-discusses-nipah-outbreak-new-tb-vaccine-candidate-childrens-digital-safety-and-more/article71837669.ece) (The Hindu)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
+
 ### Rift Valley fever
 - Topic size: 3 item(s) across 3 source(s); 1 official/primary-source item(s).
 - Lead item: [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search, 2026-12-14T00:00)
@@ -88,14 +96,6 @@ Search window: 7 day(s) ending 2026-12-19
 - Evidence notes: [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search); [Rift Valley Fever Outbreak Confirmed in Free State](https://novanews.co.za/rift-valley-fever-outbreak-confirmed-in-free-state/) (https://novanews.co.za/); [Rift Valley Fever outbreak raises human health concerns](https://www.farmersweekly.co.za/agri-news/south-africa/rift-valley-fever-outbreak-raises-human-health-concerns/) (Farmer's Weekly SA)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
-### Historical epidemiology and ancient pathogens
-- Topic size: 3 item(s) across 1 source(s); 3 official/primary-source item(s).
-- Lead item: [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies, 2026-12-16T00:00)
-- Detailed note: Eligible contacts, paucibacillary patients and multibacillary patients who have completed ≥6 months of multidrug therapy (MDT) will receive two MIP doses at 0 and 6 months, whereas newly diagnosed multibacillary patients and those who have received less than 6 months of MDT will receive three MIP doses at 0, 6 and 12 months. Clinical Trials Registry-India (CTRI/2024/12/078292), prospectively registered on 18...
-- Evidence notes: [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies); [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies); [MIP vaccination of leprosy patients and their contacts in Haryana and Delhi: protocol for an implementation research study in the postelimination era.](https://pubmed.ncbi.nlm.nih.gov/43187200/) (PubMed Historical Pathogen Case Studies)
-- Why this topic matters now: It may influence public-health messaging, travel guidance, or risk framing. It may shape how new evidence is framed before broader consensus forms.
-- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 
 ## Last major outbreaks on file
@@ -443,13 +443,27 @@ Search window: 7 day(s) ending 2026-12-19
   During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared with weeks 43 – 45), reported cases decreased by 4.8% and deaths by 3.1%; the decrease is confined to Ituri and Tshopo. The proportion of deaths occurring in the community was 63% (157 of 250), after 66% in week 47.
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
+- [IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak](https://www.ghanaweb.com/GhanaHomePage/africa/IMF-unlocks-755-million-dollars-for-DR-Congo-amid-Ebola-outbreak-2066838) | GhanaWeb | 2026-12-20T08:48+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [American doctor tests positive for Ebola in Democratic Republic of Congo outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/drc-ebola-outbreak-affecting-small-number-americans-cdc/story?id\=133061121) | ABC News - Breaking News, Latest News and Videos | 2026-12-20T08:42+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak](https://www.islamtimes.com/en/news/1318989/imf-provides-755-million-in-funding-to-dr-congo-amid-major-ebola-outbreak) | اسلام تايمز | 2026-12-20T07:38+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO chief urges six-month ceasefire as Congo battles its deadliest Ebola outbreak](https://www.thenews.com.pk/latest/1428370-who-chief-urges-six-month-ceasefire-as-congo-battles-its-deadliest-ebola-outbreak) | The News International | 2026-12-20T07:37+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [The Philippines has temporarily banned the importation of poultry products from at least five countries due to the threat of avian influenza, according to the latest circular from the Department of Agriculture. READ: https://www.gmanetwork.com/news/money/economy/1013183/ph-bans-poultry-from-5-countries-due-to-bird-flu-da/story/](https://www.facebook.com/gmanews/posts/the-philippines-has-temporarily-banned-the-importation-of-poultry-products-from/1843070307864618/) | Facebook | 2026-12-20T05:35+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [DR Congo battles deadliest Ebola outbreak in its history](https://qazinform.com/news/dr-congo-battles-deadliest-ebola-outbreak-in-its-history-af3380) | Qazinform | 2026-12-19T23:31+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [IMF Provides $755 Million in Financing to DR Congo amid Escalating Ebola Outbreak](https://see.news/imf-provides-755-million-in-financing-to-dr-congo-amid-escalating-ebola-outbreak) | Sada Elbalad English | 2026-12-19T22:06+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [IMF approves $755 million in funding for DR Congo amid Ebola outbreak](https://www.thecitizen.co.tz/tanzania/news/africa/imf-approves-755-million-in-funding-for-dr-congo-amid-ebola-outbreak-11255372) | The Citizen | 2026-12-19T16:19+00:00 | Outbreaks and emerging infections
+- [WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700](https://myrepublica.nagariknetwork.com/news/who-chief-presses-for-ebola-truces-in-dr-congo-as-death-toll-tops-6700-81-39.html) | myRepublica | 2026-12-19T12:30+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [IMF Makes $755 Million Available to DR Congo Amid Ebola Outbreak](https://www.jordannews.jo/Section-112/Economy/IMF-Makes-755-Million-Available-to-DR-Congo-Amid-Ebola-Outbreak-60262) | www.jordannews.jo | 2026-12-19T11:04+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [IMF announces $755M in support for DR Congo amid Ebola outbreak](https://www.aa.com.tr/en/africa/imf-announces-755m-in-support-for-dr-congo-amid-ebola-outbreak/4164535) | Anadolu Ajansı | 2026-12-19T10:40+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [IMF unlocks $755M for Congo as Ebola outbreak spreads](https://report.az/en/other-countries/imf-unlocks-755m-for-congo-as-ebola-outbreak-spreads) | Report.az | 2026-12-19T10:13+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [IMF Approves $755M For DR Congo Amid Ebola Outbreak](https://www.arise.tv/imf-approves-755m-for-dr-congo-amid-ebola-outbreak/) | Arise News | 2026-12-19T09:46+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -459,23 +473,9 @@ Search window: 7 day(s) ending 2026-12-19
   Limited detail was available from feed metadata alone.
 - [Congo races to contain Ebola as outbreak nears city of 17 million](https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million) | PBS | 2026-12-18T23:50+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [IMF unlocks $755 million for Congo as Ebola outbreak spreads](https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0Z0:0-imf-unlocks-755-million-for-congo-as-ebola-outbreak-spreads/) | TradingView | 2026-12-18T23:12+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [IMF Approves More Congo Funding to Address Ebola Outbreak](https://www.miragenews.com/imf-approves-more-congo-funding-to-address-1797790/) | Mirage News | 2026-12-18T22:26+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kampala Ebola cases rise to 14](https://eyeradio.org/kampala-ebola-cases-rise-to-14/) | Eye Radio | 2026-12-18T15:06+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) | The Guardian | 2026-12-18T13:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [United Nations High Commissioner for Refugees (UNHCR) warns Ebola outbreak threatens displaced communities in Democratic Republic of the Congo (DRC) and beyond](https://africa.com/apo/united-nations-high-commissioner-for-refugees-unhcr-warns-ebola-outbreak-threatens-displaced-communities-in-democratic-republic-of-the-congo-drc-and-beyond) | Africa.com | 2026-12-18T08:35+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Western Equatoria: No Ebola cases, border surveillance tightened](https://eyeradio.org/western-equatoria-no-ebola-cases-border-surveillance-tightened/) | Eye Radio | 2026-12-18T06:44+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-17T23:35+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Nipah virus cases rising in India: Does your health insurance cover treatment costs? How to file a claim](https://www.bhaskarenglish.in/business/news/nipah-virus-india-health-insurance-claim-treatment-costs-140013199.html) | Bhaskar English | 2026-12-17T23:30+00:00 | Outbreaks and emerging infections
-  How to file a claim Bhaskar English
-- [The New York Times. . Ebola has spread across the Democratic Republic of Congo for months, traveling west from town to town. Our reporter Declan Walsh visited the Congolese town of Bafwasende where the ebola response collapsed after a nurse was killed and the new treatment center was firebombed.](https://www.facebook.com/nytimes/videos/how-the-ebola-response-collapsed-in-this-congolese-town/3027123287624134/) | Facebook | 2026-12-17T22:25+00:00 | Outbreaks and emerging infections
+- [BREAKING: Uganda Discharges Last Ebola Patient From Mulago Isolation Unit](https://ugdiplomat.com/breaking-uganda-discharges-last-ebola-patient-from-mulago-isolation-unit/bpage/3/) | UG Diplomat | 2026-12-18T21:22+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -534,6 +534,7 @@ Search window: 7 day(s) ending 2026-12-19
 
 ## Possible blog/video angles
 - Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
+- Bird flu signal versus noise: separating livestock surveillance updates from true human-risk changes.
 - Occupational epidemiology angle: when workplace exposure reports become early-warning public-health signals.
 - Historical epi angle: how ancient-pathogen papers can sharpen modern outbreak interpretation.
 - Speculative: build a recurring segment on what official surveillance channels emphasized today versus what headlines emphasized.
