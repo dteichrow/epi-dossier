@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-19
-Generated at: 2026-12-19T16:02
+Generated at: 2026-12-19T20:51
 Search window: 7 day(s) ending 2026-12-19
 
 ## Executive scan
@@ -12,8 +12,8 @@ Search window: 7 day(s) ending 2026-12-19
 - [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa; 2026-12-15T10:46+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies; 2026-12-15T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Genomic epidemiology of the 2025 Rift Valley fever outbreak in Senegal reveals lineage H diversification and co-detection of a 2022-related genetic group.](https://pubmed.ncbi.nlm.nih.gov/43130610/) (PubMed Infectious Disease Search; 2026-12-14T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (84), Policy, surveillance, and public health infrastructure (7), Major epidemiology studies (4)
-- Source health: 3 source(s) failed during collection: CIDRAP, FDA Foodborne Outbreaks, California Department of Public Health News.
+- Category mix: Outbreaks and emerging infections (80), Policy, surveillance, and public health infrastructure (5), Major epidemiology studies (4)
+- Source health: 2 source(s) failed during collection: CIDRAP, California Department of Public Health News.
 
 ## Ongoing stories and what changed
 ### Historical epidemiology and ancient pathogens
@@ -25,15 +25,15 @@ Search window: 7 day(s) ending 2026-12-19
 
 ### Ebola virus disease
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 52 item(s) across 44 source(s).
+- Newly tracked story cluster: 50 item(s) across 41 source(s).
 - Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 28 item(s) across 27 source(s).
+- Newly tracked story cluster: 24 item(s) across 22 source(s).
 - Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
-- Newswav now includes deaths or fatal cases in the story frame.
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Occupational and environmental epidemiology
 - Lead item: [Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135) (CDC MMWR)
@@ -50,18 +50,18 @@ Search window: 7 day(s) ending 2026-12-19
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 52 item(s) across 44 source(s); 1 official/primary-source item(s).
+- Topic size: 50 item(s) across 41 source(s); 1 official/primary-source item(s).
 - Lead item: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa, 2026-12-07T15:40+00:00)
 - Detailed note: During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared...
-- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [IMF approves $755 million in funding for DR Congo amid Ebola outbreak](https://www.thecitizen.co.tz/tanzania/news/africa/imf-approves-755-million-in-funding-for-dr-congo-amid-ebola-outbreak-11255372) (The Citizen); [WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700](https://myrepublica.nagariknetwork.com/news/who-chief-presses-for-ebola-truces-in-dr-congo-as-death-toll-tops-6700-81-39.html) (myRepublica); [IMF Makes $755 Million Available to DR Congo Amid Ebola Outbreak](https://www.jordannews.jo/Section-112/Economy/IMF-Makes-755-Million-Available-to-DR-Congo-Amid-Ebola-Outbreak-60262) (www.jordannews.jo); [IMF Approves $755M For DR Congo Amid Ebola Outbreak](https://www.arise.tv/imf-approves-755m-for-dr-congo-amid-ebola-outbreak/) (Arise News)
+- Evidence notes: [Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) (WHO Regional Office for Africa); [DR Congo battles deadliest Ebola outbreak in its history](https://qazinform.com/news/dr-congo-battles-deadliest-ebola-outbreak-in-its-history-af3380) (Qazinform); [IMF Provides $755 Million in Financing to DR Congo amid Escalating Ebola Outbreak](https://see.news/imf-provides-755-million-in-financing-to-dr-congo-amid-escalating-ebola-outbreak) (Sada Elbalad English); [IMF approves $755 million in funding for DR Congo amid Ebola outbreak](https://www.thecitizen.co.tz/tanzania/news/africa/imf-approves-755-million-in-funding-for-dr-congo-amid-ebola-outbreak-11255372) (The Citizen); [IMF Makes $755 Million Available to DR Congo Amid Ebola Outbreak](https://www.jordannews.jo/Section-112/Economy/IMF-Makes-755-Million-Available-to-DR-Congo-Amid-Ebola-Outbreak-60262) (www.jordannews.jo)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 28 item(s) across 27 source(s); 1 official/primary-source item(s).
+- Topic size: 24 item(s) across 22 source(s); 1 official/primary-source item(s).
 - Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
-- Detailed note: BANGKOK, Dec 19 - Thailand has recorded 41,515 dengue fever cases and 56 deaths this year, with the government urging the public to remain vigilant amid rising infections in several areas, particularly the southern and central regions and Bangkok. Data from the Division of Epidemiology's Digital Disease Surveillance system showed cumulative cases recorded between January 1 and December 9, with Bangkok registering...
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [Thailand records over 41,000 dengue cases, 56 deaths in 2026 as govt urges vigilance](https://newswav.com/article/thailand-records-over-41-000-dengue-cases-56-deaths-in-2026-as-govt-urges-v-A2612_nb1sZ1) (Newswav); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) (The Guardian)
+- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
+- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjJWYWNRVHRWUVhhSUg2ZGtxVTBNQUF2U1dFSlZsUEhvbU5WRDBDLUFWaXltNU1KYzRQbGd3Tk5LZ3lzMHVkaFJob1R6NmRhTjE2a29xa1laVjMwOEVlY05aT0Z4MmlJYjNwZWtqSV9Fbnh0RlVvMmVId2ktLTZZZGlYblFyem43SDREOGk5YVYtbHZaQWF6VHYtd3hFYWVKNktWbXozc0NGNHV6eU9rUXRIYzBqMjUxY0h2R1FR?oc=5) (PBS); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TYkZuekdXc2RIbF9ncm5BWWxXcWNTbjF3RllfY19aOEQ4ZmpYWEEtdXdfTl9hMFN3N2czSDhaYVVMd3BCdkJHOUN3LTBXZHRuT0JodzdXUUV1OFg4NVlPNTVYT09ZN0FxclVRWWJVYVVzUXpLeGxIYzB1aw?oc=5) (The Guardian); [Florida adds 33 dengue cases as outbreak stretches into December](https://www.tallahassee.com/story/news/2026/12/18/florida-dengue-outbreak-december-update/93292200007/) (Tallahassee Democrat)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -350,7 +350,7 @@ Search window: 7 day(s) ending 2026-12-19
 - Date: 2026-12-17T18:00+00:00
 - URL: https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767134
 - Category: Occupational and environmental epidemiology
-- Summary: This report describes cases of hepatitis C virus outbreak among patients at an office-based surgery center in New York City.
+- Summary: Weekly / December 17, 2026 / 75(49);721â726 Roisin McElroy, MD 1 ,2 ; Kavita Misra, PhD 2 ; Warangkana Sangchan, MD 3 ; Jane Greenko, MPH 3 ; Karen Southwick, MD 3 ; Ernest J. Clement, MS 3 ; Linda Styer, PhD 4 ; Renee Hallack 4 ; Christina Hwang, MPH 2 ; Kevin Madera 2 ; William G. During February 2023–April 2024, 26 cases of incident HCV infection were identified among patients at a single office-based surgery center in New York City.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -443,17 +443,19 @@ Search window: 7 day(s) ending 2026-12-19
   During epidemiological week 48 (23 – 29 November 2026), 480 confirmed cases and 250 confirmed deaths were reported, compared with 454 cases and 241 deaths in week 47 (+5.7% and +3.7%); the national seven-day average ranged between 58 and 71 cases per day, and 87 cases were reported on 26 November, the highest daily count since the 109 cases of 17 November. Over three epidemiological weeks (weeks 46 – 48 compared with weeks 43 – 45), reported cases decreased by 4.8% and deaths by 3.1%; the decrease is confined to Ituri and Tshopo. The proportion of deaths occurring in the community was 63% (157 of 250), after 66% in week 47.
 - [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
   To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
-- [IMF approves $755 million in funding for DR Congo amid Ebola outbreak](https://www.thecitizen.co.tz/tanzania/news/africa/imf-approves-755-million-in-funding-for-dr-congo-amid-ebola-outbreak-11255372) | The Citizen | 2026-12-19T16:19+00:00 | Outbreaks and emerging infections
+- [DR Congo battles deadliest Ebola outbreak in its history](https://qazinform.com/news/dr-congo-battles-deadliest-ebola-outbreak-in-its-history-af3380) | Qazinform | 2026-12-19T23:31+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [WHO chief presses for Ebola truces in DR Congo as death toll tops 6,700](https://myrepublica.nagariknetwork.com/news/who-chief-presses-for-ebola-truces-in-dr-congo-as-death-toll-tops-6700-81-39.html) | myRepublica | 2026-12-19T12:30+00:00 | Outbreaks and emerging infections
+- [IMF Provides $755 Million in Financing to DR Congo amid Escalating Ebola Outbreak](https://see.news/imf-provides-755-million-in-financing-to-dr-congo-amid-escalating-ebola-outbreak) | Sada Elbalad English | 2026-12-19T22:06+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [IMF approves $755 million in funding for DR Congo amid Ebola outbreak](https://www.thecitizen.co.tz/tanzania/news/africa/imf-approves-755-million-in-funding-for-dr-congo-amid-ebola-outbreak-11255372) | The Citizen | 2026-12-19T16:19+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [IMF Makes $755 Million Available to DR Congo Amid Ebola Outbreak](https://www.jordannews.jo/Section-112/Economy/IMF-Makes-755-Million-Available-to-DR-Congo-Amid-Ebola-Outbreak-60262) | www.jordannews.jo | 2026-12-19T11:04+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Thailand records over 41,000 dengue cases, 56 deaths in 2026 as govt urges vigilance](https://newswav.com/article/thailand-records-over-41-000-dengue-cases-56-deaths-in-2026-as-govt-urges-v-A2612_nb1sZ1) | Newswav | 2026-12-19T10:15+00:00 | Outbreaks and emerging infections
-  BANGKOK, Dec 19 - Thailand has recorded 41,515 dengue fever cases and 56 deaths this year, with the government urging the public to remain vigilant amid rising infections in several areas, particularly the southern and central regions and Bangkok. Data from the Division of Epidemiology's Digital Disease Surveillance system showed cumulative cases recorded between January 1 and December 9, with Bangkok registering the highest number of fatalities. Deputy Government Spokesman Ploythalay Laksameesaengchan said the country was reporting an average of 1,300 new cases weekly in 2026, raising concerns over a possible outbreak during the upcoming New Year holiday period.
 - [IMF Approves $755M For DR Congo Amid Ebola Outbreak](https://www.arise.tv/imf-approves-755m-for-dr-congo-amid-ebola-outbreak/) | Arise News | 2026-12-19T09:46+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Africa CDC: Ebola cases top 13,400 at 7-month mark](https://www.chinadailyasia.com/article/644503) | chinadailyhk | 2026-12-19T07:25+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [‘You are not alone’: World Health Organization (WHO) chief vows to stand with Democratic Republic of the Congo (DR Congo) through Ebola outbreak](https://africa.com/apo/you-are-not-alone-world-health-organization-who-chief-vows-to-stand-with-democratic-republic-of-the-congo-dr-congo-through-ebola-outbreak) | Africa.com | 2026-12-19T03:22+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Congo races to contain Ebola as outbreak nears city of 17 million](https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million) | PBS | 2026-12-18T23:50+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -474,8 +476,6 @@ Search window: 7 day(s) ending 2026-12-19
 - [Nipah virus cases rising in India: Does your health insurance cover treatment costs? How to file a claim](https://www.bhaskarenglish.in/business/news/nipah-virus-india-health-insurance-claim-treatment-costs-140013199.html) | Bhaskar English | 2026-12-17T23:30+00:00 | Outbreaks and emerging infections
   How to file a claim Bhaskar English
 - [The New York Times. . Ebola has spread across the Democratic Republic of Congo for months, traveling west from town to town. Our reporter Declan Walsh visited the Congolese town of Bafwasende where the ebola response collapsed after a nurse was killed and the new treatment center was firebombed.](https://www.facebook.com/nytimes/videos/how-the-ebola-response-collapsed-in-this-congolese-town/3027123287624134/) | Facebook | 2026-12-17T22:25+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [DR Congo: Ebola treatment center attacked in North Kivu](https://www.doctorswithoutborders.org/latest/dr-congo-ebola-treatment-center-attacked-north-kivu) | Doctors Without Borders | 2026-12-17T17:28+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
