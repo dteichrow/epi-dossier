@@ -1,26 +1,26 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-22
-Generated at: 2026-12-22T00:49
+Generated at: 2026-12-22T08:41
 Search window: 7 day(s) ending 2026-12-22
 
 ## Executive scan
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC; 2026-12-21T13:42+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
+- [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
 - [Longitudinal antepartum fetal surveillance using computerized non-stress test for prediction of composite adverse perinatal outcomes: a prospective observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43223626/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
 - [Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135) (CDC MMWR; 2026-12-17T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767134) (CDC MMWR; 2026-12-17T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies; 2026-12-16T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search; 2026-12-16T00:00; Major epidemiology studies; relevance 5/5)
-- [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa; 2026-12-15T10:46+00:00; Outbreaks and emerging infections; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (23), Major epidemiology studies (4), Policy, surveillance, and public health infrastructure (3)
+- Category mix: Outbreaks and emerging infections (26), Major epidemiology studies (4), Policy, surveillance, and public health infrastructure (3)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
-### Ebola virus disease
-- Lead item: [Local non-profit builds radios for Congo amid Ebola virus outbreak](https://www.chch.com/chch-news/local-non-profit-builds-radios-for-congo-amid-ebola-virus-outbreak/) (CHCH)
-- Newly tracked story cluster: 4 item(s) across 4 source(s).
-- Monitoring: Local non-profit builds radios for Congo amid Ebola virus outbreak
-- Anchorage Daily News now foregrounds vaccination or vaccine policy in the story.
+### Measles transmission and vaccination
+- Lead item: [The CDC says it will reverse the spread of measles. Here’s how.](https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5) (The Washington Post)
+- Newly tracked story cluster: 6 item(s) across 6 source(s).
+- Monitoring: The CDC says it will reverse the spread of measles. Here’s how.
+- The Guardian now foregrounds vaccination or vaccine policy in the story.
 
 ### Occupational and environmental epidemiology
 - Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC)
@@ -28,11 +28,11 @@ Search window: 7 day(s) ending 2026-12-22
 - Monitoring: Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola
 - CDC MMWR now explicitly uses investigation or monitoring language.
 
-### Measles transmission and vaccination
-- Lead item: [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News)
+### Ebola virus disease
+- Lead item: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (www.thehawk.in)
 - Newly tracked story cluster: 3 item(s) across 3 source(s).
-- Monitoring: Doctors issue new warning about measles outbreak during holiday season
-- The linked sources provide the current reporting record; this entry does not establish a new development.
+- Monitoring: Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak
+- Anchorage Daily News now foregrounds vaccination or vaccine policy in the story.
 
 ### Dengue and arboviruses
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian)
@@ -43,18 +43,18 @@ Search window: 7 day(s) ending 2026-12-22
 
 ## Major topics
 ### Miscellaneous signals
-- Topic size: 13 item(s) across 11 source(s); 5 official/primary-source item(s).
+- Topic size: 13 item(s) across 10 source(s); 5 official/primary-source item(s).
 - Lead item: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC, 2026-12-21T13:42+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Longitudinal antepartum fetal surveillance using computerized non-stress test for prediction of composite adverse perinatal outcomes: a prospective observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43223626/) (PubMed Infectious Disease Search); [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [UN peacekeepers support the fight against Ebola in Central Africa](https://peacekeeping.un.org/en/news/un-peacekeepers-support-the-fight-against-ebola-in-central-africa) (UN Peacekeeping)
+- Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search); [Longitudinal antepartum fetal surveillance using computerized non-stress test for prediction of composite adverse perinatal outcomes: a prospective observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43223626/) (PubMed Infectious Disease Search); [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Ebola virus disease
-- Topic size: 4 item(s) across 4 source(s); 0 official/primary-source item(s).
-- Lead item: [Local non-profit builds radios for Congo amid Ebola virus outbreak](https://www.chch.com/chch-news/local-non-profit-builds-radios-for-congo-amid-ebola-virus-outbreak/) (CHCH, 2026-12-22T00:44+00:00)
-- Detailed note: Cluster remains active across 4 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [Local non-profit builds radios for Congo amid Ebola virus outbreak](https://www.chch.com/chch-news/local-non-profit-builds-radios-for-congo-amid-ebola-virus-outbreak/) (CHCH); [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lOQmxGMkxYNUl4UWw2UlY5ajRrYlFXY2JXcHJ1b0tkV0hMa1ZhMWVkODJzTzN0MUVjSmV5VHVsaW9ZRXJ3ZjZER3lNZkNsdjFnTVRLLW95bU9oZHQ3NkpZVGdzSVVGRzZrTk9pMXM0R0RxRlFjUDlwbzRsRW9SOWtvbUR3OVQtdi0weE54cEFlQ29TRWRJX19rSlM4QVBpRXI3UUx1SWVVOGZ6YTgzSmZKZmFzRnhYLW9zV190a3ZoVVk4OEQ5WnZnandmcUhkbXdyUDV3?oc=5) (Anchorage Daily News); [Dr Moeti’s BBC interview: Ending the Ebola outbreak and strengthening WHO's capacity to respond to outbreaks - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3My0xODltTVRGTk02dWdVZEpVWXIzWnV3ajJwRzVQY2ZRd1g2cHFUalFtTUdzNUVFc1J2WTlVOF9CTDdkTE9qc3JVRk1iWjJJTHVIR0dROFppeS1SY2ItbE1ReU0?oc=5) (WHO); [WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeV9ZSy1CRnhoMWVpU2VxTlZ4LUc3YUxQVExfX0NvaFZZZXRzNFUyV1B6S2RZaHdyd1hXX254RGtRRXpwMlNxN3RraVhiVzBhSUxfUFQyajUwcVJOMXRBazFfWHdmbGFSZ0lpWm5tWHQ4MndSblZ3VWdMX1NuMklvSWVrODZUT0JaaFpVcXZ2N1NxWVNfNEFTWXhmcng4M0Vscmpxd0FwZ0tGY0xmSW1PM9IBtgFBVV95cUxQNVhOVmV2WEo5UlFqc2U5QV9TUHhDbXlIUHlIY1lQVTc3TmJ6bXdCNTlncUttc2lmbGg5QzF1UjRnUVlwS3p2b19jSENONllTQXhjQ1RnNmVFV0p1a0hrY2hGMVY3Um5vcXdiUVIzZE1uaGZ0RnQtMmhxeXBqc1dCRTFHMG5LUkh3dXA0X1dwNzlMME4xcGh5NFFyYjFaTGNzamluQU9yYjVIcHdRQkliX0MxRlNyZw?oc=5) (ABC News - Breaking News, Latest News and Videos)
+### Measles transmission and vaccination
+- Topic size: 6 item(s) across 6 source(s); 0 official/primary-source item(s).
+- Lead item: [The CDC says it will reverse the spread of measles. Here’s how.](https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5) (The Washington Post, 2026-12-22T16:19+00:00)
+- Detailed note: Cluster remains active across 6 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [The CDC says it will reverse the spread of measles. Here’s how.](https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5) (The Washington Post); [C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5) (The New York Times); [US plan to tackle deadly measles outbreak fails to prioritize vaccination](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUNfcmt3ZGdrSW9YSXR1QmtoQzFqWnp1RFhNZTdqQ3Y3NDdvU2EzUDZZRmdmRFZJZzNVbUNJT2hlZ0RkSmhXRkJ0R1JhSmJPRlJ4V0tTbGlUVXFGQ0FfcVNGSVBGaGZjcER5MkZKTlFNdC1WRFhyaW56WGM4VkpyY3VNOA?oc=5) (The Guardian); [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News); [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) (Reuters)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -66,29 +66,29 @@ Search window: 7 day(s) ending 2026-12-22
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Measles transmission and vaccination
+### Ebola virus disease
 - Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
-- Lead item: [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News, 2026-12-21T22:18+00:00)
+- Lead item: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (www.thehawk.in, 2026-12-22T15:57+00:00)
 - Detailed note: Cluster remains active across 3 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News); [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) (Reuters); [New report highlights rapid response to measles exposures in a childcare center](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckIzeTVsNVoyQVN1RHd0NGZyaXR0aS16WHgtUGExOTFVUHZkZXZJZUt1dThMQml1UERoa3ZQUElJWmVoSUFiQWxhLWU5bDNmc19zaEs1MThNeXRJc2Vic3JBRmFnbExpdnF3dUNwYVlRc0RuY2RCTzFRYUNCODlJVzJuejEwaUZxQ2JqOExldGxVdnI1VnZOUWNENW10ZVhicHpZVHNjbk1Idw?oc=5) (CIDRAP)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Evidence notes: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (www.thehawk.in); [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDZ3V2g3S3VyLVpaendLRkc5ZHU1Tk9PR04zSjN3Wkw2MjBZTTd6NWNtSF9rVHJBRnJPeHpzTXY5eXFHRjdhVXpMTnpJOW9KUWRrWGRHNG5XQjNzMTdJOVZ2MGh3UURVNU80aVFzTDFfQzRuZ3BIOGVSaUJKNl9CejVJY3VLTUZwOEs2WHNiZ1NjMDFQNmRnWkxFdTZyN1pyMV9R0gGoAUFVX3lxTFBTNkotRTEycE9Ta3BMeGoxdHFKZUE4T3lRRU1tNDNORU5nSHE1Sk84LWQzWGVkaTRhamI4anE2RWs1VkxRV3h0WWNxNUJoazBpaXF6emtCa1J6NkV6MXNoVm01RVJfbV96ZjVnQkFfTTd2RTVScUswRWtGdmNFejdwbmhpQlk2SDcyT3NUQUNJbnhxaUZ3WTRFNDl3SURaQ0RZYnJJcHFOdA?oc=5) (ABC News - Breaking News, Latest News and Videos); [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lOQmxGMkxYNUl4UWw2UlY5ajRrYlFXY2JXcHJ1b0tkV0hMa1ZhMWVkODJzTzN0MUVjSmV5VHVsaW9ZRXJ3ZjZER3lNZkNsdjFnTVRLLW95bU9oZHQ3NkpZVGdzSVVGRzZrTk9pMXM0R0RxRlFjUDlwbzRsRW9SOWtvbUR3OVQtdi0weE54cEFlQ29TRWRJX19rSlM4QVBpRXI3UUx1SWVVOGZ6YTgzSmZKZmFzRnhYLW9zV190a3ZoVVk4OEQ5WnZnandmcUhkbXdyUDV3?oc=5) (Anchorage Daily News)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
 - Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian, 2026-12-18T13:00+00:00)
 - Detailed note: Cluster remains active across 3 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Thailand Intensifies Efforts To Contain Dengue Outbreak In Southern Region](https://www.businesstoday.com.my/2026/12/19/thailand-intensifies-efforts-to-contain-dengue-outbreak-in-southern-region/) (BusinessToday Malaysia)
+- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Thailand Intensifies Efforts To Contain Dengue Outbreak In Southern Region](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTE5uNnpfd2FrV0VtcWFMdTdybUUzODh1dGR4czVNRU8yYldWRTFmMGtWczBsYmtYRDU1M05tMWxuWjh5MndlUFI1T3plSU44Z0JEZjFGRlRnYjlQQUIyZG5Edko4VmdlQW9GUjBNaDhzN1A0NE5KR1BoUVpZN0t3Y3pkcG1FWjBVcXh2R2lVeHRLX2dGZkhoWWg0cFQ1dVQ3eHEtSXNqb3RtRW1pZU5WTksyTS1uY2NwYktv?oc=5) (BusinessToday Malaysia)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Polio and wastewater surveillance
+### Middle East respiratory syndrome (MERS)
 - Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb, 2026-12-22T07:07+00:00)
-- Detailed note: 4 for the Syria polio outbreak response, the number of confirmed cases of circulating variant poliovirus type 1 (cVDPV1) has increased from three to four, all in Deir ez-Zor Governorate. Planning is underway for an additional campaign to reach more than 3.5 million children under five years in 14 governorates across the country to strengthen their immunity. Two female health workers told The Associated Press they...
-- Evidence notes: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb); [Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign](https://www.nbcnews.com/world/afghanistan/afghanistans-taliban-authorities-ban-women-health-workers-polio-vaccin-rcna614609) (NBC News)
+- Lead item: [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) (NewsNation, 2026-12-22T08:00+00:00)
+- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) (NewsNation); [CDC monitoring China MERS outbreak](https://news.google.com/rss/articles/CBMiekFVX3lxTE1OdWtOVXdGYmtrQm5GU0d5LVl2ZVlEQnRPeGY2dGpfX1lvWmlOVEpwWUtqXzgteElCVk56UTJnbC1fQXl2Q3dNUENzaWEwQnRHNjc5RlZScGcwWlU4S1ZMcGwyekNBZHhxR2pOT3VkQ0t6NHNlNF9PSndB?oc=5) (Taipei Times)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 
 ## Last major outbreaks on file
@@ -348,6 +348,16 @@ Search window: 7 day(s) ending 2026-12-22
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
+### Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.
+- Source: PubMed Infectious Disease Search
+- Date: 2026-12-21T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43225857/
+- Category: Major epidemiology studies
+- Summary: The putatively adaptive changes accumulated in nonstructural protein 5 (NS5), which, as previously described, functions as a cornerstone for virus genome replication and plays significant roles in anti-immune responses. Contingency analysis, coupled with genome-wide reconstruction of ancestral sequence, supports the occurrence of adaptive diversification in the emergence process of the proliferating clade (i.e., the late introduction-emergence phase) prior to its epidemic establishment in Asia and Oceania. We further performed a nearest-neighbor permutation test to examine the structural relationship between amino acid changes arising in these early and late epidemic stages.
+- Why it matters: Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### Longitudinal antepartum fetal surveillance using computerized non-stress test for prediction of composite adverse perinatal outcomes: a prospective observational cohort study.
 - Source: PubMed Infectious Disease Search
 - Date: 2026-12-21T00:00
@@ -408,70 +418,66 @@ Search window: 7 day(s) ending 2026-12-22
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### China reports death from MERS; epidemiologist assesses outbreak
-- Source: NewsNation
-- Date: 2026-12-22T08:00+00:00
-- URL: https://www.newsnationnow.com/health/china-death-mers-outbreak/
+### The CDC says it will reverse the spread of measles. Here’s how.
+- Source: The Washington Post
+- Date: 2026-12-22T16:19+00:00
+- URL: https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5
 - Category: Outbreaks and emerging infections
 - Summary: Limited detail was available from feed metadata alone.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
 - Caveats / uncertainty: Usable source detail was limited after cleanup.
 - Relevance score: 5/5
 
-### Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026
-- Source: ReliefWeb
-- Date: 2026-12-22T07:07+00:00
-- URL: https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026
-- Category: Outbreaks and emerging infections
-- Summary: 4 for the Syria polio outbreak response, the number of confirmed cases of circulating variant poliovirus type 1 (cVDPV1) has increased from three to four, all in Deir ez-Zor Governorate. Planning is underway for an additional campaign to reach more than 3.5 million children under five years in 14 governorates across the country to strengthen their immunity. The assigned date of paralysis onset was 21 October 2026 (before the current reporting period).
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 
 ## Other notable readings
-- [Local non-profit builds radios for Congo amid Ebola virus outbreak](https://www.chch.com/chch-news/local-non-profit-builds-radios-for-congo-amid-ebola-virus-outbreak/) | CHCH | 2026-12-22T00:44+00:00 | Outbreaks and emerging infections
+- [C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5) | The New York Times | 2026-12-22T16:09+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Norovirus cases across the rise in the U.S.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUEkwRWFfVTQ3LXRaTUJjelV0WVZCVGxNc3hiUDVncl93N2UtN0VtanN6amRSOHZmem82emhGakpEWUJCYmxWVHQ0RVBZdHhPSmkxX0VTc01ONURndnljQ3RnY0dmRGhvbWhrTGlwX1MwMWZXWjZpN3Exd2dCXzBCNEZGTlUzcll2?oc=5) | CBS News | 2026-12-21T22:44+00:00 | Outbreaks and emerging infections
+- [US plan to tackle deadly measles outbreak fails to prioritize vaccination](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUNfcmt3ZGdrSW9YSXR1QmtoQzFqWnp1RFhNZTdqQ3Y3NDdvU2EzUDZZRmdmRFZJZzNVbUNJT2hlZ0RkSmhXRkJ0R1JhSmJPRlJ4V0tTbGlUVXFGQ0FfcVNGSVBGaGZjcER5MkZKTlFNdC1WRFhyaW56WGM4VkpyY3VNOA?oc=5) | The Guardian | 2026-12-22T16:05+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) | www.thehawk.in | 2026-12-22T15:57+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ebola in Democratic Republic of Congo (DRC): In Butembo, health promotion efforts are hampered by shortcomings in the international response](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdG5ubndYNTJXbE5sT2RoNFRHdWR1SC1KT2tlQ1lISVI0UWhRZ2hwbkhkbklVVnhRR0pvRlJlSjRTNVdwUGFtc1lOeWlsOUQzM2RiYjRMcWYta0NrQlR5VGYtcmRjZXhfYmhQekYwcWtFa29vVDlPTVktR1h2VGxvYVJ1c0o5ZmN1cTNoLXBGOVA5QkFXTjd4TGg5M1h0MWdEY1Nfb2Z6YXN6Q0Fwb3k1SjRpYjRvaFMzUEptd05QUEZoOVhSbGFIV1I3aWpLVjZ4cTRlOWlZOXlGUUh0RUtISWtDYk9ic2xGQkxNSG9TTEM?oc=5) | Africa.com | 2026-12-22T12:45+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO Chief Calls for End to Ebola-related Uganda Travel Restrictions](https://ugdiplomat.com/who-chief-calls-for-end-to-ebola-related-uganda-travel-restrictions/) | UG Diplomat | 2026-12-22T09:07+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) | NewsNation | 2026-12-22T08:00+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Inside the fight to stop Ebola spreading in DR Congo](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbk9yQkw5UjRQdnpySDFnYU5ESVRjYUpvOVdrRGI2VHV2VHV2Z3JMYTdObGNpMlBqXy1STUk4SUNSN29feThwNGlhd0p0a25VaFZRX25Ocks?oc=5) | BBC | 2026-12-22T07:35+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDZ3V2g3S3VyLVpaendLRkc5ZHU1Tk9PR04zSjN3Wkw2MjBZTTd6NWNtSF9rVHJBRnJPeHpzTXY5eXFHRjdhVXpMTnpJOW9KUWRrWGRHNG5XQjNzMTdJOVZ2MGh3UURVNU80aVFzTDFfQzRuZ3BIOGVSaUJKNl9CejVJY3VLTUZwOEs2WHNiZ1NjMDFQNmRnWkxFdTZyN1pyMV9R0gGoAUFVX3lxTFBTNkotRTEycE9Ta3BMeGoxdHFKZUE4T3lRRU1tNDNORU5nSHE1Sk84LWQzWGVkaTRhamI4anE2RWs1VkxRV3h0WWNxNUJoazBpaXF6emtCa1J6NkV6MXNoVm01RVJfbV96ZjVnQkFfTTd2RTVScUswRWtGdmNFejdwbmhpQlk2SDcyT3NUQUNJbnhxaUZ3WTRFNDl3SURaQ0RZYnJJcHFOdA?oc=5) | ABC News - Breaking News, Latest News and Videos | 2026-12-22T07:29+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) | CBS News | 2026-12-21T22:18+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) | Reuters | 2026-12-21T20:12+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [UN peacekeepers support the fight against Ebola in Central Africa](https://peacekeeping.un.org/en/news/un-peacekeepers-support-the-fight-against-ebola-in-central-africa) | UN Peacekeeping | 2026-12-21T19:46+00:00 | Outbreaks and emerging infections
+- [WHO Chief Demands Immediate Lifting of Ebola Travel Restrictions on Uganda](https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tGc0kxb0hnU05PeFBCd0RibGFJZWx3bi1rVmhVbTcteklnVTVTS0l3NU1aMGhZR1JfSVdLaFFpYU9TWFc2N2xyaDBUSW9YcXN6MzY0NlN4WnBsdlRzRFR6V0MtTXo3UExMNzBtdk1WR1E0eUUxeWtZS0xSdHhSRTdBdHpaRUh4WWxGZ2Y1RHJKUjdjNE5IUzhoQURzSVp1RS1pZm1yTENwejc5R3BETGdkTdIBuwFBVV95cUxPX2F6MzZTdWxpNXZSQUZFU0FEaHA2bFBSWDBDeS1TWWFSTlVNOFI0TGRaSXQydUg0TzJ4NHM2c0U0aEpka0NkdGF0OWV1S2hBbWRoQS1LUHJuNXJSVXVoSUZscFNlc3U1Tk10SndNWFZxUlMza3NSSlpoNmNSN0RGc2d3UkRVRE9VNkV2NU1fVk53UTVNZnBQRUtkWWN6RzNwc1FqbmhlZFJMR2YyWS1rZnhTZ0hmanBWQzAw?oc=5) | Nilepost | 2026-12-21T19:49+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lOQmxGMkxYNUl4UWw2UlY5ajRrYlFXY2JXcHJ1b0tkV0hMa1ZhMWVkODJzTzN0MUVjSmV5VHVsaW9ZRXJ3ZjZER3lNZkNsdjFnTVRLLW95bU9oZHQ3NkpZVGdzSVVGRzZrTk9pMXM0R0RxRlFjUDlwbzRsRW9SOWtvbUR3OVQtdi0weE54cEFlQ29TRWRJX19rSlM4QVBpRXI3UUx1SWVVOGZ6YTgzSmZKZmFzRnhYLW9zV190a3ZoVVk4OEQ5WnZnandmcUhkbXdyUDV3?oc=5) | Anchorage Daily News | 2026-12-21T19:45+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ghana intensifies yellow fever vaccination efforts to interrupt outbreak transmission in two regions](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRHZDdHpuLVBNNXI4a3FWcmFlOXBlb283MjlVWXl6Q3JBSWN0WWZaeWtLeV9IdTdhSVJYcy1xVGxlZXNtUHRSLWkyVm5YdVNRU0dGa3ZKY3VYSVplM2tINVNjT3JvcXBhU0VEYmFsOVRwVFFjZDRiNDBEdWt2WlI3QTN4cmxmYVNRMGNycW0tZkxwREs5RjFFbGw3ZW14eWtlQkJRRWZ2SE5LbmZYbFJkaFBqWTVFZ1pycjQwejBXMDhVRXNoRlZqeTNaUFVwLVBVeDYzNzdB?oc=5) | Pan African Visions | 2026-12-21T19:25+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ghana trains 35 university students to assess yellow fever vaccination coverage](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWU4NndIVkx5LWlHcDJrYUhlSXJ2OExXSmNSeDd5cUxnazhZdHZoQjVZY25yU1dFSWI1VzhfeUxoYllGUTc0Z0VsSjZUamJfZW9PSk9lUWVaeFA3SDJFNFViSU42Qk9JR3FIUjFHRVhLM3RpQnFPUDY2MnNSdzQxaXVzS2RCUUVudGNlRnUxdW5MVk9CUHZNZE0zWThCUWVsQWRMeUVaelN5UElnYVlmR1RvMENlTlVDdWc?oc=5) | Pan African Visions | 2026-12-21T19:14+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [New report highlights rapid response to measles exposures in a childcare center](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckIzeTVsNVoyQVN1RHd0NGZyaXR0aS16WHgtUGExOTFVUHZkZXZJZUt1dThMQml1UERoa3ZQUElJWmVoSUFiQWxhLWU5bDNmc19zaEs1MThNeXRJc2Vic3JBRmFnbExpdnF3dUNwYVlRc0RuY2RCTzFRYUNCODlJVzJuejEwaUZxQ2JqOExldGxVdnI1VnZOUWNENW10ZVhicHpZVHNjbk1Idw?oc=5) | CIDRAP | 2026-12-21T19:01+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [U.S. says South Sudan labour ministry fees threaten Ebola preparedness](https://news.google.com/rss/articles/CBMingFBVV95cUxOUF9SamdkMFRwd3FDYUtKcUk2TUxVZzN5T0tEbFFLMU44REl4MDFKNWFtbVZlbHViSTJ3QjExeGp2RXN6SHdFMWZRWTFxbTlNcHdoSUQyU1F0SUF2VXpGc1N1Vjl1OVV0TUd5REljTHUtSi02QUR0emx2ZlFWQlhxQkVkbEFJR0dXWnR2RHRDZmlQaGNIcnBmOVNGd3drZw?oc=5) | Sudans Post | 2026-12-21T14:29+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [US warns South Sudan faces grave Ebola risks](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0xSdTVmRWtmNTgyZVJSV3pyZzMtXzA2VW9WNEVIQ3hsMjJVOWV5cTdQZk9jSlllRVgwT3VueWY2cmVqM2dpcFdiYnZ1VmNWWUFxdmh1ckRiMDdLY2RidzZzV254ZTNMVlQyMWNjS0JnQ09fLVFIQ3JlSV9SRmZEOW43SUJpaVkwYW1KalFYX0RZdFk?oc=5) | Radio Tamazuj | 2026-12-21T12:23+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Dr Moeti’s BBC interview: Ending the Ebola outbreak and strengthening WHO's capacity to respond to outbreaks - WHO | Regional Office for Africa](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3My0xODltTVRGTk02dWdVZEpVWXIzWnV3ajJwRzVQY2ZRd1g2cHFUalFtTUdzNUVFc1J2WTlVOF9CTDdkTE9qc3JVRk1iWjJJTHVIR0dROFppeS1SY2ItbE1ReU0?oc=5) | WHO | 2026-12-21T08:28+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeV9ZSy1CRnhoMWVpU2VxTlZ4LUc3YUxQVExfX0NvaFZZZXRzNFUyV1B6S2RZaHdyd1hXX254RGtRRXpwMlNxN3RraVhiVzBhSUxfUFQyajUwcVJOMXRBazFfWHdmbGFSZ0lpWm5tWHQ4MndSblZ3VWdMX1NuMklvSWVrODZUT0JaaFpVcXZ2N1NxWVNfNEFTWXhmcng4M0Vscmpxd0FwZ0tGY0xmSW1PM9IBtgFBVV95cUxQNVhOVmV2WEo5UlFqc2U5QV9TUHhDbXlIUHlIY1lQVTc3TmJ6bXdCNTlncUttc2lmbGg5QzF1UjRnUVlwS3p2b19jSENONllTQXhjQ1RnNmVFV0p1a0hrY2hGMVY3Um5vcXdiUVIzZE1uaGZ0RnQtMmhxeXBqc1dCRTFHMG5LUkh3dXA0X1dwNzlMME4xcGh5NFFyYjFaTGNzamluQU9yYjVIcHdRQkliX0MxRlNyZw?oc=5) | ABC News - Breaking News, Latest News and Videos | 2026-12-21T07:42+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) | The Guardian | 2026-12-18T13:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Nipah virus cases rising in India: Does your health insurance cover treatment costs? How to file a claim](https://www.bhaskarenglish.in/business/news/nipah-virus-india-health-insurance-claim-treatment-costs-140013199.html) | Bhaskar English | 2026-12-17T23:30+00:00 | Outbreaks and emerging infections
   How to file a claim Bhaskar English
-- [Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign](https://www.nbcnews.com/world/afghanistan/afghanistans-taliban-authorities-ban-women-health-workers-polio-vaccin-rcna614609) | NBC News | 2026-12-14T21:51+00:00 | Outbreaks and emerging infections
-  Two female health workers told The Associated Press they had been notified that women could no longer participate in teams administering the vaccination for the disease, which mainly strikes children under the age of 5 and can cause paralysis and death. Limited detail was available from feed metadata alone.
+- [Practising for the unexpected to keep Indonesia protected from polio](https://www.who.int/indonesia/news/detail/15-12-2026-practising-for-the-unexpected-to-keep-indonesia-protected-from-polio) | World Health Organization (WHO) | 2026-12-15T06:03+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) | Reuters | 2026-12-14T18:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Quick takes: Nipah in India, federal vaccine group to meet, funds for new antibiotic](https://www.cidrap.umn.edu/childhood-vaccines/quick-takes-nipah-india-federal-vaccine-group-meet-funds-new-antibiotic) | CIDRAP | 2026-12-10T08:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.com/news/articles/cm04w2vdw7d0o) | BBC | 2026-12-09T08:00+00:00 | Outbreaks and emerging infections
-  Flu cases surged in November and December, prompting school closures. President Masoud Pezeshkian this week also warned the winter would be worse because of the attacks on Iran's gas infrastructure. Announcing a one-day public holiday for Wednesday, Mohajerani said management of gas consumption was crucial especially in the north of Iran, to avoid lengthy outages in the depths of winter, as has happened in the past.
-- [Budd-chiari syndrome associated with cytomegalovirus colitis in a patient with ulcerative colitis: a case report.](https://pubmed.ncbi.nlm.nih.gov/43223569/) | PubMed Infectious Disease Search | 2026-12-21T00:00 | Major epidemiology studies
-  We report the case of a 27-year-old man with known pancolitis-type ulcerative colitis treated with sulfasalazine, who presented with severe acute colitis. The case underscores the importance of considering potential infectious and inflammatory contributors when evaluating unusual-site thrombosis in patients with IBD. Although CMV infection may have contributed to a multifactorial prothrombotic state, a direct causal relationship cannot be established.
-- [Maternal antibiotic exposure and congenital malformations: a comprehensive pharmacovigilance study using FAERS and CVAR databases.](https://pubmed.ncbi.nlm.nih.gov/43199137/) | PubMed Infectious Disease Search | 2026-12-16T00:00 | Major epidemiology studies
-  Furthermore, 5 positive signals involving 4 specific antibiotics within the 3 previous categories was detected, including: minocycline (musculoskeletal system: 7.09, 6.50-7.74); doxycycline (digestive system: 11.81, 9.99-13.96; other malformations: 4.12, 3.55-4.78), levofloxacin (digestive system: 25.23, 21.61-29.44), and azithromycin (digestive system: 3.39, 2.87-4.01). A total of 5 positive signals involving 3 antibiotic categories were identified, including: tetracyclines (musculoskeletal system: PRR [presented as an example] 3.92, 95% CI 3.61-4.25; digestive system: 6.49, 5.48-7.70; other malformations: 2.58, 2.24-2.97), quinolones (digestive system: 5.86, 5.01-6.85), and macrolides (digestive system: 2.14, 1.89-2.43). In ADEs database, there were 283,779 pregnancy-related reports, including 29,270 (10.31%) involving antibiotic use.
 
 ## Papers worth saving
+- [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1002/snz2.70096
+  Journal/preprint server: Journal of the Royal Society of New Zealand
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43225857/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43225857/
 - [Longitudinal antepartum fetal surveillance using computerized non-stress test for prediction of composite adverse perinatal outcomes: a prospective observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43223626/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1080/14767058.2026.2767486
@@ -490,12 +496,6 @@ Search window: 7 day(s) ending 2026-12-22
   Journal/preprint server: The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43199143/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43199143/
-- [Budd-chiari syndrome associated with cytomegalovirus colitis in a patient with ulcerative colitis: a case report.](https://pubmed.ncbi.nlm.nih.gov/43223569/)
-  Source: PubMed Infectious Disease Search
-  DOI: 10.1080/20565623.2026.2779862
-  Journal/preprint server: Future science OA
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43223569/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43223569/
 - [Maternal antibiotic exposure and congenital malformations: a comprehensive pharmacovigilance study using FAERS and CVAR databases.](https://pubmed.ncbi.nlm.nih.gov/43199137/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1080/14767058.2026.2764459
