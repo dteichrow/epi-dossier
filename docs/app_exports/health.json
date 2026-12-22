@@ -6,24 +6,24 @@
       "CBS News",
       "CIDRAP",
       "Guardian",
-      "New York Times",
+      "NBC News",
       "Reuters"
     ],
-    "metadata_only_count": 22,
+    "metadata_only_count": 17,
     "sources_cached": 0,
     "sources_failed": 3,
-    "sources_live": 36,
-    "story_count_change": 4,
+    "sources_live": 33,
+    "story_count_change": 3,
     "wrapper_only_count": 5
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 36,
+    "live": 33,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-22T08:41:56",
+  "generated_at": "2026-12-22T13:56:19",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",

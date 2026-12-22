@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-22
-Generated at: 2026-12-22T08:41
+Generated at: 2026-12-22T13:56
 Search window: 7 day(s) ending 2026-12-22
 
 ## Executive scan
@@ -12,14 +12,14 @@ Search window: 7 day(s) ending 2026-12-22
 - [Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767134) (CDC MMWR; 2026-12-17T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies; 2026-12-16T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search; 2026-12-16T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (26), Major epidemiology studies (4), Policy, surveillance, and public health infrastructure (3)
+- Category mix: Outbreaks and emerging infections (23), Major epidemiology studies (4), Policy, surveillance, and public health infrastructure (3)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Measles transmission and vaccination
-- Lead item: [The CDC says it will reverse the spread of measles. Here’s how.](https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5) (The Washington Post)
-- Newly tracked story cluster: 6 item(s) across 6 source(s).
-- Monitoring: The CDC says it will reverse the spread of measles. Here’s how.
+- Lead item: [CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDE2UVRrYnJTMktjRmp0cTNRMXVXMDBIX1VZWF9CdlR1cHgyeFBnYldNNS0xajlJLVhMNF9nYXZpZ29mOHpsZGVma0JHWGl4dnlLSktFTk1MbnZWX000RTJkR2lCMlR1MzBjLUtaa05qWXgtYml0MUJsS2RhMkw2VW9UT21FZm9sVEl4TzEyM0N2NWg4dFJmNW5BT2RxMjFnZzVIWmVfSGRqbFN5MDFkRGlSY1Fpb0xxS0JMQkpfc01Gdw?oc=5) (CIDRAP)
+- Newly tracked story cluster: 5 item(s) across 5 source(s).
+- Monitoring: CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause
 - The Guardian now foregrounds vaccination or vaccine policy in the story.
 
 ### Occupational and environmental epidemiology
@@ -27,12 +27,6 @@ Search window: 7 day(s) ending 2026-12-22
 - Newly tracked story cluster: 4 item(s) across 3 source(s).
 - Monitoring: Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola
 - CDC MMWR now explicitly uses investigation or monitoring language.
-
-### Ebola virus disease
-- Lead item: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (www.thehawk.in)
-- Newly tracked story cluster: 3 item(s) across 3 source(s).
-- Monitoring: Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak
-- Anchorage Daily News now foregrounds vaccination or vaccine policy in the story.
 
 ### Dengue and arboviruses
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian)
@@ -43,7 +37,7 @@ Search window: 7 day(s) ending 2026-12-22
 
 ## Major topics
 ### Miscellaneous signals
-- Topic size: 13 item(s) across 10 source(s); 5 official/primary-source item(s).
+- Topic size: 13 item(s) across 11 source(s); 5 official/primary-source item(s).
 - Lead item: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC, 2026-12-21T13:42+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
 - Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search); [Longitudinal antepartum fetal surveillance using computerized non-stress test for prediction of composite adverse perinatal outcomes: a prospective observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43223626/) (PubMed Infectious Disease Search); [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa)
@@ -51,10 +45,10 @@ Search window: 7 day(s) ending 2026-12-22
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Measles transmission and vaccination
-- Topic size: 6 item(s) across 6 source(s); 0 official/primary-source item(s).
-- Lead item: [The CDC says it will reverse the spread of measles. Here’s how.](https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5) (The Washington Post, 2026-12-22T16:19+00:00)
-- Detailed note: Cluster remains active across 6 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [The CDC says it will reverse the spread of measles. Here’s how.](https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5) (The Washington Post); [C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5) (The New York Times); [US plan to tackle deadly measles outbreak fails to prioritize vaccination](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUNfcmt3ZGdrSW9YSXR1QmtoQzFqWnp1RFhNZTdqQ3Y3NDdvU2EzUDZZRmdmRFZJZzNVbUNJT2hlZ0RkSmhXRkJ0R1JhSmJPRlJ4V0tTbGlUVXFGQ0FfcVNGSVBGaGZjcER5MkZKTlFNdC1WRFhyaW56WGM4VkpyY3VNOA?oc=5) (The Guardian); [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News); [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) (Reuters)
+- Topic size: 5 item(s) across 5 source(s); 0 official/primary-source item(s).
+- Lead item: [CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDE2UVRrYnJTMktjRmp0cTNRMXVXMDBIX1VZWF9CdlR1cHgyeFBnYldNNS0xajlJLVhMNF9nYXZpZ29mOHpsZGVma0JHWGl4dnlLSktFTk1MbnZWX000RTJkR2lCMlR1MzBjLUtaa05qWXgtYml0MUJsS2RhMkw2VW9UT21FZm9sVEl4TzEyM0N2NWg4dFJmNW5BT2RxMjFnZzVIWmVfSGRqbFN5MDFkRGlSY1Fpb0xxS0JMQkpfc01Gdw?oc=5) (CIDRAP, 2026-12-22T21:34+00:00)
+- Detailed note: Cluster remains active across 5 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDE2UVRrYnJTMktjRmp0cTNRMXVXMDBIX1VZWF9CdlR1cHgyeFBnYldNNS0xajlJLVhMNF9nYXZpZ29mOHpsZGVma0JHWGl4dnlLSktFTk1MbnZWX000RTJkR2lCMlR1MzBjLUtaa05qWXgtYml0MUJsS2RhMkw2VW9UT21FZm9sVEl4TzEyM0N2NWg4dFJmNW5BT2RxMjFnZzVIWmVfSGRqbFN5MDFkRGlSY1Fpb0xxS0JMQkpfc01Gdw?oc=5) (CIDRAP); [US plan to tackle deadly measles outbreak fails to prioritize vaccination](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUNfcmt3ZGdrSW9YSXR1QmtoQzFqWnp1RFhNZTdqQ3Y3NDdvU2EzUDZZRmdmRFZJZzNVbUNJT2hlZ0RkSmhXRkJ0R1JhSmJPRlJ4V0tTbGlUVXFGQ0FfcVNGSVBGaGZjcER5MkZKTlFNdC1WRFhyaW56WGM4VkpyY3VNOA?oc=5) (The Guardian); [No confirmed cases, but no room for complacency: Marion County watches Indiana's measles outbreak](https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGd3a3FqM0JUM3JvYjFGZ0h4UDRvM0x6V1dmZnMxMzV6NElIMXNWUVBad2dCRVdMYkZEQTdLNEh0d1BCTFZ1YndiazRvZXd1dmpIdV9EbFFxX0FJY3J0RDNSSjJyZmFrX1NZS1owWHBzUDN0MUIxOVVxdHlzV0xNZlRKU3VUQlk3VXBxeDUtZjZfdGJmZEpRTnZwYno2aUlkSnhUY21xaE5jbnpJbXBnUUxrUXRnYmlwbHo1Vk9WYlA2T1lqTmJR?oc=5) (Indianapolis Recorder); [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News); [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) (Reuters)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -66,27 +60,27 @@ Search window: 7 day(s) ending 2026-12-22
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Ebola virus disease
-- Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
-- Lead item: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (www.thehawk.in, 2026-12-22T15:57+00:00)
-- Detailed note: Cluster remains active across 3 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (www.thehawk.in); [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDZ3V2g3S3VyLVpaendLRkc5ZHU1Tk9PR04zSjN3Wkw2MjBZTTd6NWNtSF9rVHJBRnJPeHpzTXY5eXFHRjdhVXpMTnpJOW9KUWRrWGRHNG5XQjNzMTdJOVZ2MGh3UURVNU80aVFzTDFfQzRuZ3BIOGVSaUJKNl9CejVJY3VLTUZwOEs2WHNiZ1NjMDFQNmRnWkxFdTZyN1pyMV9R0gGoAUFVX3lxTFBTNkotRTEycE9Ta3BMeGoxdHFKZUE4T3lRRU1tNDNORU5nSHE1Sk84LWQzWGVkaTRhamI4anE2RWs1VkxRV3h0WWNxNUJoazBpaXF6emtCa1J6NkV6MXNoVm01RVJfbV96ZjVnQkFfTTd2RTVScUswRWtGdmNFejdwbmhpQlk2SDcyT3NUQUNJbnhxaUZ3WTRFNDl3SURaQ0RZYnJJcHFOdA?oc=5) (ABC News - Breaking News, Latest News and Videos); [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lOQmxGMkxYNUl4UWw2UlY5ajRrYlFXY2JXcHJ1b0tkV0hMa1ZhMWVkODJzTzN0MUVjSmV5VHVsaW9ZRXJ3ZjZER3lNZkNsdjFnTVRLLW95bU9oZHQ3NkpZVGdzSVVGRzZrTk9pMXM0R0RxRlFjUDlwbzRsRW9SOWtvbUR3OVQtdi0weE54cEFlQ29TRWRJX19rSlM4QVBpRXI3UUx1SWVVOGZ6YTgzSmZKZmFzRnhYLW9zV190a3ZoVVk4OEQ5WnZnandmcUhkbXdyUDV3?oc=5) (Anchorage Daily News)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
-
 ### Dengue and arboviruses
 - Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian, 2026-12-18T13:00+00:00)
 - Detailed note: Cluster remains active across 3 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Thailand Intensifies Efforts To Contain Dengue Outbreak In Southern Region](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTE5uNnpfd2FrV0VtcWFMdTdybUUzODh1dGR4czVNRU8yYldWRTFmMGtWczBsYmtYRDU1M05tMWxuWjh5MndlUFI1T3plSU44Z0JEZjFGRlRnYjlQQUIyZG5Edko4VmdlQW9GUjBNaDhzN1A0NE5KR1BoUVpZN0t3Y3pkcG1FWjBVcXh2R2lVeHRLX2dGZkhoWWg0cFQ1dVQ3eHEtSXNqb3RtRW1pZU5WTksyTS1uY2NwYktv?oc=5) (BusinessToday Malaysia)
+- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Thailand Intensifies Efforts To Contain Dengue Outbreak In Southern Region](https://www.businesstoday.com.my/2026/12/19/thailand-intensifies-efforts-to-contain-dengue-outbreak-in-southern-region/) (BusinessToday Malaysia)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Middle East respiratory syndrome (MERS)
+### Ebola virus disease
 - Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) (NewsNation, 2026-12-22T08:00+00:00)
-- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) (NewsNation); [CDC monitoring China MERS outbreak](https://news.google.com/rss/articles/CBMiekFVX3lxTE1OdWtOVXdGYmtrQm5GU0d5LVl2ZVlEQnRPeGY2dGpfX1lvWmlOVEpwWUtqXzgteElCVk56UTJnbC1fQXl2Q3dNUENzaWEwQnRHNjc5RlZScGcwWlU4S1ZMcGwyekNBZHhxR2pOT3VkQ0t6NHNlNF9PSndB?oc=5) (Taipei Times)
+- Lead item: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (The Hawk, 2026-12-22T15:57+00:00)
+- Detailed note: There is no approved vaccine for the Bundibugyo species of the virus and there are no treatments beyond providing medical care, and poor access to medical centres and testing have led some to believe that more deaths are going unrecorded. More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.
+- Evidence notes: [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) (The Hawk); [Inside the fight to stop Ebola spreading in DR Congo](https://www.bbc.com/news/videos/cqm22nj0zl2no) (BBC)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Nipah virus disease
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [Nipah virus cases rising in India: Does your health insurance cover treatment costs? How to file a claim](https://www.bhaskarenglish.in/business/news/nipah-virus-india-health-insurance-claim-treatment-costs-140013199.html) (Bhaskar English, 2026-12-17T23:30+00:00)
+- Detailed note: Authorities in India's southern state of Telangana are rushing to contain the spread of the deadly Nipah virus, quarantining nearly 700 people with five reported deaths . The Nipah virus is largely transmitted to humans from animals such as fruit bats or pigs and has an estimated case fatality rate of 40% to 75%: WHO. How to file a claim Bhaskar English
+- Evidence notes: [Nipah virus cases rising in India: Does your health insurance cover treatment costs? How to file a claim](https://www.bhaskarenglish.in/business/news/nipah-virus-india-health-insurance-claim-treatment-costs-140013199.html) (Bhaskar English); [Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?](https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html) (CNBC)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -418,10 +412,10 @@ Search window: 7 day(s) ending 2026-12-22
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### The CDC says it will reverse the spread of measles. Here’s how.
-- Source: The Washington Post
-- Date: 2026-12-22T16:19+00:00
-- URL: https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5
+### CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause
+- Source: CIDRAP
+- Date: 2026-12-22T21:34+00:00
+- URL: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDE2UVRrYnJTMktjRmp0cTNRMXVXMDBIX1VZWF9CdlR1cHgyeFBnYldNNS0xajlJLVhMNF9nYXZpZ29mOHpsZGVma0JHWGl4dnlLSktFTk1MbnZWX000RTJkR2lCMlR1MzBjLUtaa05qWXgtYml0MUJsS2RhMkw2VW9UT21FZm9sVEl4TzEyM0N2NWg4dFJmNW5BT2RxMjFnZzVIWmVfSGRqbFN5MDFkRGlSY1Fpb0xxS0JMQkpfc01Gdw?oc=5
 - Category: Outbreaks and emerging infections
 - Summary: Limited detail was available from feed metadata alone.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
@@ -430,35 +424,29 @@ Search window: 7 day(s) ending 2026-12-22
 
 
 ## Other notable readings
-- [C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5) | The New York Times | 2026-12-22T16:09+00:00 | Outbreaks and emerging infections
+- [CDC issues health alert for mpox as different strain gains foothold in the U.S.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTFsSlhscG5NOG9neFdIdkRXWUotR25wZFZXdl83QXJGeERSclprNkpsaWJvdC14QlZ2RHNlS1R2b1dKcnU0d3lDbzY5dTFrLWNUX3BsNDlBazhUQkFDTnV0SVFZUS02VF9zR1Z5d1ctWndWdlowY3NCanBjbGlTREdHM1V1ZzZBeVZ5Zk5wb2NYZVdWaWtKSFMwT2JUZEZDOW1hQ2o5anZkRFd3d2t5S19tZF90bW5s?oc=5) | NBC News | 2026-12-22T21:11+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [US plan to tackle deadly measles outbreak fails to prioritize vaccination](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUNfcmt3ZGdrSW9YSXR1QmtoQzFqWnp1RFhNZTdqQ3Y3NDdvU2EzUDZZRmdmRFZJZzNVbUNJT2hlZ0RkSmhXRkJ0R1JhSmJPRlJ4V0tTbGlUVXFGQ0FfcVNGSVBGaGZjcER5MkZKTlFNdC1WRFhyaW56WGM4VkpyY3VNOA?oc=5) | The Guardian | 2026-12-22T16:05+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) | www.thehawk.in | 2026-12-22T15:57+00:00 | Outbreaks and emerging infections
+- [Africa CDC, WHO reaffirm commitment to ending DRC Ebola outbreak](https://www.thehawk.in/news/world/africa/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak) | The Hawk | 2026-12-22T15:57+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola in Democratic Republic of Congo (DRC): In Butembo, health promotion efforts are hampered by shortcomings in the international response](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdG5ubndYNTJXbE5sT2RoNFRHdWR1SC1KT2tlQ1lISVI0UWhRZ2hwbkhkbklVVnhRR0pvRlJlSjRTNVdwUGFtc1lOeWlsOUQzM2RiYjRMcWYta0NrQlR5VGYtcmRjZXhfYmhQekYwcWtFa29vVDlPTVktR1h2VGxvYVJ1c0o5ZmN1cTNoLXBGOVA5QkFXTjd4TGg5M1h0MWdEY1Nfb2Z6YXN6Q0Fwb3k1SjRpYjRvaFMzUEptd05QUEZoOVhSbGFIV1I3aWpLVjZ4cTRlOWlZOXlGUUh0RUtISWtDYk9ic2xGQkxNSG9TTEM?oc=5) | Africa.com | 2026-12-22T12:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [WHO Chief Calls for End to Ebola-related Uganda Travel Restrictions](https://ugdiplomat.com/who-chief-calls-for-end-to-ebola-related-uganda-travel-restrictions/) | UG Diplomat | 2026-12-22T09:07+00:00 | Outbreaks and emerging infections
+- [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) | NewsNation | 2026-12-22T08:00+00:00 | Policy, surveillance, and public health infrastructure
   Limited detail was available from feed metadata alone.
-- [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) | NewsNation | 2026-12-22T08:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Inside the fight to stop Ebola spreading in DR Congo](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbk9yQkw5UjRQdnpySDFnYU5ESVRjYUpvOVdrRGI2VHV2VHV2Z3JMYTdObGNpMlBqXy1STUk4SUNSN29feThwNGlhd0p0a25VaFZRX25Ocks?oc=5) | BBC | 2026-12-22T07:35+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDZ3V2g3S3VyLVpaendLRkc5ZHU1Tk9PR04zSjN3Wkw2MjBZTTd6NWNtSF9rVHJBRnJPeHpzTXY5eXFHRjdhVXpMTnpJOW9KUWRrWGRHNG5XQjNzMTdJOVZ2MGh3UURVNU80aVFzTDFfQzRuZ3BIOGVSaUJKNl9CejVJY3VLTUZwOEs2WHNiZ1NjMDFQNmRnWkxFdTZyN1pyMV9R0gGoAUFVX3lxTFBTNkotRTEycE9Ta3BMeGoxdHFKZUE4T3lRRU1tNDNORU5nSHE1Sk84LWQzWGVkaTRhamI4anE2RWs1VkxRV3h0WWNxNUJoazBpaXF6emtCa1J6NkV6MXNoVm01RVJfbV96ZjVnQkFfTTd2RTVScUswRWtGdmNFejdwbmhpQlk2SDcyT3NUQUNJbnhxaUZ3WTRFNDl3SURaQ0RZYnJJcHFOdA?oc=5) | ABC News - Breaking News, Latest News and Videos | 2026-12-22T07:29+00:00 | Outbreaks and emerging infections
+- [Inside the fight to stop Ebola spreading in DR Congo](https://www.bbc.com/news/videos/cqm22nj0zl2no) | BBC | 2026-12-22T07:35+00:00 | Outbreaks and emerging infections
+  There is no approved vaccine for the Bundibugyo species of the virus and there are no treatments beyond providing medical care, and poor access to medical centres and testing have led some to believe that more deaths are going unrecorded. More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground. Dr Geraldine O'Hara is an Irish doctor specialising in infectious diseases who worked in Sierra Leone during the Ebola outbreak in 2014.
+- [No confirmed cases, but no room for complacency: Marion County watches Indiana's measles outbreak](https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGd3a3FqM0JUM3JvYjFGZ0h4UDRvM0x6V1dmZnMxMzV6NElIMXNWUVBad2dCRVdMYkZEQTdLNEh0d1BCTFZ1YndiazRvZXd1dmpIdV9EbFFxX0FJY3J0RDNSSjJyZmFrX1NZS1owWHBzUDN0MUIxOVVxdHlzV0xNZlRKU3VUQlk3VXBxeDUtZjZfdGJmZEpRTnZwYno2aUlkSnhUY21xaE5jbnpJbXBnUUxrUXRnYmlwbHo1Vk9WYlA2T1lqTmJR?oc=5) | Indianapolis Recorder | 2026-12-22T00:21+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) | CBS News | 2026-12-21T22:18+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) | Reuters | 2026-12-21T20:12+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [WHO Chief Demands Immediate Lifting of Ebola Travel Restrictions on Uganda](https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tGc0kxb0hnU05PeFBCd0RibGFJZWx3bi1rVmhVbTcteklnVTVTS0l3NU1aMGhZR1JfSVdLaFFpYU9TWFc2N2xyaDBUSW9YcXN6MzY0NlN4WnBsdlRzRFR6V0MtTXo3UExMNzBtdk1WR1E0eUUxeWtZS0xSdHhSRTdBdHpaRUh4WWxGZ2Y1RHJKUjdjNE5IUzhoQURzSVp1RS1pZm1yTENwejc5R3BETGdkTdIBuwFBVV95cUxPX2F6MzZTdWxpNXZSQUZFU0FEaHA2bFBSWDBDeS1TWWFSTlVNOFI0TGRaSXQydUg0TzJ4NHM2c0U0aEpka0NkdGF0OWV1S2hBbWRoQS1LUHJuNXJSVXVoSUZscFNlc3U1Tk10SndNWFZxUlMza3NSSlpoNmNSN0RGc2d3UkRVRE9VNkV2NU1fVk53UTVNZnBQRUtkWWN6RzNwc1FqbmhlZFJMR2YyWS1rZnhTZ0hmanBWQzAw?oc=5) | Nilepost | 2026-12-21T19:49+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lOQmxGMkxYNUl4UWw2UlY5ajRrYlFXY2JXcHJ1b0tkV0hMa1ZhMWVkODJzTzN0MUVjSmV5VHVsaW9ZRXJ3ZjZER3lNZkNsdjFnTVRLLW95bU9oZHQ3NkpZVGdzSVVGRzZrTk9pMXM0R0RxRlFjUDlwbzRsRW9SOWtvbUR3OVQtdi0weE54cEFlQ29TRWRJX19rSlM4QVBpRXI3UUx1SWVVOGZ6YTgzSmZKZmFzRnhYLW9zV190a3ZoVVk4OEQ5WnZnandmcUhkbXdyUDV3?oc=5) | Anchorage Daily News | 2026-12-21T19:45+00:00 | Outbreaks and emerging infections
+- [UN peacekeepers support the fight against Ebola in Central Africa](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFE1N0NZTHdiZEtIdFZzbnBUU2VBdHk3UWJlYlJfdkFKR3BnQXN6NU41ZnNzN3ljUFZ0UXZIS3ZPcTF3dTMtNm44THVjTGp3V2lEM05iNzhncGd5aV9yT2V2eEhBX2dIX1VJU3ZYeW5KVUEzZzN6eXFNZGVjcmktYWsxZWk4cVI0alVMaXhJbm5TNFRkVVY1V2VXNkphN1hCb3kw?oc=5) | UN Peacekeeping | 2026-12-21T19:46+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ghana intensifies yellow fever vaccination efforts to interrupt outbreak transmission in two regions](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRHZDdHpuLVBNNXI4a3FWcmFlOXBlb283MjlVWXl6Q3JBSWN0WWZaeWtLeV9IdTdhSVJYcy1xVGxlZXNtUHRSLWkyVm5YdVNRU0dGa3ZKY3VYSVplM2tINVNjT3JvcXBhU0VEYmFsOVRwVFFjZDRiNDBEdWt2WlI3QTN4cmxmYVNRMGNycW0tZkxwREs5RjFFbGw3ZW14eWtlQkJRRWZ2SE5LbmZYbFJkaFBqWTVFZ1pycjQwejBXMDhVRXNoRlZqeTNaUFVwLVBVeDYzNzdB?oc=5) | Pan African Visions | 2026-12-21T19:25+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ghana trains 35 university students to assess yellow fever vaccination coverage](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWU4NndIVkx5LWlHcDJrYUhlSXJ2OExXSmNSeDd5cUxnazhZdHZoQjVZY25yU1dFSWI1VzhfeUxoYllGUTc0Z0VsSjZUamJfZW9PSk9lUWVaeFA3SDJFNFViSU42Qk9JR3FIUjFHRVhLM3RpQnFPUDY2MnNSdzQxaXVzS2RCUUVudGNlRnUxdW5MVk9CUHZNZE0zWThCUWVsQWRMeUVaelN5UElnYVlmR1RvMENlTlVDdWc?oc=5) | Pan African Visions | 2026-12-21T19:14+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [New report highlights rapid response to measles exposures in a childcare center](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckIzeTVsNVoyQVN1RHd0NGZyaXR0aS16WHgtUGExOTFVUHZkZXZJZUt1dThMQml1UERoa3ZQUElJWmVoSUFiQWxhLWU5bDNmc19zaEs1MThNeXRJc2Vic3JBRmFnbExpdnF3dUNwYVlRc0RuY2RCTzFRYUNCODlJVzJuejEwaUZxQ2JqOExldGxVdnI1VnZOUWNENW10ZVhicHpZVHNjbk1Idw?oc=5) | CIDRAP | 2026-12-21T19:01+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) | The Guardian | 2026-12-18T13:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -470,6 +458,12 @@ Search window: 7 day(s) ending 2026-12-22
   Limited detail was available from feed metadata alone.
 - [Quick takes: Nipah in India, federal vaccine group to meet, funds for new antibiotic](https://www.cidrap.umn.edu/childhood-vaccines/quick-takes-nipah-india-federal-vaccine-group-meet-funds-new-antibiotic) | CIDRAP | 2026-12-10T08:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
+- [Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?](https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html) | CNBC | 2026-12-10T08:00+00:00 | Outbreaks and emerging infections
+  Authorities in India's southern state of Telangana are rushing to contain the spread of the deadly Nipah virus, quarantining nearly 700 people with five reported deaths . The Nipah virus is largely transmitted to humans from animals such as fruit bats or pigs and has an estimated case fatality rate of 40% to 75%: WHO. The case fatality rate is estimated at 40% to 75% , according to the World Health Organization.
+- [Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.com/news/articles/cm04w2vdw7d0o) | BBC | 2026-12-09T08:00+00:00 | Outbreaks and emerging infections
+  Flu cases surged in November and December, prompting school closures. President Masoud Pezeshkian this week also warned the winter would be worse because of the attacks on Iran's gas infrastructure. Announcing a one-day public holiday for Wednesday, Mohajerani said management of gas consumption was crucial especially in the north of Iran, to avoid lengthy outages in the depths of winter, as has happened in the past.
+- [Maternal antibiotic exposure and congenital malformations: a comprehensive pharmacovigilance study using FAERS and CVAR databases.](https://pubmed.ncbi.nlm.nih.gov/43199137/) | PubMed Infectious Disease Search | 2026-12-16T00:00 | Major epidemiology studies
+  Furthermore, 5 positive signals involving 4 specific antibiotics within the 3 previous categories was detected, including: minocycline (musculoskeletal system: 7.09, 6.50-7.74); doxycycline (digestive system: 11.81, 9.99-13.96; other malformations: 4.12, 3.55-4.78), levofloxacin (digestive system: 25.23, 21.61-29.44), and azithromycin (digestive system: 3.39, 2.87-4.01). A total of 5 positive signals involving 3 antibiotic categories were identified, including: tetracyclines (musculoskeletal system: PRR [presented as an example] 3.92, 95% CI 3.61-4.25; digestive system: 6.49, 5.48-7.70; other malformations: 2.58, 2.24-2.97), quinolones (digestive system: 5.86, 5.01-6.85), and macrolides (digestive system: 2.14, 1.89-2.43). In ADEs database, there were 283,779 pregnancy-related reports, including 29,270 (10.31%) involving antibiotic use.
 
 ## Papers worth saving
 - [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/)
