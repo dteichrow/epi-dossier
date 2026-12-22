@@ -9,21 +9,21 @@
       "NBC News",
       "Reuters"
     ],
-    "metadata_only_count": 18,
+    "metadata_only_count": 19,
     "sources_cached": 0,
     "sources_failed": 3,
-    "sources_live": 38,
-    "story_count_change": 6,
-    "wrapper_only_count": 8
+    "sources_live": 33,
+    "story_count_change": 4,
+    "wrapper_only_count": 5
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 38,
+    "live": 33,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-21T18:06:58",
+  "generated_at": "2026-12-22T00:49:16",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
