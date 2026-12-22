@@ -1,26 +1,27 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-21
-Generated at: 2026-12-21T11:49
+Generated at: 2026-12-21T18:06
 Search window: 7 day(s) ending 2026-12-21
 
 ## Executive scan
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC; 2026-12-21T13:42+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies; 2026-12-21T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- [Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?](https://pubmed.ncbi.nlm.nih.gov/43215317/) (PubMed Historical Pathogen Case Studies; 2026-12-19T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135) (CDC MMWR; 2026-12-17T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767134) (CDC MMWR; 2026-12-17T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
 - [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies; 2026-12-16T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search; 2026-12-16T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (36), Major epidemiology studies (4), Historical epidemiology / ancient disease / paleopathology (4)
-- Source health: 2 source(s) failed during collection: CIDRAP, California Department of Public Health News.
+- [Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767114) (CDC MMWR; 2026-12-15T18:00+00:00; Occupational and environmental epidemiology; relevance 5/5)
+- Category mix: Outbreaks and emerging infections (25), Major epidemiology studies (4), Occupational and environmental epidemiology (3)
+- Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
-### Dengue and arboviruses
-- Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases)
-- Newly tracked story cluster: 25 item(s) across 23 source(s).
-- Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
-- The linked sources provide the current reporting record; this entry does not establish a new development.
+### Ebola virus disease
+- Lead item: [WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5) (CIDRAP)
+- Newly tracked story cluster: 3 item(s) across 3 source(s).
+- Monitoring: WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available
+- Nilepost now explicitly uses investigation or monitoring language.
+- CIDRAP now foregrounds vaccination or vaccine policy in the story.
 
 ### Occupational and environmental epidemiology
 - Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC)
@@ -28,35 +29,33 @@ Search window: 7 day(s) ending 2026-12-21
 - Monitoring: Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola
 - CDC MMWR now explicitly uses investigation or monitoring language.
 
+### Measles transmission and vaccination
+- Lead item: [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News)
+- Newly tracked story cluster: 4 item(s) across 3 source(s).
+- Monitoring: Doctors issue new warning about measles outbreak during holiday season
+- The linked sources provide the current reporting record; this entry does not establish a new development.
+
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies)
 - Newly tracked story cluster: 3 item(s) across 3 source(s).
 - Monitoring: A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).
 - The Hindu now foregrounds vaccination or vaccine policy in the story.
 
-### Historical epidemiology and ancient pathogens
-- Lead item: [Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?](https://pubmed.ncbi.nlm.nih.gov/43215317/) (PubMed Historical Pathogen Case Studies)
-- Newly tracked story cluster: 3 item(s) across 1 source(s).
-- Monitoring: Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?
-- PubMed Historical Pathogen Case Studies now explicitly uses investigation or monitoring language.
+### Dengue and arboviruses
+- Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian)
+- Newly tracked story cluster: 3 item(s) across 3 source(s).
+- Monitoring: ‘Worst dengue season in history’: El Niño fuels health emergency in Peru
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 
 ## Major topics
-### Dengue and arboviruses
-- Topic size: 25 item(s) across 23 source(s); 1 official/primary-source item(s).
-- Lead item: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases, 2026-09-04T12:38-04:00)
-- Detailed note: To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend.
-- Evidence notes: [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) (Florida Department of Health Press Releases); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) (PBS); [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak) (The Guardian)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
 ### Miscellaneous signals
-- Topic size: 6 item(s) across 4 source(s); 5 official/primary-source item(s).
+- Topic size: 12 item(s) across 10 source(s); 5 official/primary-source item(s).
 - Lead item: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC, 2026-12-21T13:42+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.com/news/articles/cm04w2vdw7d0o) (BBC); [RHPN2 Facilitates viral factory expansion of African swine fever virus via pA151R-mediated F-actin rearrangement.](https://pubmed.ncbi.nlm.nih.gov/43165440/) (PubMed Infectious Disease Search)
+- Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.](https://pubmed.ncbi.nlm.nih.gov/43199143/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [UN peacekeepers support the fight against Ebola in Central Africa](https://peacekeeping.un.org/en/news/un-peacekeepers-support-the-fight-against-ebola-in-central-africa) (UN Peacekeeping); [Ghana trains 35 university students to assess yellow fever vaccination coverage](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWU4NndIVkx5LWlHcDJrYUhlSXJ2OExXSmNSeDd5cUxnazhZdHZoQjVZY25yU1dFSWI1VzhfeUxoYllGUTc0Z0VsSjZUamJfZW9PSk9lUWVaeFA3SDJFNFViSU42Qk9JR3FIUjFHRVhLM3RpQnFPUDY2MnNSdzQxaXVzS2RCUUVudGNlRnUxdW5MVk9CUHZNZE0zWThCUWVsQWRMeUVaelN5UElnYVlmR1RvMENlTlVDdWc?oc=5) (Pan African Visions)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Occupational and environmental epidemiology
 - Topic size: 5 item(s) across 3 source(s); 5 official/primary-source item(s).
@@ -66,6 +65,22 @@ Search window: 7 day(s) ending 2026-12-21
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
+### Measles transmission and vaccination
+- Topic size: 4 item(s) across 3 source(s); 0 official/primary-source item(s).
+- Lead item: [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News, 2026-12-21T22:18+00:00)
+- Detailed note: Cluster remains active across 4 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) (CBS News); [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) (Reuters); [New report highlights rapid response to measles exposures in a childcare center](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckIzeTVsNVoyQVN1RHd0NGZyaXR0aS16WHgtUGExOTFVUHZkZXZJZUt1dThMQml1UERoa3ZQUElJWmVoSUFiQWxhLWU5bDNmc19zaEs1MThNeXRJc2Vic3JBRmFnbExpdnF3dUNwYVlRc0RuY2RCTzFRYUNCODlJVzJuejEwaUZxQ2JqOExldGxVdnI1VnZOUWNENW10ZVhicHpZVHNjbk1Idw?oc=5) (CIDRAP); [Wisconsin has 2,725 measles cases, the most in the U.S.; Minnesota has 330, a 4-decade high](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGExVWNTbXZfbEpSWWVzLTllWUVSOWJYal8tUWl6OXg3dkgxcU9YZks2VXcxcWsyVzhSVFl5X0d5aWhhVjBldDVzZFhGM3NldUZlS19qV2J0RnVWa2NTZXd2MnZyNUJ0ellKT2V1Tm1YOWVxaXNUZXAyMGRlR3g5RHNzSXJMaDd2S1dFdDhmR0gzOEgwcGhMdmFUUEVLWHc5RnlGUFE4VUJpdnNIOGtzNTZMeGZrS2NLNHZkRG84QmJIR0o5UFE?oc=5) (CBS News)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Ebola virus disease
+- Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
+- Lead item: [WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5) (CIDRAP, 2026-12-21T22:03+00:00)
+- Detailed note: Tedros made the call in Kampala after meeting Vice President Jessica Alupo, where he commended Uganda for its response to the Ebola outbreak, which was officially declared over on August 27, 2026, after 42 consecutive days without a new confirmed case. His intervention comes amid concerns over travel and immigration restrictions maintained by some foreign governments even after Uganda had brought its domestic...
+- Evidence notes: [WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5) (CIDRAP); [WHO Chief Demands Immediate Lifting of Ebola Travel Restrictions on Uganda](https://nilepost.co.ug/health/396230/who-chief-demands-immediate-lifting-of-ebola-travel-restrictions-on-uganda) (Nilepost); [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lOQmxGMkxYNUl4UWw2UlY5ajRrYlFXY2JXcHJ1b0tkV0hMa1ZhMWVkODJzTzN0MUVjSmV5VHVsaW9ZRXJ3ZjZER3lNZkNsdjFnTVRLLW95bU9oZHQ3NkpZVGdzSVVGRzZrTk9pMXM0R0RxRlFjUDlwbzRsRW9SOWtvbUR3OVQtdi0weE54cEFlQ29TRWRJX19rSlM4QVBpRXI3UUx1SWVVOGZ6YTgzSmZKZmFzRnhYLW9zV190a3ZoVVk4OEQ5WnZnandmcUhkbXdyUDV3?oc=5) (Anchorage Daily News)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
+
 ### Tuberculosis and antimicrobial resistance
 - Topic size: 3 item(s) across 3 source(s); 2 official/primary-source item(s).
 - Lead item: [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies, 2026-12-21T00:00)
@@ -74,20 +89,12 @@ Search window: 7 day(s) ending 2026-12-21
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Historical epidemiology and ancient pathogens
-- Topic size: 3 item(s) across 1 source(s); 3 official/primary-source item(s).
-- Lead item: [Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?](https://pubmed.ncbi.nlm.nih.gov/43215317/) (PubMed Historical Pathogen Case Studies, 2026-12-19T00:00)
-- Detailed note: In 2026, in the United States the taxable income threshold for research participants increased from $600.00 to $2,000.00. Throughout 2025 and early‐2026, the total costs associated with patient enrollment delays are well‐documented and staggering. We describe a 2-month-old infant referred with suspected skeletal dysplasia and osteogenesis imperfecta after radiographs revealed diffuse periosteal reaction and...
-- Evidence notes: [Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?](https://pubmed.ncbi.nlm.nih.gov/43215317/) (PubMed Historical Pathogen Case Studies); [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) (PubMed Historical Pathogen Case Studies); [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) (PubMed Historical Pathogen Case Studies)
-- Why this topic matters now: It also has value for historical epidemiology and blog-idea generation.
-- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
-
-### Ebola virus disease
-- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://www.mainlinemedianews.com/2026/12/21/who-chief-violence-congo-ebola/) (Mainline Media News, 2026-12-21T16:22+00:00)
-- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://www.mainlinemedianews.com/2026/12/21/who-chief-violence-congo-ebola/) (Mainline Media News); [Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600](https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response) (CIDRAP)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+### Dengue and arboviruses
+- Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
+- Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian, 2026-12-18T13:00+00:00)
+- Detailed note: Cluster remains active across 3 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Vietnam: Ho Chi Minh City reports year-end dengue surge](https://outbreaknewstoday.substack.com/p/vietnam-ho-chi-minh-city-reports-216) (Outbreak News Today)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 
@@ -358,16 +365,6 @@ Search window: 7 day(s) ending 2026-12-21
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?
-- Source: PubMed Historical Pathogen Case Studies
-- Date: 2026-12-19T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/43215317/
-- Category: Historical epidemiology / ancient disease / paleopathology
-- Summary: In 2026, in the United States the taxable income threshold for research participants increased from $600.00 to $2,000.00. Throughout 2025 and early‐2026, the total costs associated with patient enrollment delays are well‐documented and staggering. In November of 2025 we conducted an “anonymized” pilot survey ( n = 42) of clinical research sites, sponsors, and contract research organizations (CROs), plus patient recruitment company representatives.
-- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 ### Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site
 - Source: CDC MMWR
 - Date: 2026-12-17T18:00+00:00
@@ -428,47 +425,57 @@ Search window: 7 day(s) ending 2026-12-21
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
+### Plague columns - signs of the sacralization of the landscape.
+- Source: PubMed Historical Pathogen Case Studies
+- Date: 2026-12-15T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43192748/
+- Category: Historical epidemiology / ancient disease / paleopathology
+- Summary: The main purpose of art at the time of the plague was to bring the believer closer to a punishing deity and provide suitable warnings. The plague column on Vienna's Graben has become the prototype of a series of cloud pyramids in Central Europe. The countermeasures taken at the time are partly reminiscent of the measures taken for the Corona epidemic.
+- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 
 ## Other notable readings
-- [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) | PubMed Historical Pathogen Case Studies | 2026-12-15T00:00 | Historical epidemiology / ancient disease / paleopathology
-  The main purpose of art at the time of the plague was to bring the believer closer to a punishing deity and provide suitable warnings. The plague column on Vienna's Graben has become the prototype of a series of cloud pyramids in Central Europe. The countermeasures taken at the time are partly reminiscent of the measures taken for the Corona epidemic.
 - [Health Systems and Services Cluster: 2025 highlights](https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights) | WHO Regional Office for Africa | 2026-12-08T11:18+00:00 | Outbreaks and emerging infections
   Areas covered Maternal, newborn, child, adolescent and healthy ageing Health workforce Governance and strategic planning Health financing Medicines, blood and health products Antimicrobial resistance Data, digital health and information Research and innovation Partnerships HSS 2025 KEY HIGHLIGHTS.pdf (19.1 MB) Related Health Topics Universal Health Coverage Results delivered with governments, donors, UN agencies, civil society, academia and media. Focus on equity, quality, financial protection and resilience.
-- [Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend](https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/) | Florida Department of Health Press Releases | 2026-09-04T12:38-04:00 | Policy, surveillance, and public health infrastructure
-  To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
-- [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://www.mainlinemedianews.com/2026/12/21/who-chief-violence-congo-ebola/) | Mainline Media News | 2026-12-21T16:22+00:00 | Outbreaks and emerging infections
+- [Norovirus cases across the rise in the U.S.](https://www.cbsnews.com/atlanta/video/norovirus-cases-across-the-rise-in-the-u-s/) | CBS News | 2026-12-21T22:44+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [China Reports 3 MERS Cases in Xinjiang, Its First Outbreak in More Than a Decade](https://lavocedinewyork.com/en/news/2026/12/21/china-reports-3-mers-cases-in-xinjiang-its-first-outbreak-in-more-than-a-decade/) | La Voce di New York | 2026-12-21T16:18+00:00 | Outbreaks and emerging infections
-  “The sources of infection at this time remain undetermined,” said the agency, which also added that “no direct epidemiological link among the cases has yet been identified.” Since 2012, the WHO has recorded 2,649 confirmed MERS cases and 967 deaths, representing an estimated fatality rate of about 37%. Genetic sequencing of one of the three cases shows 99.87% similarity to strains detected in camels in Kazakhstan in December 2025, but the WHO cautions that this finding does not establish the source of the infection. The First Italian English Digital Daily in the US China has confirmed three cases of Middle East respiratory syndrome (MERS) in Urumqi, in the northwestern region of Xinjiang, including one fatality.
-- [Thailand: Khon Kaen health officials warns of Mpox](https://outbreaknewstoday.substack.com/p/thailand-khon-kaen-health-officials) | Outbreak News Today | 2026-12-21T02:30+00:00 | Outbreaks and emerging infections
-  Current Situation According to data from the Department of Disease Control’s surveillance system, Thailand recorded 637 cumulative mpox cases between January 1 and December 20, 2026. Of these, 22 cumulative cases were reported in Health Region 7, where new infections continue to emerge, making ongoing surveillance and prevention essential. The Office of Disease Prevention and Control Region 7, Khon Kaen (ODPC 7), is reminding the public to stay vigilant against mpox during the upcoming New Year holidays, as new cases continue to be detected across Thailand.
+- [Doctors issue new warning about measles outbreak during holiday season](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkpXMjVOb2F1ajNHdUFNSWVEYjd6Y3kxLV9rVklTbUsxVVBSRll0c19QUzVBTGUzNkdPbjE5NnBNN3RUenNCV1A1ZGRzemZjUUVRcVp0MUJsSjdIUzhHM2UxVVZmNUdCSUdqcU14bnBWTjlra3F0bzVJZkhDMkZyRXY4VTltdlVxRzFfbGhUcW9GUEp0RlIwSWNkS1M0UmV2b083UHRrX1JPOTRUU0ZwWVdOcWw?oc=5) | CBS News | 2026-12-21T22:18+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available](https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5) | CIDRAP | 2026-12-21T22:03+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Pennsylvania measles cases rise to 1,984, state health department says](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFlMWElaUGpKTnBKdTZnb09hTm5mQnJnVzdMTFhuS3hicURyUjJVbjZMZ2xNWnBBSzFNWURudzhmNXh4WUVRYjVxTmxJUDNOcXBXa0ZiZlhGR0FJNTVkVzNWWGVQa2lvbmxCZ245aTdQMVRLTHpJY0VZekdKMHNNdjJUSjVDX2x3QzB1cnQ3enNmazNtYmozaTFjSmNtVk9WaHBtcE1fTnZ6TGpqdGJvc1FxcDZPNVdMcWc?oc=5) | Reuters | 2026-12-21T20:12+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO Chief Demands Immediate Lifting of Ebola Travel Restrictions on Uganda](https://nilepost.co.ug/health/396230/who-chief-demands-immediate-lifting-of-ebola-travel-restrictions-on-uganda) | Nilepost | 2026-12-21T19:49+00:00 | Outbreaks and emerging infections
+  Tedros made the call in Kampala after meeting Vice President Jessica Alupo, where he commended Uganda for its response to the Ebola outbreak, which was officially declared over on August 27, 2026, after 42 consecutive days without a new confirmed case. His intervention comes amid concerns over travel and immigration restrictions maintained by some foreign governments even after Uganda had brought its domestic outbreak under control. Limited detail was available from feed metadata alone.
+- [UN peacekeepers support the fight against Ebola in Central Africa](https://peacekeeping.un.org/en/news/un-peacekeepers-support-the-fight-against-ebola-in-central-africa) | UN Peacekeeping | 2026-12-21T19:46+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO chief says violence means Congo’s Ebola outbreak could last at least until vaccine is ready](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lOQmxGMkxYNUl4UWw2UlY5ajRrYlFXY2JXcHJ1b0tkV0hMa1ZhMWVkODJzTzN0MUVjSmV5VHVsaW9ZRXJ3ZjZER3lNZkNsdjFnTVRLLW95bU9oZHQ3NkpZVGdzSVVGRzZrTk9pMXM0R0RxRlFjUDlwbzRsRW9SOWtvbUR3OVQtdi0weE54cEFlQ29TRWRJX19rSlM4QVBpRXI3UUx1SWVVOGZ6YTgzSmZKZmFzRnhYLW9zV190a3ZoVVk4OEQ5WnZnandmcUhkbXdyUDV3?oc=5) | Anchorage Daily News | 2026-12-21T19:45+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ghana trains 35 university students to assess yellow fever vaccination coverage](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWU4NndIVkx5LWlHcDJrYUhlSXJ2OExXSmNSeDd5cUxnazhZdHZoQjVZY25yU1dFSWI1VzhfeUxoYllGUTc0Z0VsSjZUamJfZW9PSk9lUWVaeFA3SDJFNFViSU42Qk9JR3FIUjFHRVhLM3RpQnFPUDY2MnNSdzQxaXVzS2RCUUVudGNlRnUxdW5MVk9CUHZNZE0zWThCUWVsQWRMeUVaelN5UElnYVlmR1RvMENlTlVDdWc?oc=5) | Pan African Visions | 2026-12-21T19:14+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [New report highlights rapid response to measles exposures in a childcare center](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckIzeTVsNVoyQVN1RHd0NGZyaXR0aS16WHgtUGExOTFVUHZkZXZJZUt1dThMQml1UERoa3ZQUElJWmVoSUFiQWxhLWU5bDNmc19zaEs1MThNeXRJc2Vic3JBRmFnbExpdnF3dUNwYVlRc0RuY2RCTzFRYUNCODlJVzJuejEwaUZxQ2JqOExldGxVdnI1VnZOUWNENW10ZVhicHpZVHNjbk1Idw?oc=5) | CIDRAP | 2026-12-21T19:01+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Wisconsin has 2,725 measles cases, the most in the U.S.; Minnesota has 330, a 4-decade high](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGExVWNTbXZfbEpSWWVzLTllWUVSOWJYal8tUWl6OXg3dkgxcU9YZks2VXcxcWsyVzhSVFl5X0d5aWhhVjBldDVzZFhGM3NldUZlS19qV2J0RnVWa2NTZXd2MnZyNUJ0ellKT2V1Tm1YOWVxaXNUZXAyMGRlR3g5RHNzSXJMaDd2S1dFdDhmR0gzOEgwcGhMdmFUUEVLWHc5RnlGUFE4VUJpdnNIOGtzNTZMeGZrS2NLNHZkRG84QmJIR0o5UFE?oc=5) | CBS News | 2026-12-21T18:25+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Norovirus cases are surging. Here’s how to avoid it and what to do if you get sick](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGZBOFBoX3BaZ1dlYTBNc2RKZ2J2MURVZ2F6Skc4dF9aMXVYYkJ3aWtBU21GZDFzWEw5dHBIaThsTkUySk42Smd5ZGpDakgzRkh2WmpOa1l3ODVDZFNUa25rWDFCOEVRdERYQWxEbzd6S3B5WVlzWVd6cFBwdkJQQVV1bjJGR3k0bER6ZG9EZFN0ZWJPa0dXZDZXQjBnb1hqQzZfUWtQcHFCbUXSAb8BQVVfeXFMTlU5eWs3OXlNTnhvakxjWThzbEQ1ZXVXQm1BV1AySG9DeXdtaUkzMHNsRE5lZEs2Wm11RF9vMFlPZlhmUDZ5V04wUTRxZlhUbFM5ZWZTNU8wbWJkRjFMamZwamUyblE4TnczTjQwSE9xQjdMNXNNcXNaeHlBLXhZVVVzSVRwam11UmdwTklNcXlTQUM5TTNUS19Ya0lCVkVSaS05ajlvTF9sNVpIZUhvMGpQNzRaRGJHT1d2cDd2Mlk?oc=5) | FOX 8 Local First | 2026-12-21T17:52+00:00 | Outbreaks and emerging infections
+  Here’s how to avoid it and what to do if you get sick FOX 8 Local First
+- [One dead, two infected in China’s first MERS outbreak in more than a decade](https://sana.sy/en/health/2370470/) | سانا | 2026-12-21T14:44+00:00 | Policy, surveillance, and public health infrastructure
+  According to local health authorities and the World Health Organization ( WHO ), a 79-year-old woman died earlier this month from pneumonia and multiple organ failure. An 83-year-old woman remains hospitalized but is recovering, while a 53-year-old man has recovered and been discharged. None of the 367 identified contacts had tested positive for the virus, although monitoring remains ongoing.
+- [U.S. says South Sudan labour ministry fees threaten Ebola preparedness](https://news.google.com/rss/articles/CBMingFBVV95cUxOUF9SamdkMFRwd3FDYUtKcUk2TUxVZzN5T0tEbFFLMU44REl4MDFKNWFtbVZlbHViSTJ3QjExeGp2RXN6SHdFMWZRWTFxbTlNcHdoSUQyU1F0SUF2VXpGc1N1Vjl1OVV0TUd5REljTHUtSi02QUR0emx2ZlFWQlhxQkVkbEFJR0dXWnR2RHRDZmlQaGNIcnBmOVNGd3drZw?oc=5) | Sudans Post | 2026-12-21T14:29+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [US warns South Sudan faces grave Ebola risks](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0xSdTVmRWtmNTgyZVJSV3pyZzMtXzA2VW9WNEVIQ3hsMjJVOWV5cTdQZk9jSlllRVgwT3VueWY2cmVqM2dpcFdiYnZ1VmNWWUFxdmh1ckRiMDdLY2RidzZzV254ZTNMVlQyMWNjS0JnQ09fLVFIQ3JlSV9SRmZEOW43SUJpaVkwYW1KalFYX0RZdFk?oc=5) | Radio Tamazuj | 2026-12-21T12:23+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) | The Guardian | 2026-12-18T13:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Nipah virus cases rising in India: Does your health insurance cover treatment costs? How to file a claim](https://www.bhaskarenglish.in/business/news/nipah-virus-india-health-insurance-claim-treatment-costs-140013199.html) | Bhaskar English | 2026-12-17T23:30+00:00 | Outbreaks and emerging infections
   How to file a claim Bhaskar English
 - [Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign](https://www.nbcnews.com/world/afghanistan/afghanistans-taliban-authorities-ban-women-health-workers-polio-vaccin-rcna614609) | NBC News | 2026-12-14T21:51+00:00 | Outbreaks and emerging infections
   Two female health workers told The Associated Press they had been notified that women could no longer participate in teams administering the vaccination for the disease, which mainly strikes children under the age of 5 and can cause paralysis and death. Limited detail was available from feed metadata alone.
-- [Fighting has reached large refugee camp in DR Congo, hindering Ebola response, as deaths top 6,600](https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response) | CIDRAP | 2026-12-14T21:42+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) | Reuters | 2026-12-14T18:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Florida's dengue outbreak is waning, but experts worry whether it's become endemic there](https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there) | PBS | 2026-12-11T08:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Florida’s record-setting dengue outbreak may be winding down after over 700 cases](https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak) | The Guardian | 2026-12-11T08:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?](https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html) | CNBC | 2026-12-10T08:00+00:00 | Outbreaks and emerging infections
-  Authorities in India's southern state of Telangana are rushing to contain the spread of the deadly Nipah virus, quarantining nearly 700 people with five reported deaths . The Nipah virus is largely transmitted to humans from animals such as fruit bats or pigs and has an estimated case fatality rate of 40% to 75%: WHO. The case fatality rate is estimated at 40% to 75% , according to the World Health Organization.
-- [Iran in public shutdown over flu outbreak and gas shortages](https://www.bbc.com/news/articles/cm04w2vdw7d0o) | BBC | 2026-12-09T08:00+00:00 | Outbreaks and emerging infections
-  Flu cases surged in November and December, prompting school closures. President Masoud Pezeshkian this week also warned the winter would be worse because of the attacks on Iran's gas infrastructure. Announcing a one-day public holiday for Wednesday, Mohajerani said management of gas consumption was crucial especially in the north of Iran, to avoid lengthy outages in the depths of winter, as has happened in the past.
-- [China reports additional H9N2 avian influenza case](https://outbreaknewstoday.substack.com/p/china-reports-additional-h9n2-avian) | Outbreak News Today | 2026-12-08T08:00+00:00 | Outbreaks and emerging infections
-  Case Totals: Since 2015, the WHO Western Pacific Region has recorded 192 human cases of avian influenza A(H9N2), including two deaths involving patients with underlying health conditions. Between November 20 and 26, 2026, China reported one new human infection with the avian influenza A(H9N2) virus to the World Health Organization (WHO) in the Western Pacific Region. The patient, a child from Zhejiang Province, first developed symptoms on November 3, 2026, following exposure at a live poultry market.
-- [RHPN2 Facilitates viral factory expansion of African swine fever virus via pA151R-mediated F-actin rearrangement.](https://pubmed.ncbi.nlm.nih.gov/43165440/) | PubMed Infectious Disease Search | 2026-12-16T00:00 | Major epidemiology studies
-  Our findings systematically elucidate the pA151R-RHPN2 axis governing cytoskeleton-dependent VF expansion and ASFV pathogenicity, providing a promising target for developing novel vaccines and anti-ASFV antivirals. Mechanistically, RHPN2 remodels the F-actin cytoskeleton to support the expansion of viral factories (VFs) upon ASFV infection. CRISPR/Cas9-mediated knockout of RHPN2 markedly suppresses ASFV replication, confirming its important proviral function.
-- [Maternal antibiotic exposure and congenital malformations: a comprehensive pharmacovigilance study using FAERS and CVAR databases.](https://pubmed.ncbi.nlm.nih.gov/43199137/) | PubMed Infectious Disease Search | 2026-12-16T00:00 | Major epidemiology studies
-  Furthermore, 5 positive signals involving 4 specific antibiotics within the 3 previous categories was detected, including: minocycline (musculoskeletal system: 7.09, 6.50-7.74); doxycycline (digestive system: 11.81, 9.99-13.96; other malformations: 4.12, 3.55-4.78), levofloxacin (digestive system: 25.23, 21.61-29.44), and azithromycin (digestive system: 3.39, 2.87-4.01). A total of 5 positive signals involving 3 antibiotic categories were identified, including: tetracyclines (musculoskeletal system: PRR [presented as an example] 3.92, 95% CI 3.61-4.25; digestive system: 6.49, 5.48-7.70; other malformations: 2.58, 2.24-2.97), quinolones (digestive system: 5.86, 5.01-6.85), and macrolides (digestive system: 2.14, 1.89-2.43). In ADEs database, there were 283,779 pregnancy-related reports, including 29,270 (10.31%) involving antibiotic use.
-- [Peru dengue death toll hits 193 as El Nino fuels outbreak](https://thepeninsulaqatar.com/article/20/12/2026/peru-dengue-death-toll-hits-193-as-el-nino-fuels-outbreak) | The Peninsula Qatar | 2026-12-20T15:18+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Florida adds 33 dengue cases as outbreak stretches into December](https://www.bradenton.com/news/state/florida/article318623156.html) | Bradenton Herald | 2026-12-18T15:05+00:00 | Outbreaks and emerging infections
+- [Quick takes: Nipah in India, federal vaccine group to meet, funds for new antibiotic](https://www.cidrap.umn.edu/childhood-vaccines/quick-takes-nipah-india-federal-vaccine-group-meet-funds-new-antibiotic) | CIDRAP | 2026-12-10T08:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -478,12 +485,6 @@ Search window: 7 day(s) ending 2026-12-21
   Journal/preprint server: The American journal of case reports
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43219065/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43219065/
-- [Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?](https://pubmed.ncbi.nlm.nih.gov/43215317/)
-  Source: PubMed Historical Pathogen Case Studies
-  DOI: 10.1002/alz71970_002364
-  Journal/preprint server: Alzheimer's & Dementia
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43215317/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43215317/
 - [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/)
   Source: PubMed Historical Pathogen Case Studies
   DOI: 10.1177/00099228261515238
@@ -524,8 +525,6 @@ Search window: 7 day(s) ending 2026-12-21
 ## Historical epi / weird epi corner
 - [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) | PubMed Historical Pathogen Case Studies
   A diagnosis of chronic-phase brucellosis was established based on occupational exposure to infected cattle (Brucella abortus), a historical reactive Rose Bengal test (1: 160), compatible clinical features, and systematic exclusion of alternative etiologies (vasculitis, tuberculosis, fungal infections, and endocarditis). Sustained remission was eventually achieved with an individualized 6-month empiric rescue regimen comprising 3 antimicrobial agents (doxycycline, rifampin, and ciprofloxacin). CASE REPORT A 72-year-old male land surveyor with a decade-long history of recurrent fever, orchiepididymitis, and pulmonary granuloma developed acute fever, sweats, rash, and nasal crusting during hospitalization for myocardial infarction.
-- [Is Now the Time to Re‐evaluate the Clinical Trial Participation Cost‐benefit Ratio from Diverse Patients' Perspectives?](https://pubmed.ncbi.nlm.nih.gov/43215317/) | PubMed Historical Pathogen Case Studies
-  In 2026, in the United States the taxable income threshold for research participants increased from $600.00 to $2,000.00. Throughout 2025 and early‐2026, the total costs associated with patient enrollment delays are well‐documented and staggering. In November of 2025 we conducted an “anonymized” pilot survey ( n = 42) of clinical research sites, sponsors, and contract research organizations (CROs), plus patient recruitment company representatives.
 - [Congenital Syphilis Mimicking Skeletal Dysplasia in Early Infancy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43196284/) | PubMed Historical Pathogen Case Studies
   We describe a 2-month-old infant referred with suspected skeletal dysplasia and osteogenesis imperfecta after radiographs revealed diffuse periosteal reaction and metaphyseal abnormalities affecting multiple long bones. The infant was treated with a 10-day course of intravenous aqueous penicillin G, leading to rapid clinical improvement and progressive recovery of limb function. Recognizing this treatable infectious etiology is essential, as timely diagnosis allows curative therapy and prevents unnecessary genetic investigations or misdiagnosis.
 - [Plague columns - signs of the sacralization of the landscape.](https://pubmed.ncbi.nlm.nih.gov/43192748/) | PubMed Historical Pathogen Case Studies
