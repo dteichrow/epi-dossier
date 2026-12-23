@@ -347,7 +347,7 @@
       "related_stories": [
         {
           "display_title": "Measles transmission and vaccination",
-          "latest_update_summary": "Monitoring: Indiana, Kentucky Measles Cases Surge Amid Deadly Outbreak",
+          "latest_update_summary": "Monitoring: Measles cases near 10,000 in U.S. in 2026, and concerns rise with holidays",
           "story_id": "story_0cc2d5322bc76f8f",
           "story_url": "stories/story_0cc2d5322bc76f8f-measles-transmission-and-vaccination.html",
           "story_web_path": "stories/story_0cc2d5322bc76f8f-measles-transmission-and-vaccination.html"
@@ -1833,6 +1833,6 @@
       "writing_state": "adjacent"
     }
   ],
-  "generated_at": "2026-12-22T18:14:58",
-  "run_id": "run_df343da54d212500"
+  "generated_at": "2026-12-23T01:05:21",
+  "run_id": "run_18519cf8d2178080"
 }
