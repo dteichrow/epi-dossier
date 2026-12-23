@@ -1,10 +1,10 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-23
-Generated at: 2026-12-23T08:33
+Generated at: 2026-12-23T13:33
 Search window: 7 day(s) ending 2026-12-23
 
 ## Executive scan
-- [Middle East Respiratory Syndrome among Two Travelers Returning to France, November 2025.](https://pubmed.ncbi.nlm.nih.gov/43226615/) (PubMed Infectious Disease Search; 2026-12-22T00:00; Major epidemiology studies; relevance 5/5)
+- [AI and the Human Experience of Clinical Trials.](https://pubmed.ncbi.nlm.nih.gov/43231127/) (PubMed Infectious Disease Search; 2026-12-23T00:00; Major epidemiology studies; relevance 5/5)
 - ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
@@ -12,10 +12,18 @@ Search window: 7 day(s) ending 2026-12-23
 - [Guideline Adaptation of Self-Management Support Recommendations for Adults With Tuberculosis-Human Immunodeficiency Virus in Ghana.](https://pubmed.ncbi.nlm.nih.gov/43229891/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
 - [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
 - [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies; 2026-12-21T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (26), Policy, surveillance, and public health infrastructure (9), Historical epidemiology / ancient disease / paleopathology (3)
+- Category mix: Outbreaks and emerging infections (25), Policy, surveillance, and public health infrastructure (5), Historical epidemiology / ancient disease / paleopathology (3)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
+### Ebola virus disease
+- Lead item: [Kenya declared Ebola-free after 42 days with no new infections](https://www.courthousenews.com/kenya-declared-ebola-free-after-42-days-with-no-new-infections/) (Courthouse News)
+- Newly tracked story cluster: 11 item(s) across 11 source(s).
+- Monitoring: Kenya declared Ebola-free after 42 days with no new infections
+- Courthouse News now includes deaths or fatal cases in the story frame.
+- Courthouse News now includes quarantine language.
+- Courthouse News now foregrounds vaccination or vaccine policy in the story.
+
 ### Tuberculosis and antimicrobial resistance
 - Lead item: ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies)
 - Newly tracked story cluster: 5 item(s) across 3 source(s).
@@ -23,19 +31,6 @@ Search window: 7 day(s) ending 2026-12-23
 - PubMed Infectious Disease Search now explicitly uses investigation or monitoring language.
 - PubMed Historical Pathogen Case Studies now includes deaths or fatal cases in the story frame.
 - The Hindu now foregrounds vaccination or vaccine policy in the story.
-
-### Middle East respiratory syndrome (MERS)
-- Lead item: [Middle East Respiratory Syndrome among Two Travelers Returning to France, November 2025.](https://pubmed.ncbi.nlm.nih.gov/43226615/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 6 item(s) across 6 source(s).
-- Monitoring: Middle East Respiratory Syndrome among Two Travelers Returning to France, November 2025.
-- Taipei Times now explicitly uses investigation or monitoring language.
-- The Sunday Guardian now foregrounds vaccination or vaccine policy in the story.
-
-### Ebola virus disease
-- Lead item: [Kenya ends Ebola outbreak after 42 days with no infections](https://news.az/news/kenya-ends-ebola-outbreak-after-42-days-with-no-infections) (Latest news from Azerbaijan)
-- Newly tracked story cluster: 10 item(s) across 10 source(s).
-- Monitoring: Kenya ends Ebola outbreak after 42 days with no infections
-- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Dengue and arboviruses
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian)
@@ -47,31 +42,23 @@ Search window: 7 day(s) ending 2026-12-23
 - Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC)
 - Newly tracked story cluster: 3 item(s) across 2 source(s).
 - Monitoring: Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola
-- CDC MMWR now explicitly uses investigation or monitoring language.
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 10 item(s) across 10 source(s); 0 official/primary-source item(s).
-- Lead item: [Kenya ends Ebola outbreak after 42 days with no infections](https://news.az/news/kenya-ends-ebola-outbreak-after-42-days-with-no-infections) (Latest news from Azerbaijan, 2026-12-23T16:23+00:00)
-- Detailed note: Cluster remains active across 10 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [Kenya ends Ebola outbreak after 42 days with no infections](https://news.az/news/kenya-ends-ebola-outbreak-after-42-days-with-no-infections) (Latest news from Azerbaijan); [Kenya declares end to Ebola outbreak](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZGVzRmtYSmd2Z2U3d3gxa1E1ay15cGFMQWpkT3lEZ2l4aWJfd01LUDVsNFNLazdaSmltbHdSU0gwdHNsclVxZjhIWlpDSXZ0RzNQOTZzY0VhQlNUYVM40gFcQVVfeXFMTnM4MGo4TmduenNoalJXS0ZXdXduSm1Bd2NZNE1HQzlLWEZZdVFqNHUyV25XUU5yQmVZNWo0Z3ZDbW03RmI4TFV2Skk4LTBjQnJORWg2SXd6bEdkT0U?oc=5) (Modern Ghana); [Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVjlCeUNEeXhxN3ZWRkFNQTdJSDlmRl9uUENhZk40czJjWjhpRDlVUXhpMTNKOHdlS2tWY0NYeVZPZ0lEcENaalpKdFhoZmpGcTFCclBodkJhTHU3SWpOUmRVNlM0WENVNTNZMHdzeDVpcXNSbVBZTVRwWjc2LXNjdVlZRDQ3VmxtZEZGMXhn0gGOAUFVX3lxTE5mVHl4alN6enR1dFBnbS1id1hqWXMwOGpvYjBRZEFUVk9UMnd2Z3FkSl9VeEFrOC14dlZtN3lYLVM2M2VhWnJob0JCQ09telZYUnVBUklTaXl2SjFkN2xKSktJN0Qta29sX3NjZUJNQzNUNjJVdXdXUmtpS0IxdHBTQ3YxRVU4cG41TTNjeXc?oc=5) (DW.com); [Kenya calls for lifting of Ebola-related travel restrictions as outbreak ends](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU0hCMF9TX0RlTnVfNmZiWFZubmJCeExTNVc0TUZtUVV1aktQd0xWLVREOTRLTnRmT1ZhMTRMU2t2emJidkpxZ2lDNHdhWGt4dUxtdnc4cnVVYTI1bTJZcXhMSElEeG9ZcGtVeC13a0NCVjg3YzA2cWNiaVJzZG5sUzV3ZjVTeUxnSm9sSk9EN3V2QjJTM21qU3hIYjFQdHQ2ZUhVeUJUY2htd3lYOThQSjlmbGItd2pLQ1NrekMtd3hraFBtVkc2WEhXdk52T3YxRHlpQw?oc=5) (USA Today); [Kenya Declares End to Bundibugyo Ebola Outbreak after 42 Days Without New Cases](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlBaY0ZqMzgzOUNVUnB1VGpIZHhLVWxHa2NNMURBaTJ2S2dEWnZ5YUdqNUZSYjNqTDlBYzFiSFI3Wnp4aUt5MVd2ZlFOYk03THhFT2RWSWdESHRISVdQckNFOWNadkZtNFFLQjJiR3BoaHAzcGIyTm5zRG00b1d2RU1vY2hOVl9JcXVRcnNIQnRoV0oyQ0NqSC1JVS15dG9KdGNJVE1yVzFKTnNjRmVhc05UaDhtQQ?oc=5) (Health Business)
+- Topic size: 11 item(s) across 11 source(s); 0 official/primary-source item(s).
+- Lead item: [Kenya declared Ebola-free after 42 days with no new infections](https://www.courthousenews.com/kenya-declared-ebola-free-after-42-days-with-no-new-infections/) (Courthouse News, 2026-12-23T18:34+00:00)
+- Detailed note: Authorities also traced 135 contacts and quarantined those at risk. The outbreak has been concentrated in Congo, where more than 13,000 people have been infected since May and about half have died, according to Congolese government data.
+- Evidence notes: [Kenya declared Ebola-free after 42 days with no new infections](https://www.courthousenews.com/kenya-declared-ebola-free-after-42-days-with-no-new-infections/) (Courthouse News); [Kenya ends Ebola outbreak after 42 days with no infections](https://news.google.com/rss/articles/CBMihgFBVV95cUxQaDRMQXp3M2NIWDJIWmxad0kzSkxEQnlpSGNkUUVmc041eVVXNDR5a3JPR2MyVy1seVJRcFZGUllVcVdVaElhaUxSSzBQSE9ieFExQTNNNjB0TXc4UFE5QzFGOXFGNjdsbTE4Q0NRVHp2NGxPcTh1dmI2LWxDN015cmM5ZkZNdw?oc=5) (Latest news from Azerbaijan); [WHO hails Kenya’s declaring end of Ebola outbreak after 42 days](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjVBbWNpN1h1VHRwN0pFR0ZndmpPMkpSODZtRS1XbzRLdnU5eTU2T1VjdzI1cFdjSDdrbklBMWo3UmNFWHNzQzY4VW1RcEVNQnR1YlNqaXFQQkdFWkVadlpCQlZ3MVp2RGZyX0N6Z19uSm4tbXYxWUlqY3lQdzcyTWo5MVE1aDktU0YyQk1vVQ?oc=5) (Peoples Gazette Nigeria); [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbjhrSXk5N050MzMwOFlsa053OUpaOGNtYnEtLXBjRDJ0eG1aZ01EeG9kYWFaMVBpVGpxYUxORkV6SDNkM1B2UFZBcGNWaEFvNG83NUdqYm92MlNRLS1zRlA2V0Z1eV9iNUlLQjlNSGRqbkY4ZmxobzdWbldNcXBudC1NczY0RkJDeHBlU0F4aThoZUZmUDc2SHBNT05DVGctT0FGREtLY29GZUYzY0HSAbMBQVVfeXFMTXFnUksta0FSUTNuYXVCVzRvS2V3S3VnbkdhY0N1dmhfX20yUlpZMmltVEYwcGZIanl2alVrLWpIQi1uUl9rbHllN2hHTUE0Q2h3OHR3Nkc0Tk5BRDB3Tnoza3V2bnlVUnJNVEhmTVRPbFhTOGtSMDFqaUhBMlNzaXU4eEtHZkhMNnh1UmtfN0VmS1RWT3dycmgwR1FxbmhCU3NWR2FyalhORnRDekUtUjU0TnM?oc=5) (ABC News - Breaking News, Latest News and Videos); [Kenya declares end to Ebola outbreak](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZGVzRmtYSmd2Z2U3d3gxa1E1ay15cGFMQWpkT3lEZ2l4aWJfd01LUDVsNFNLazdaSmltbHdSU0gwdHNsclVxZjhIWlpDSXZ0RzNQOTZzY0VhQlNUYVM40gFcQVVfeXFMTnM4MGo4TmduenNoalJXS0ZXdXduSm1Bd2NZNE1HQzlLWEZZdVFqNHUyV25XUU5yQmVZNWo0Z3ZDbW03RmI4TFV2Skk4LTBjQnJORWg2SXd6bEdkT0U?oc=5) (Modern Ghana)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Miscellaneous signals
-- Topic size: 7 item(s) across 7 source(s); 3 official/primary-source item(s).
-- Lead item: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC, 2026-12-21T13:42+00:00)
+- Topic size: 8 item(s) across 6 source(s); 4 official/primary-source item(s).
+- Lead item: [AI and the Human Experience of Clinical Trials.](https://pubmed.ncbi.nlm.nih.gov/43231127/) (PubMed Infectious Disease Search, 2026-12-23T00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Different type of mpox on the rise in US, warns CDC](https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc) (The Guardian); [DR Congo: Fighting threatens efforts to contain Ebola](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOVNiUVZ6T3dkTWpUNVVURjZ0ekJZb180SlFnTGJJcG1oOHdrVk8yTmlodTdYcDlpYVZrN1JJc0xpeUF2U0luNU5aOUM4bkxTbEd2cG5FTWpMblREV09LRVA2cktWQURIYk1pS2o0VHpKNV9tYW9RTmlLQnRONjhGb2VUVm1JbTJadHBwT2JYWVgxMWV3VHNiNFVR0gGaAUFVX3lxTE03d1E2STNvNXpkeWZtZEZuRUZGQTlQLUdRNEJURzFsMHBlNmRmdW03d0ZGUmtLVmN6T3A0Y1pvX0hYR1VSa3pobG5LZ2pOaW05cFZ1SHBvVHk0WDh1LUxxTDgwSDJCTTh2ZUlVaWZjZnFZV3pMaHRVQnVZb1l2cFV2ZEhUVGNuaHF0b1dWd1dmdUdVNWlHUTk4d2c?oc=5) (DW.com)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
-### Middle East respiratory syndrome (MERS)
-- Topic size: 6 item(s) across 6 source(s); 1 official/primary-source item(s).
-- Lead item: [Middle East Respiratory Syndrome among Two Travelers Returning to France, November 2025.](https://pubmed.ncbi.nlm.nih.gov/43226615/) (PubMed Infectious Disease Search, 2026-12-22T00:00)
-- Detailed note: Whole-genome sequences clustered with dromedary camel sequences from Saudi Arabia collected in 2023-2024. AbstractTwo persons with Middle East respiratory syndrome coronavirus (MERS-CoV) infections were identified in France in November 2025 after travel to Oman and the United Arab Emirates.
-- Evidence notes: [Middle East Respiratory Syndrome among Two Travelers Returning to France, November 2025.](https://pubmed.ncbi.nlm.nih.gov/43226615/) (PubMed Infectious Disease Search); [MERS Coronavirus Outbreak in China: 3 cases, 1 death; Symptoms, link with camels & will it affect India—Details Here!](https://organiser.org/2026/12/21/433852/health/mers-coronavirus-outbreak-in-china-3-cases-1-death-symptoms-link-with-camels-will-it-affect-india-details-here/) (Organiser); [MERS Outbreak In China: Deadly Coronavirus Returns After 11 Years! 3 Cases Confirmed, 1 Death Reported – Could It Reach India? Check Symptoms, Vaccine, Risks & More](https://sundayguardianlive.com/world/mers-outbreak-in-china-deadly-coronavirus-returns-after-11-years-3-cases-confirmed-1-death-reported-could-it-reach-india-check-symptoms-vaccine-risks-more-339029/) (The Sunday Guardian); [CDC monitoring China MERS outbreak](https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869959) (Taipei Times); [China Reports First MERS Outbreak in Over 10 Years: 1 Dead, 3 Sickened](https://people.com/1-dead-3-sickened-in-first-mers-outbreak-in-china-since-2015-12406243) (People.com)
+- Evidence notes: [AI and the Human Experience of Clinical Trials.](https://pubmed.ncbi.nlm.nih.gov/43231127/) (PubMed Infectious Disease Search); [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Trial supports use of antibiotics to prevent cholera in children](https://www.cidrap.umn.edu/cholera/trial-supports-use-antibiotics-prevent-cholera-children) (CIDRAP)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -94,10 +81,18 @@ Search window: 7 day(s) ending 2026-12-23
 ### Occupational and environmental epidemiology
 - Topic size: 3 item(s) across 2 source(s); 3 official/primary-source item(s).
 - Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC, 2026-12-21T13:50+00:00)
-- Detailed note: Weekly / December 17, 2026 / 75(49);721â726 Roisin McElroy, MD 1 ,2 ; Kavita Misra, PhD 2 ; Warangkana Sangchan, MD 3 ; Jane Greenko, MPH 3 ; Karen Southwick, MD 3 ; Ernest J. Karmarkar, MD 2 ; Amy Heinzerling, MD 2 ; Bethan Swift, PhD 1 ; Jennifer McNary, MPH 2 ; Elon Ullman, MS 2 ; Gail Sondermeyer Cooksey, MPH 2 ; Kathleen R. Weekly / December 17, 2026 / 75(49);727â731 Naomi López Caraballo, PhD 1 ; Ellora N.
+- Detailed note: This report describes seven confirmed and six probable coccidioidomycosis cases among construction workers at a California solar farm. This report describes cases of hepatitis C virus outbreak among patients at an office-based surgery center in New York City. In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres.
 - Evidence notes: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC); [Coccidioidomycosis (Valley Fever) Outbreak Among Construction Workers at a Solar Farm Construction Site](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135) (CDC MMWR); [Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider](https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767134) (CDC MMWR)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
+
+### Measles transmission and vaccination
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [Measles outbreak declared in Van Buren County; six cases confirmed, more suspected](https://www.wsjm.com/2026/12/23/measles-outbreak-declared-in-van-buren-county-six-cases-confirmed-more-suspected/) (News/Talk/Sports 94.9 WSJM, 2026-12-23T19:27+00:00)
+- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [Measles outbreak declared in Van Buren County; six cases confirmed, more suspected](https://www.wsjm.com/2026/12/23/measles-outbreak-declared-in-van-buren-county-six-cases-confirmed-more-suspected/) (News/Talk/Sports 94.9 WSJM); [CDC plans to regain measles elimination status for U.S.](https://news.google.com/rss/articles/CBMimAFBVV95cUxObUs1WXJ3dmpvdDdvV0tJby0xRi03cHFOeHdXU0xoaGdmT1VKcmt3TWZKUGxoeTIydHFuczVKQUd1VFc4WWVlZ3lYS1AyQnFBY0Zid3RrcHRGb2lOZ3ZYdEx4M1RTU0JGb3BsUmpOTWkxaHk4UGxBblpnR0Y4QjdwWlhaWWtMYVhNdDZNT0RQdGNkQ1U5QlVDaQ?oc=5) (CBS News)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 
 ## Last major outbreaks on file
@@ -337,12 +332,12 @@ Search window: 7 day(s) ending 2026-12-23
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
-### Middle East Respiratory Syndrome among Two Travelers Returning to France, November 2025.
+### AI and the Human Experience of Clinical Trials.
 - Source: PubMed Infectious Disease Search
-- Date: 2026-12-22T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/43226615/
+- Date: 2026-12-23T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43231127/
 - Category: Major epidemiology studies
-- Summary: Whole-genome sequences clustered with dromedary camel sequences from Saudi Arabia collected in 2023-2024. AbstractTwo persons with Middle East respiratory syndrome coronavirus (MERS-CoV) infections were identified in France in November 2025 after travel to Oman and the United Arab Emirates. No other MERS-CoV-infected persons were identified by RT-PCR or serologic testing among co-travelers or health care workers.
+- Summary: Participants accept inconvenience, uncertainty, and risk in exchange for rigorous knowledge generation and attentive care; investigators and data monitoring committees accept responsibility for data integrity and participant welfare. Used carelessly, these technologies may intensify surveillance, expand protocol complexity, and shift clerical work rather than reduce it. These uses require prospective validation, source traceability, model and prompt version control, performance monitoring across the heterogeneity of populations, transparent participant communication, and effective human oversight.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -422,7 +417,7 @@ Search window: 7 day(s) ending 2026-12-23
 - Date: 2026-12-17T18:00+00:00
 - URL: https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767135
 - Category: Occupational and environmental epidemiology
-- Summary: Karmarkar, MD 2 ; Amy Heinzerling, MD 2 ; Bethan Swift, PhD 1 ; Jennifer McNary, MPH 2 ; Elon Ullman, MS 2 ; Gail Sondermeyer Cooksey, MPH 2 ; Kathleen R. Weekly / December 17, 2026 / 75(49);727â731 Naomi López Caraballo, PhD 1 ; Ellora N. Seven confirmed and six probable coccidioidomycosis cases were identified among workers at a solar farm construction site in California during 2024–2025; five workers were hospitalized and one died.
+- Summary: This report describes seven confirmed and six probable coccidioidomycosis cases among construction workers at a California solar farm.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -432,7 +427,7 @@ Search window: 7 day(s) ending 2026-12-23
 - Date: 2026-12-17T18:00+00:00
 - URL: https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767134
 - Category: Occupational and environmental epidemiology
-- Summary: Weekly / December 17, 2026 / 75(49);721â726 Roisin McElroy, MD 1 ,2 ; Kavita Misra, PhD 2 ; Warangkana Sangchan, MD 3 ; Jane Greenko, MPH 3 ; Karen Southwick, MD 3 ; Ernest J. Clement, MS 3 ; Linda Styer, PhD 4 ; Renee Hallack 4 ; Christina Hwang, MPH 2 ; Kevin Madera 2 ; William G. During February 2023–April 2024, 26 cases of incident HCV infection were identified among patients at a single office-based surgery center in New York City.
+- Summary: This report describes cases of hepatitis C virus outbreak among patients at an office-based surgery center in New York City.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
@@ -441,52 +436,52 @@ Search window: 7 day(s) ending 2026-12-23
 ## Other notable readings
 - [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) | WHO Regional Office for Africa | 2026-12-15T10:46+00:00 | Outbreaks and emerging infections
   One district crossed the epidemic threshold in Chad during this period and 15 districts crossed the alert threshold in six (6) countries: DR Congo (10), Gambia (1), Niger (1), Senegal (1), Chad (1) and Togo (1). From week 45 to 48 (November) of 2026, 19 of the 26 countries of the enhanced meningitis surveillance network shared their meningitis epidemiological data. View on who.int Related Health Topics Meningitis
-- [Kenya ends Ebola outbreak after 42 days with no infections](https://news.az/news/kenya-ends-ebola-outbreak-after-42-days-with-no-infections) | Latest news from Azerbaijan | 2026-12-23T16:23+00:00 | Outbreaks and emerging infections
+- [Measles outbreak declared in Van Buren County; six cases confirmed, more suspected](https://www.wsjm.com/2026/12/23/measles-outbreak-declared-in-van-buren-county-six-cases-confirmed-more-suspected/) | News/Talk/Sports 94.9 WSJM | 2026-12-23T19:27+00:00 | Policy, surveillance, and public health infrastructure
+  Measles outbreak declared in Van Buren County; six cases confirmed, more suspected News/Talk/Sports 94.9 WSJM
+- [Kenya declared Ebola-free after 42 days with no new infections](https://www.courthousenews.com/kenya-declared-ebola-free-after-42-days-with-no-new-infections/) | Courthouse News | 2026-12-23T18:34+00:00 | Outbreaks and emerging infections
+  Authorities also traced 135 contacts and quarantined those at risk. The outbreak has been concentrated in Congo, where more than 13,000 people have been infected since May and about half have died, according to Congolese government data. 11, starting a 42-day countdown â twice the virusâs maximum incubation period.
+- [Trial supports use of antibiotics to prevent cholera in children](https://www.cidrap.umn.edu/cholera/trial-supports-use-antibiotics-prevent-cholera-children) | CIDRAP | 2026-12-23T16:35+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Different type of mpox on the rise in US, warns CDC](https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc) | The Guardian | 2026-12-23T15:51+00:00 | Outbreaks and emerging infections
+- [Kenya ends Ebola outbreak after 42 days with no infections](https://news.google.com/rss/articles/CBMihgFBVV95cUxQaDRMQXp3M2NIWDJIWmxad0kzSkxEQnlpSGNkUUVmc041eVVXNDR5a3JPR2MyVy1seVJRcFZGUllVcVdVaElhaUxSSzBQSE9ieFExQTNNNjB0TXc4UFE5QzFGOXFGNjdsbTE4Q0NRVHp2NGxPcTh1dmI2LWxDN015cmM5ZkZNdw?oc=5) | Latest news from Azerbaijan | 2026-12-23T16:23+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO hails Kenya’s declaring end of Ebola outbreak after 42 days](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjVBbWNpN1h1VHRwN0pFR0ZndmpPMkpSODZtRS1XbzRLdnU5eTU2T1VjdzI1cFdjSDdrbklBMWo3UmNFWHNzQzY4VW1RcEVNQnR1YlNqaXFQQkdFWkVadlpCQlZ3MVp2RGZyX0N6Z19uSm4tbXYxWUlqY3lQdzcyTWo5MVE1aDktU0YyQk1vVQ?oc=5) | Peoples Gazette Nigeria | 2026-12-23T16:12+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Different type of mpox on the rise in US, warns CDC](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTm1jUVk5WnBiaFBhcHR1dVg4bkFJV2txNVFEbzBzLXNta0dzTGw2U3ZmaFBmRUhKeHcxUmVyMHJzeWtFYU1SVUZhdndiN2lGOU5nX0pBUUt1Wjh4THMweFExcW92STdzWG9QSVoyb2pBdlUxV2FrT0ZQSWNiS1h2OFk1NA?oc=5) | The Guardian | 2026-12-23T15:51+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [CDC plans to regain measles elimination status for U.S.](https://news.google.com/rss/articles/CBMimAFBVV95cUxObUs1WXJ3dmpvdDdvV0tJby0xRi03cHFOeHdXU0xoaGdmT1VKcmt3TWZKUGxoeTIydHFuczVKQUd1VFc4WWVlZ3lYS1AyQnFBY0Zid3RrcHRGb2lOZ3ZYdEx4M1RTU0JGb3BsUmpOTWkxaHk4UGxBblpnR0Y4QjdwWlhaWWtMYVhNdDZNT0RQdGNkQ1U5QlVDaQ?oc=5) | CBS News | 2026-12-23T15:36+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbjhrSXk5N050MzMwOFlsa053OUpaOGNtYnEtLXBjRDJ0eG1aZ01EeG9kYWFaMVBpVGpxYUxORkV6SDNkM1B2UFZBcGNWaEFvNG83NUdqYm92MlNRLS1zRlA2V0Z1eV9iNUlLQjlNSGRqbkY4ZmxobzdWbldNcXBudC1NczY0RkJDeHBlU0F4aThoZUZmUDc2SHBNT05DVGctT0FGREtLY29GZUYzY0HSAbMBQVVfeXFMTXFnUksta0FSUTNuYXVCVzRvS2V3S3VnbkdhY0N1dmhfX20yUlpZMmltVEYwcGZIanl2alVrLWpIQi1uUl9rbHllN2hHTUE0Q2h3OHR3Nkc0Tk5BRDB3Tnoza3V2bnlVUnJNVEhmTVRPbFhTOGtSMDFqaUhBMlNzaXU4eEtHZkhMNnh1UmtfN0VmS1RWT3dycmgwR1FxbmhCU3NWR2FyalhORnRDekUtUjU0TnM?oc=5) | ABC News - Breaking News, Latest News and Videos | 2026-12-23T15:13+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Kenya declares end to Ebola outbreak](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZGVzRmtYSmd2Z2U3d3gxa1E1ay15cGFMQWpkT3lEZ2l4aWJfd01LUDVsNFNLazdaSmltbHdSU0gwdHNsclVxZjhIWlpDSXZ0RzNQOTZzY0VhQlNUYVM40gFcQVVfeXFMTnM4MGo4TmduenNoalJXS0ZXdXduSm1Bd2NZNE1HQzlLWEZZdVFqNHUyV25XUU5yQmVZNWo0Z3ZDbW03RmI4TFV2Skk4LTBjQnJORWg2SXd6bEdkT0U?oc=5) | Modern Ghana | 2026-12-23T15:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ongoing fighting in eastern DR Congo threatens efforts to contain the Ebola outbreak](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVjlCeUNEeXhxN3ZWRkFNQTdJSDlmRl9uUENhZk40czJjWjhpRDlVUXhpMTNKOHdlS2tWY0NYeVZPZ0lEcENaalpKdFhoZmpGcTFCclBodkJhTHU3SWpOUmRVNlM0WENVNTNZMHdzeDVpcXNSbVBZTVRwWjc2LXNjdVlZRDQ3VmxtZEZGMXhn0gGOAUFVX3lxTE5mVHl4alN6enR1dFBnbS1id1hqWXMwOGpvYjBRZEFUVk9UMnd2Z3FkSl9VeEFrOC14dlZtN3lYLVM2M2VhWnJob0JCQ09telZYUnVBUklTaXl2SjFkN2xKSktJN0Qta29sX3NjZUJNQzNUNjJVdXdXUmtpS0IxdHBTQ3YxRVU4cG41TTNjeXc?oc=5) | DW.com | 2026-12-23T14:57+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Expert shares 'boogeyman' worst-case scenario in China’s camel virus outbreak](https://www.newsbreak.com/the-mirror-us-1900780/5087241356692-expert-shares-boogeyman-worst-case-scenario-in-china-s-camel-virus-outbreak) | NewsBreak: Local News & Alerts | 2026-12-23T13:56+00:00 | Policy, surveillance, and public health infrastructure
-  • RFK Jr.'s FDA approves trial to inject bleach into cancer patients • Atheist doctor who 'died' for 3 minutes says near-death experience proves afterlife The first case of COVID-19 was detected in Wuhan, central China, seven years ago, going on to kill over 7 million people across the globe. Ali Khan, dean of the College of Public Health at the University of Nebraska Medical Center says that the biggest concern when it comes to MERS is not another global pandemic like the COVID-19 outbreak.
-- [DR Congo: Fighting threatens efforts to contain Ebola](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOVNiUVZ6T3dkTWpUNVVURjZ0ekJZb180SlFnTGJJcG1oOHdrVk8yTmlodTdYcDlpYVZrN1JJc0xpeUF2U0luNU5aOUM4bkxTbEd2cG5FTWpMblREV09LRVA2cktWQURIYk1pS2o0VHpKNV9tYW9RTmlLQnRONjhGb2VUVm1JbTJadHBwT2JYWVgxMWV3VHNiNFVR0gGaAUFVX3lxTE03d1E2STNvNXpkeWZtZEZuRUZGQTlQLUdRNEJURzFsMHBlNmRmdW03d0ZGUmtLVmN6T3A0Y1pvX0hYR1VSa3pobG5LZ2pOaW05cFZ1SHBvVHk0WDh1LUxxTDgwSDJCTTh2ZUlVaWZjZnFZV3pMaHRVQnVZb1l2cFV2ZEhUVGNuaHF0b1dWd1dmdUdVNWlHUTk4d2c?oc=5) | DW.com | 2026-12-23T13:48+00:00 | Outbreaks and emerging infections
+- [Sudan advances nationwide polio outbreak response in 12 states](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFh6ZEJyRE03c2lxZ0N5c2JvSGtaaVpUM3h5WHVjc1ZCY0stM3MxWFViemw0bXBaT1Y2d09GdlV6elg4ekxTYW1FTllydGJkYlJPMWNVbGhZV0k0dW9jUU5LUjNqU3FUQ1FpdEYwNU9wcVF2SGVwNnIxazE0b21VcVl5aGVrMHhJbEdTN1h6dHFpTXZub1Z5QlROaFZIalhoajdTajZCa3Bpd28?oc=5) | World Health Organization (WHO) | 2026-12-23T14:57+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya calls for lifting of Ebola-related travel restrictions as outbreak ends](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU0hCMF9TX0RlTnVfNmZiWFZubmJCeExTNVc0TUZtUVV1aktQd0xWLVREOTRLTnRmT1ZhMTRMU2t2emJidkpxZ2lDNHdhWGt4dUxtdnc4cnVVYTI1bTJZcXhMSElEeG9ZcGtVeC13a0NCVjg3YzA2cWNiaVJzZG5sUzV3ZjVTeUxnSm9sSk9EN3V2QjJTM21qU3hIYjFQdHQ2ZUhVeUJUY2htd3lYOThQSjlmbGItd2pLQ1NrekMtd3hraFBtVkc2WEhXdk52T3YxRHlpQw?oc=5) | USA Today | 2026-12-23T13:44+00:00 | Outbreaks and emerging infections
+- [Kenya declared Ebola-free after 42 days without new cases](https://news.google.com/rss/articles/CBMihgFBVV95cUxNd2laaFlObU5nWDlpNHUyNFVWSDFPVXVfYnhROFBXLW1BaExEYTZpZ2xJNnNEUTBwR1M4S3NUck1MZVh5ZGpIa29JN3lncVpjS29iT0RhLVJYY2UxMUZpUEFKaE9SYTN0SUdqUWM0WmJubjVNcEFnaklwbF9SdE1FZFJJSVd2Z9IBiwFBVV95cUxQSEkwckZPMU9RZm9jTjdXX3pDTFdKbGNpeEU3WVpfWWxtUFdLU0VqLTc3LU1ZMHdKb3VkYkFfRTFsS0VBUnZlZFdIbTR2cjFETnluOXdyS0lYZ3lFSWNHUUJnVms2aVZHTFJKTDR2TGduTkdnTjJqQ2RDcl9GVXJKOFBsaUF2anRoMWs0?oc=5) | Eye Radio | 2026-12-23T14:29+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Sudan advances nationwide polio outbreak response in 12 states](https://news.google.com/rss/articles/CBMipgFBVV95cUxObWVEWWtlVVNuZ1pMU3VyeDJXQUFka0pGTmwxaVo3LUx1b0ZQbEo1ejlYaEVjbnFIbC1rY2laTjJYY3V4SkRUUTJNY1NYa2JSR2xxUHJ5MjJzWGRGVGZPa3haSjBtd2hkTG5weDhoMXFkODVNMTg0QzgxM2RrMVdMdnVqaEhCR19MQ0pFZG5PYkxUdUxSSXpOaWFDSVdjODJoNGNTS3lR?oc=5) | Unicef | 2026-12-23T12:24+00:00 | Outbreaks and emerging infections
+- [Kenya declares Ebola outbreak over as Congo's deadly epidemic continues](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1JsRmI4VzRMYTZxd1RYN3lFTjNsYUtfczdTMG1QNGJsLTBndzR1c2tfeWlPUG9NU0xMLWE3aDJ2T3FONmxQSnFiQzJUWkFYN0hPcktGbm5VQ0NNMW9QbUduWW1BNGNyLWtJRExYMFRkLWRYbHZ3SnM4WFdEaF9BaEdZenRWeFJjNmZjRkVSTFpLTE5oNG1sYlRJT21peWx5aGF2OEJn?oc=5) | USA Today | 2026-12-23T14:05+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya Declares End to Bundibugyo Ebola Outbreak after 42 Days Without New Cases](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlBaY0ZqMzgzOUNVUnB1VGpIZHhLVWxHa2NNMURBaTJ2S2dEWnZ5YUdqNUZSYjNqTDlBYzFiSFI3Wnp4aUt5MVd2ZlFOYk03THhFT2RWSWdESHRISVdQckNFOWNadkZtNFFLQjJiR3BoaHAzcGIyTm5zRG00b1d2RU1vY2hOVl9JcXVRcnNIQnRoV0oyQ0NqSC1JVS15dG9KdGNJVE1yVzFKTnNjRmVhc05UaDhtQQ?oc=5) | Health Business | 2026-12-23T12:03+00:00 | Outbreaks and emerging infections
+- [DR Congo Ebola outbreak fatality rate exceeds 50%](https://news.google.com/rss/articles/CBMifEFVX3lxTE5nbkdzQUhpb3JfMlZvUVNRZ1JLa0NrM2IzdGt6UDNjVzFXdUlvUVpWLS1aQW9hRG5fdGlDR2YyYVczU0Y2MUNQNGlCTHNKOVVyWjY2X25fMWtrM05za3pMS2Qtd1VfSk5BZkFYZXlsaVl3c2FQQXNlVjFMeVnSAYIBQVVfeXFMT3BWSFB6cElGdWxVeEdMUVF6QmhWS1d4enFBZzJlc0l6SHpvTWpIaFI0UXQ4X0FTSFY4VGJWcXcxbXNoY1NMVEMtNnZCYlp4WC1BLXhOSjRlcURhZDFtbXFDUTBRZlVpbUZFT1NNRW8tYmYwR3c5OTdZNlVaT2ZTdWp6QQ?oc=5) | RT International | 2026-12-23T13:59+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya: WHO Congratulates Kenya On Ending Ebola, but Upholds Need for Vigilance](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtQzJ0TEQ1U3ZxcDFIdHlNRlVGVVlPNUk4bElqeHhNZnk2bG9ER1lzLU02NE1XYkpVLXRaTmxSZDlLMlE2U3J6djZuS25sbGhyNks3Uno0YnlLODA?oc=5) | allAfrica.com | 2026-12-23T11:58+00:00 | Outbreaks and emerging infections
+- [Expert shares 'boogeyman' worst-case scenario in China’s camel virus outbreak](https://www.aol.com/articles/expert-shares-boogeyman-worst-case-135628000.html) | AOL.com | 2026-12-23T13:56+00:00 | Policy, surveillance, and public health infrastructure
+  The first case of COVID-19 was detected in Wuhan, central China, seven years ago, going on to kill over 7 million people across the globe. Ali Khan, dean of the College of Public Health at the University of Nebraska Medical Center says that the biggest concern when it comes to MERS is not another global pandemic like the COVID-19 outbreak. Three cases of Middle East respiratory syndrome (MERS) were discovered in Urumqi, Xinjiang, western China last month.
+- [UNICEF Democratic Republic of the Congo Humanitarian Situation Report No. 6 – Ebola Outbreak (Bundibugyo Virus), 30 November 2026](https://news.google.com/rss/articles/CBMigAJBVV95cUxOeGtRZGhLNGxQcXJCS3NnUmx2LWJYOVh2YVJoWDdENEFpV2FyYTRKV0R0ZzV2Y191SWFkWTFoVVcyeFUtMVlGYVNHcFVDaG9hdU1BcFE0Qkk1bUFqNnhzSW1HREVYV2UxTk8wOEdGT0k3U21NTlgyVGdYMXdNTnBubmVBSkxQRGV6UlhVVFVEdjQ3aU1RZmgyelcwR1NIUHdDZGotMmZGV0szUEUyVkVPV3hSWWtLbkJIdTJFbDdYcGJISUFHNU9Fd0tlQkRtdlVuNUttbS1UOU1nR1d3NWpnQWtlVXc1aWJ3SnVuNUNOMlpRd3JEQXFPWWNZUzNXNXY0?oc=5) | ReliefWeb | 2026-12-23T13:51+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya formally declared free of Ebola as outbreak rages on in Congo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZngybDNUNHZ0RFFkZGxpR0VsWGVRVjRsbnNVOGNzWHlidDhOMkhFN21wajVjTWs4RVpYWElPRVBKQkF4RVliQmphZUxseUFuc2tlbG1oRkhXbWhhZWpaUEd6VlU1LVFWRnZCRkhxS0pEbl9aN2tpWHkyWDMwOW92d2NMc05rNGVBRzZKUXhPaWxIWmg5Y3c?oc=5) | Yahoo | 2026-12-23T11:48+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [As measles roars back in richer nations, Romania points to a grim future](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5) | Reuters | 2026-12-23T11:37+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola outbreak ends in Kenya after 42 days without new cases, WHO confirms](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWliVHp4aXlobklRMlBoaDlyWWRxUFJpaXFDRHJVeG85NDBHUDZuT2t3em9CYlNhaVFzWGNXVlAza19KMzJoTzNxZzZFbkJXeU5VN0tRM29TTVBXWWVheE9OYkk4dEZhdE1fUV9VaGQ1b1JrRDduVURPZm0wUFBMd0dIRjVvLXJFZWo5M1F0YnRnYl94RF9nZ1dUZmpHWXhYLVJDaE83cGVTNVk?oc=5) | Connected to India | 2026-12-23T11:34+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Kenya declares itself free of Ebola after 42 days with no new cases](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RFBKbl9TUmNEUGdvcGtIRndWVVhRczF1YXFRSklVN3JOTTVHQi0zQ2U3N1hxUTVwb25lb0FaZmZhVFZFMHlQRnl4RE9faGVFVFVrNEJ5RzE1bjA?oc=5) | BBC | 2026-12-23T11:09+00:00 | Policy, surveillance, and public health infrastructure
-  Limited detail was available from feed metadata alone.
-- [WHO hails Kenya’s declaring end of Ebola outbreak after 42 days](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjVBbWNpN1h1VHRwN0pFR0ZndmpPMkpSODZtRS1XbzRLdnU5eTU2T1VjdzI1cFdjSDdrbklBMWo3UmNFWHNzQzY4VW1RcEVNQnR1YlNqaXFQQkdFWkVadlpCQlZ3MVp2RGZyX0N6Z19uSm4tbXYxWUlqY3lQdzcyTWo5MVE1aDktU0YyQk1vVQ?oc=5) | Peoples Gazette Nigeria | 2026-12-23T10:57+00:00 | Outbreaks and emerging infections
+- [Kenya declared Ebola-free after an outbreak that killed 2, sickened 7](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHI4MTBFWUlJYlZLTGZqR3l5cWdlb1pubDFKd0JtZWo5QVdvbDlRVXFEZmV6WTg2Z2NLamRIQjRlUmhQYktLYW5xX1d6M05RUlhOVE9mYnV1RndncmN3a0tsTkduUndsU0hiblBBZVJrQTJsMmhHaFE5ejFmOGxSUjY5MFA2WWt4bWJYaTd0X1lIeHRzaVHSAZsBQVVfeXFMTWZlXzU3UWpJRWt3NDFwU2g3MDByNkZnNF90VHI2R2hoWUIta0dudm04VUtwN2xIOWR3WDF0d1cybFpXc29xS0cwMVd0b3RWOWl6WnBXa3JLeW9hYm8tUWJNTlNuUlB2OXY1NVVOY0lJbnZoeEpkdy13d19IRWJ2czAyanRJZWloRUY4NmFsT0poSE1DM2lXX3lQQTA?oc=5) | upi | 2026-12-23T13:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) | ReliefWeb | 2026-12-22T07:07+00:00 | Policy, surveillance, and public health infrastructure
   4 for the Syria polio outbreak response, the number of confirmed cases of circulating variant poliovirus type 1 (cVDPV1) has increased from three to four, all in Deir ez-Zor Governorate. Planning is underway for an additional campaign to reach more than 3.5 million children under five years in 14 governorates across the country to strengthen their immunity. The assigned date of paralysis onset was 21 October 2026 (before the current reporting period).
 - [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) | The Guardian | 2026-12-18T13:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Nipah virus cases rising in India: Does your health insurance cover treatment costs? How to file a claim](https://www.bhaskarenglish.in/business/news/nipah-virus-india-health-insurance-claim-treatment-costs-140013199.html) | Bhaskar English | 2026-12-17T23:30+00:00 | Outbreaks and emerging infections
-  How to file a claim Bhaskar English
 
 ## Papers worth saving
-- [Middle East Respiratory Syndrome among Two Travelers Returning to France, November 2025.](https://pubmed.ncbi.nlm.nih.gov/43226615/)
+- [AI and the Human Experience of Clinical Trials.](https://pubmed.ncbi.nlm.nih.gov/43231127/)
   Source: PubMed Infectious Disease Search
-  DOI: 10.1056/EVIDpha2600178
-  Journal/preprint server: NEJM evidence
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43226615/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43226615/
+  DOI: 10.1056/AIra2601054
+  Journal/preprint server: NEJM AI
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43231127/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43231127/
 - ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/)
   Source: PubMed Historical Pathogen Case Studies
   DOI: 10.1136/medhum-2026-014152
