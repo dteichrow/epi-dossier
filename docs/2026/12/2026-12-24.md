@@ -1,88 +1,88 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-24
-Generated at: 2026-12-24T00:48
+Generated at: 2026-12-24T08:26
 Search window: 7 day(s) ending 2026-12-24
 
 ## Executive scan
+- [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC; 2026-12-21T13:42+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- [Guideline Adaptation of Self-Management Support Recommendations for Adults With Tuberculosis-Human Immunodeficiency Virus in Ghana.](https://pubmed.ncbi.nlm.nih.gov/43229891/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
 - [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
 - [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies; 2026-12-21T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (72), Policy, surveillance, and public health infrastructure (7), Historical epidemiology / ancient disease / paleopathology (3)
-- Source health: 6 source(s) failed during collection: CIDRAP, medRxiv Infectious Disease, bioRxiv Infectious Disease, bioRxiv Ancient Pathogen and Archaeogenetics, California Department of Public Health News, plus 1 more.
+- Category mix: Outbreaks and emerging infections (77), Policy, surveillance, and public health infrastructure (8), Historical epidemiology / ancient disease / paleopathology (3)
+- Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Tuberculosis and antimicrobial resistance
-- Lead item: ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies)
-- Newly tracked story cluster: 4 item(s) across 2 source(s).
-- Monitoring: 'It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.
-- PubMed Infectious Disease Search now explicitly uses investigation or monitoring language.
+- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa)
+- Newly tracked story cluster: 5 item(s) across 3 source(s).
+- Monitoring: Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.
 - PubMed Historical Pathogen Case Studies now includes deaths or fatal cases in the story frame.
+- PubMed Infectious Disease Search now foregrounds vaccination or vaccine policy in the story.
 
 ### Ebola virus disease
 - Lead item: [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC)
-- Newly tracked story cluster: 65 item(s) across 49 source(s).
+- Newly tracked story cluster: 71 item(s) across 53 source(s).
 - Monitoring: Kenya Ends Ebola Outbreak as Africa CDC Commends Response
 - DNE Africa now includes deaths or fatal cases in the story frame.
 
 ### Dengue and arboviruses
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian)
-- Newly tracked story cluster: 5 item(s) across 5 source(s).
+- Newly tracked story cluster: 4 item(s) across 4 source(s).
 - Monitoring: ‘Worst dengue season in history’: El Niño fuels health emergency in Peru
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 65 item(s) across 49 source(s); 1 official/primary-source item(s).
+- Topic size: 71 item(s) across 53 source(s); 1 official/primary-source item(s).
 - Lead item: [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC, 2026-12-23T04:56+00:00)
-- Detailed note: Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending the country’s efforts to interrupt transmission, contain the outbreak to nine confirmed cases and prevent its wider spread.
-- Evidence notes: [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Kenya Declared Ebola-Free After 42 Days Without a New Case](https://allafrica.com/stories/202612240010.html) (allAfrica.com); [Ebola survivors relive Kenya's first outbreak](https://nation.africa/kenya/health/ebola-survivors-relive-kenya-first-outbreak--11259412) (Daily Nation); [Kenya Ebola outbreak declared over after nine cases, two deaths](https://africa.dailynewsegypt.com/kenya-ebola-outbreak-over/) (DNE Africa); [Kenya declares end of Ebola outbreak after 42 days without a new infection](https://globalnews.ca/video/12204368/kenya-declares-end-of-ebola-outbreak-after-42-days-without-a-new-infection/) (Global News)
+- Detailed note: Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its Bundibugyo Ebola virus disease (BVD) outbreak to an end, with the Africa Centres for Disease Control and Prevention (Africa CDC) commending the country’s efforts to interrupt transmission, contain the outbreak to nine confirmed cases and prevent its wider spread. “Kenya celebrates the successful containment of the Ebola outbreak after 42 days of...
+- Evidence notes: [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Kenya formally declared free of Ebola as outbreak rages on in Congo](https://www.qatar-tribune.com/article/271152/world/kenya-formally-declared-free-of-ebola-as-outbreak-rages-on-in-congo) (Qatar Tribune); [Ebola outbreak ends in African country after 42 days, but danger remains nearby](https://www.lehighvalleylive.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) (LehighValleyLive.com); [WHO chief congratulates Kenya on swift containment of Ebola outbreak](https://www.kbc.co.ke/who-chief-congratulates-kenya-on-swift-containment-of-ebola-outbreak/) (KBC Digital); [Kenya Declared Ebola-Free After 42 Days Without a New Case](https://allafrica.com/stories/202612240010.html) (allAfrica.com)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Miscellaneous signals
-- Topic size: 5 item(s) across 5 source(s); 3 official/primary-source item(s).
+- Topic size: 6 item(s) across 6 source(s); 3 official/primary-source item(s).
 - Lead item: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC, 2026-12-21T13:42+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
 - Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Nipah virus infection - India](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634) (World Health Organization (WHO)); [Deadly camel virus outbreak sparks health concerns in China](https://hirunews.lk/en/509040/deadly-camel-virus-outbreak-sparks-health-concerns-in-china) (Hiru News)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
+### Tuberculosis and antimicrobial resistance
+- Topic size: 5 item(s) across 3 source(s); 5 official/primary-source item(s).
+- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa, 2026-12-24T09:11+00:00)
+- Detailed note: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman...
+- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies); [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies); [Infective Endocarditis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.](https://pubmed.ncbi.nlm.nih.gov/43236534/) (PubMed Infectious Disease Search)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: These notes are limited to source text collected in this run.
+
 ### Dengue and arboviruses
-- Topic size: 5 item(s) across 5 source(s); 0 official/primary-source item(s).
+- Topic size: 4 item(s) across 4 source(s); 0 official/primary-source item(s).
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian, 2026-12-18T13:00+00:00)
-- Detailed note: launch Bus to Air Don Mueang-Laos service… 25-Year-Old Dies After Sedan Crashes Into 10-Wheeler Politics US sanctions Cambodian and Lao firms linked to Southeast Asian scam… China agrees to review Thai proposals on polluting mines in Myanmar’s… Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more… Thai Cabinet approves 450-baht tourist entry fee with insurance and multiple… Suphajee...
-- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Thailand dengue cases exceed 41,500; 10 provinces report highest rates](https://www.khaosodenglish.com/news/2026/12/19/thailand-dengue-cases-exceed-41500-10-provinces-report-highest-rates/) (Khaosod English); [Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 21.12.2026 midnight)](https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-21122026-midnight) (ReliefWeb); [Vietnam: Ho Chi Minh City reports year-end dengue surge](https://outbreaknewstoday.substack.com/p/vietnam-ho-chi-minh-city-reports-216) (Outbreak News Today)
+- Detailed note: Cluster remains active across 4 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters); [Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 21.12.2026 midnight)](https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-21122026-midnight) (ReliefWeb); [Vietnam: Ho Chi Minh City reports year-end dengue surge](https://outbreaknewstoday.substack.com/p/vietnam-ho-chi-minh-city-reports-216) (Outbreak News Today)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Tuberculosis and antimicrobial resistance
-- Topic size: 4 item(s) across 2 source(s); 4 official/primary-source item(s).
-- Lead item: ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies, 2026-12-22T00:00)
-- Detailed note: Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman after she died of tuberculosis, in order to showcase the universal power structures upholding the relationship between physicians and patients, as well as their rootedness in patriarchal matrices. A diagnosis of chronic-phase brucellosis was...
-- Evidence notes: ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies); [Guideline Adaptation of Self-Management Support Recommendations for Adults With Tuberculosis-Human Immunodeficiency Virus in Ghana.](https://pubmed.ncbi.nlm.nih.gov/43229891/) (PubMed Infectious Disease Search); [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies)
-- Why this topic matters now: It may influence public-health messaging, travel guidance, or risk framing. It may shape how new evidence is framed before broader consensus forms.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
-
-### Historical epidemiology and ancient pathogens
+### Middle East respiratory syndrome (MERS)
 - Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
-- Lead item: [Inside the ambulance response that helped contain Ebola in Kenya](https://www.kbc.co.ke/inside-the-ambulance-response-that-helped-contain-ebola-in-kenya/) (KBC Digital, 2026-12-24T06:39+00:00)
-- Detailed note: Cluster remains active across 1 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [Inside the ambulance response that helped contain Ebola in Kenya](https://www.kbc.co.ke/inside-the-ambulance-response-that-helped-contain-ebola-in-kenya/) (KBC Digital)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It also has value for historical epidemiology and blog-idea generation.
+- Lead item: [WHO Monitors MERS Outbreak in China After Three Cases and One Death](https://mx.ibtimes.com/mers-outbreak-china-urumqi-8805) (International Business Times, 2026-12-24T14:40+00:00)
+- Detailed note: The World Health Organization (WHO) is monitoring an outbreak of Middle East respiratory syndrome (MERS-CoV) detected in the Chinese city of Urumqi, where three infections and one death have been confirmed. The patient who died was a woman over 70 who had been admitted to hospital in November.
+- Evidence notes: [WHO Monitors MERS Outbreak in China After Three Cases and One Death](https://mx.ibtimes.com/mers-outbreak-china-urumqi-8805) (International Business Times)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 ### Polio and wastewater surveillance
 - Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
-- Lead item: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb, 2026-12-22T07:07+00:00)
-- Detailed note: 4 for the Syria polio outbreak response, the number of confirmed cases of circulating variant poliovirus type 1 (cVDPV1) has increased from three to four, all in Deir ez-Zor Governorate. Planning is underway for an additional campaign to reach more than 3.5 million children under five years in 14 governorates across the country to strengthen their immunity.
-- Evidence notes: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Lead item: [Sudan launches polio vaccination in 12 states](https://ua.news/en/dovkolo-svitu/sudan-rozpochav-vaktsinatsiiu-vid-poliomiielitu-u-12-shtatakh-un-news) (UA.NEWS, 2026-12-24T11:57+00:00)
+- Detailed note: Health workers are administering the novel oral polio vaccine type 2, nOPV2, from Monday through Thursday. The campaign is being conducted with the support of the World Health Organization, the United Nations Children's Fund and partners.
+- Evidence notes: [Sudan launches polio vaccination in 12 states](https://ua.news/en/dovkolo-svitu/sudan-rozpochav-vaktsinatsiiu-vid-poliomiielitu-u-12-shtatakh-un-news) (UA.NEWS)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 
@@ -323,6 +323,16 @@ Search window: 7 day(s) ending 2026-12-24
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
+### Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.
+- Source: WHO Regional Office for Africa
+- Date: 2026-12-24T09:11+00:00
+- URL: https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja
+- Category: Outbreaks and emerging infections
+- Summary: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). The WHO Representative extends his sincere appreciation to all colleagues across WHO Nigeria who contributed to the conference. Its delivery drew on a wide range of technical, operational, coordination, communications, and administrative efforts, including considerable work behind the scenes.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### Kenya Ends Ebola Outbreak as Africa CDC Commends Response
 - Source: Africa CDC
 - Date: 2026-12-23T04:56+00:00
@@ -373,16 +383,6 @@ Search window: 7 day(s) ending 2026-12-24
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Guideline Adaptation of Self-Management Support Recommendations for Adults With Tuberculosis-Human Immunodeficiency Virus in Ghana.
-- Source: PubMed Infectious Disease Search
-- Date: 2026-12-21T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/43229891/
-- Category: Major epidemiology studies
-- Summary: The guideline includes implementation considerations, monitoring and evaluation measures and research priorities to facilitate its implementation. The panel conditionally recommended that professional nurses in primary care settings (including TB-HIV clinics) consider providing self-management support to adults with TB-HIV to empower them. Furthermore, professional nurses may provide self-management support interventions involving counselling and skills training to empower patients.
-- Why it matters: Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 ### Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.
 - Source: PubMed Infectious Disease Search
 - Date: 2026-12-21T00:00
@@ -413,29 +413,39 @@ Search window: 7 day(s) ending 2026-12-24
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Inside the ambulance response that helped contain Ebola in Kenya
-- Source: KBC Digital
-- Date: 2026-12-24T06:39+00:00
-- URL: https://www.kbc.co.ke/inside-the-ambulance-response-that-helped-contain-ebola-in-kenya/
+### Kenya formally declared free of Ebola as outbreak rages on in Congo
+- Source: Qatar Tribune
+- Date: 2026-12-24T15:27+00:00
+- URL: https://www.qatar-tribune.com/article/271152/world/kenya-formally-declared-free-of-ebola-as-outbreak-rages-on-in-congo
 - Category: Outbreaks and emerging infections
-- Summary: Limited detail was available from feed metadata alone.
+- Summary: “Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,” the ministry wrote on X. A total of nine Ebola cases had been detected in Kenya after a Kenyan man returned from Congo in early October while ill. Health Minister Aden Duale later announced the end of the current outbreak, which had been traced back to the ongoing outbreak in the Democratic Republic of Congo.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
-- Caveats / uncertainty: Usable source detail was limited after cleanup.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
 
 ## Other notable readings
+- [WHO Monitors MERS Outbreak in China After Three Cases and One Death](https://mx.ibtimes.com/mers-outbreak-china-urumqi-8805) | International Business Times | 2026-12-24T14:40+00:00 | Policy, surveillance, and public health infrastructure
+  The World Health Organization (WHO) is monitoring an outbreak of Middle East respiratory syndrome (MERS-CoV) detected in the Chinese city of Urumqi, where three infections and one death have been confirmed. The patient who died was a woman over 70 who had been admitted to hospital in November. They are the first cases recorded in China since 2015 that have not been linked to a known international trip.
+- [Sudan launches polio vaccination in 12 states](https://ua.news/en/dovkolo-svitu/sudan-rozpochav-vaktsinatsiiu-vid-poliomiielitu-u-12-shtatakh-un-news) | UA.NEWS | 2026-12-24T11:57+00:00 | Outbreaks and emerging infections
+  Health workers are administering the novel oral polio vaccine type 2, nOPV2, from Monday through Thursday. The campaign is being conducted with the support of the World Health Organization, the United Nations Children's Fund and partners. Limited detail was available from feed metadata alone.
+- [Ebola outbreak ends in African country after 42 days, but danger remains nearby](https://www.lehighvalleylive.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) | LehighValleyLive.com | 2026-12-24T10:00+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [WHO chief congratulates Kenya on swift containment of Ebola outbreak](https://www.kbc.co.ke/who-chief-congratulates-kenya-on-swift-containment-of-ebola-outbreak/) | KBC Digital | 2026-12-24T07:25+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Kenya Declared Ebola-Free After 42 Days Without a New Case](https://allafrica.com/stories/202612240010.html) | allAfrica.com | 2026-12-24T04:49+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Kenya declares end of Ebola Bundibugyo outbreak after 42 days](https://antigua.news/2026/12/23/kenya-declares-end-ebola-bundibugyo-outbreak) | Antigua News | 2026-12-24T03:42+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola survivors relive Kenya's first outbreak](https://nation.africa/kenya/health/ebola-survivors-relive-kenya-first-outbreak--11259412) | Daily Nation | 2026-12-24T03:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Kenya Ebola outbreak declared over after nine cases, two deaths](https://africa.dailynewsegypt.com/kenya-ebola-outbreak-over/) | DNE Africa | 2026-12-23T21:31+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya declares end of Ebola outbreak after 42 days without a new infection](https://globalnews.ca/video/12204368/kenya-declares-end-of-ebola-outbreak-after-42-days-without-a-new-infection/) | Global News | 2026-12-23T17:30+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Kenya officially Ebola-free after 42 days with no new case: Health Ministry](https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry) | Al Jazeera | 2026-12-23T15:56+00:00 | Outbreaks and emerging infections
+- [Kenya declares end of Ebola outbreak after 42-day countdown](https://www.thestandard.com.hk/world/article/352202/Kenya-declares-end-of-Ebola-outbreak-after-42-day-countdown) | The Standard (HK) | 2026-12-23T19:09+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Kenya Formally Declares End of Ebola Bundibugyo Outbreak](https://outbreaknewstoday.substack.com/p/kenya-formally-declares-end-of-ebola) | Outbreak News Today | 2026-12-23T15:50+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Kenya completes 42 days with no new Ebola cases - WHO | Regional Office for Africa](https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases) | WHO | 2026-12-23T15:44+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/ebola-outbreak-risks-becoming-deadliest-record-irc-warns/story?id\=133305446) | ABC News - Breaking News, Latest News and Videos | 2026-12-23T15:13+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -449,21 +459,11 @@ Search window: 7 day(s) ending 2026-12-24
   Limited detail was available from feed metadata alone.
 - [Kenya declared Ebola-free after an outbreak that killed 2, sickened 7](https://www.upi.com/Top_News/World-News/2026/12/23/Kenya-ebola-outbreak-over/2961798025768/) | upi | 2026-12-23T13:45+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya declares end of Ebola outbreak after 42 days without new case](https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case) | France 24 | 2026-12-23T13:44+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [Kenya calls for lifting of Ebola-related travel restrictions as outbreak ends](https://www.usatoday.com/videos/news/2026/12/23/kenya-calls-for-lifting-of-ebola-related-travel-restrictions-as-outbreak-ends/93359555007/) | USA Today | 2026-12-23T13:44+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya formally declared free of Ebola as outbreak rages on in Congo](https://www.yahoo.com/news/world/articles/kenya-formally-declared-free-ebola-114821376.html) | Yahoo | 2026-12-23T11:48+00:00 | Outbreaks and emerging infections
+- [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658) | ABC News - Breaking News, Latest News and Videos | 2026-12-23T13:29+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Kenya declares Ebola outbreak over after 42 days without new cases | Daily Sabah](https://www.dailysabah.com/world/africa/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases) | Daily Sabah | 2026-12-23T10:50+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Kenya Declares Ebola Outbreak Over After 42 Days: 77 outlets compared](https://newscord.org/article/kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases--Story_20261223_KenyadeclaresendofEbcefb65a1) | NewsCord | 2026-12-23T10:22+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Africa CDC, WHO renew pledge to end DRC Ebola Outbreak | Tap to know more | Inshorts](https://inshorts.com/en/news/africa-cdc--who-renew-pledge-to-end-drc-ebola-outbreak-1798018550968) | Inshorts | 2026-12-23T09:35+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Suspected Anthrax Outbreak Adds to Mounting Challenges in Congo’s Fight Against Ebola](https://www.bloomberg.com/news/articles/2026-12-23/anthrax-threat-emerges-in-eastern-congo-as-ebola-death-toll-nears-7-000) | Bloomberg.com | 2026-12-23T08:54+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Kenya: Ebola outbreak over, says Health Ministry](https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318) | DW.com | 2026-12-23T06:35+00:00 | Outbreaks and emerging infections
+- [Ebola outbreak ends in Kenya after 42 days without new cases, WHO confirms](https://www.connectedtoindia.com/ebola-outbreak-ends-in-kenya-after-42-days-without-new-cases-who-confirms/) | Connected to India | 2026-12-23T11:34+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -479,12 +479,6 @@ Search window: 7 day(s) ending 2026-12-24
   Journal/preprint server: Clinical infectious diseases : an official publication of the Infectious Diseases Society of America
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/40985861/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/40985861/
-- [Guideline Adaptation of Self-Management Support Recommendations for Adults With Tuberculosis-Human Immunodeficiency Virus in Ghana.](https://pubmed.ncbi.nlm.nih.gov/43229891/)
-  Source: PubMed Infectious Disease Search
-  DOI: 10.1002/gin2.70102
-  Journal/preprint server: Clinical and public health guidelines
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43229891/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43229891/
 - [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1002/snz2.70096
@@ -497,6 +491,12 @@ Search window: 7 day(s) ending 2026-12-24
   Journal/preprint server: The American journal of case reports
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43219065/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43219065/
+- [Infective Endocarditis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.](https://pubmed.ncbi.nlm.nih.gov/43236534/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1002/mco2.71251
+  Journal/preprint server: MedComm
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43236534/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43236534/
 
 ## Historical epi / weird epi corner
 - ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) | PubMed Historical Pathogen Case Studies
@@ -509,6 +509,7 @@ Search window: 7 day(s) ending 2026-12-24
   Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
+- Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
 - Occupational epidemiology angle: when workplace exposure reports become early-warning public-health signals.
 - Historical epi angle: how ancient-pathogen papers can sharpen modern outbreak interpretation.
 - Speculative: build a recurring segment on what official surveillance channels emphasized today versus what headlines emphasized.
