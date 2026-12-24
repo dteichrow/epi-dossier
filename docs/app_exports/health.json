@@ -2,33 +2,52 @@
   "degraded": true,
   "editor_summary": {
     "major_publisher_families_seen": [
+      "ABC News",
       "BBC",
-      "CBS News",
       "CIDRAP",
       "Guardian",
+      "PBS",
       "Reuters"
     ],
-    "metadata_only_count": 17,
+    "metadata_only_count": 71,
     "sources_cached": 0,
-    "sources_failed": 3,
-    "sources_live": 35,
-    "story_count_change": 5,
-    "wrapper_only_count": 6
+    "sources_failed": 6,
+    "sources_live": 84,
+    "story_count_change": 3,
+    "wrapper_only_count": 4
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 35,
+    "live": 84,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-23T17:53:17",
+  "generated_at": "2026-12-24T00:48:49",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
       "required": true,
       "source": "CIDRAP",
       "source_type": "rss"
+    },
+    {
+      "error": "500 Server Error: Internal Server Error for url: https://api.biorxiv.org/details/medrxiv/2026-12-16/2026-12-24",
+      "required": true,
+      "source": "medRxiv Infectious Disease",
+      "source_type": "medrxiv"
+    },
+    {
+      "error": "500 Server Error: Internal Server Error for url: https://api.biorxiv.org/details/biorxiv/2026-12-16/2026-12-24",
+      "required": true,
+      "source": "bioRxiv Infectious Disease",
+      "source_type": "biorxiv"
+    },
+    {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "required": true,
+      "source": "bioRxiv Ancient Pathogen and Archaeogenetics",
+      "source_type": "biorxiv"
     },
     {
       "error": "404 Client Error: Not Found for url: https://www.cdph.ca.gov/assets/comms/",
