@@ -1,7 +1,7 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2026-12-24
-Generated at: 2026-12-24T17:47
-Search window: 7 day(s) ending 2026-12-24
+Date: 2026-12-25
+Generated at: 2026-12-25T00:57
+Search window: 7 day(s) ending 2026-12-25
 
 ## Executive scan
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
@@ -12,23 +12,21 @@ Search window: 7 day(s) ending 2026-12-24
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC; 2026-12-21T13:42+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (68), Policy, surveillance, and public health infrastructure (10), Historical epidemiology / ancient disease / paleopathology (3)
+- Category mix: Outbreaks and emerging infections (62), Policy, surveillance, and public health infrastructure (11), Historical epidemiology / ancient disease / paleopathology (3)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 64 item(s) across 48 source(s).
+- Newly tracked story cluster: 60 item(s) across 43 source(s).
 - Monitoring: WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
-- ABC News - Breaking News, Latest News and Videos now foregrounds vaccination or vaccine policy in the story.
 
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 5 item(s) across 3 source(s).
+- Newly tracked story cluster: 4 item(s) across 2 source(s).
 - Monitoring: Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.
 - PubMed Historical Pathogen Case Studies now includes deaths or fatal cases in the story frame.
-- The Hindu now foregrounds vaccination or vaccine policy in the story.
 
 ### Dengue and arboviruses
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian)
@@ -39,18 +37,10 @@ Search window: 7 day(s) ending 2026-12-24
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 64 item(s) across 48 source(s); 2 official/primary-source item(s).
+- Topic size: 60 item(s) across 43 source(s); 2 official/primary-source item(s).
 - Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa, 2026-12-24T22:33+00:00)
 - Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its...
-- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Quick takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases](https://www.cidrap.umn.edu/ebola/quick-takes-fighting-dr-congo-complicates-ebola-containment-wisconsin-reports-rsv-death-50) (CIDRAP); [Kenya formally declared free of Ebola as outbreak rages on in Congo](https://www.qatar-tribune.com/article/271152/world/kenya-formally-declared-free-of-ebola-as-outbreak-rages-on-in-congo) (Qatar Tribune); [Ebola outbreak ends in African country after 42 days, but danger remains nearby](https://www.lehighvalleylive.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) (LehighValleyLive.com)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
-### Tuberculosis and antimicrobial resistance
-- Topic size: 5 item(s) across 3 source(s); 4 official/primary-source item(s).
-- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa, 2026-12-24T09:11+00:00)
-- Detailed note: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman...
-- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies); [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies); [Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more](https://www.thehindu.com/sci-tech/health/health-wrap-episode-64-discusses-nipah-outbreak-new-tb-vaccine-candidate-childrens-digital-safety-and-more/article71837669.ece) (The Hindu)
+- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Kenya Ends Ebola Outbreak After 42 Days, Keeps 90-Day Border Watch](https://www.garoweonline.com/en/health/infectious-diseases/kenya-ends-ebola-outbreak-after-42-days-keeps-90-day-border-watch) (Garowe Online); [The missed signs and narrow escapes of Kenya’s Ebola outbreak](https://nation.africa/kenya/health/the-missed-signs-and-narrow-escapes-of-kenya-ebola-outbreak--11260268) (Daily Nation); [Ebola cases in rebel-held Congo exceed official figures, documents show](https://www.straitstimes.com/world/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show) (The Straits Times)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -62,6 +52,14 @@ Search window: 7 day(s) ending 2026-12-24
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
+### Tuberculosis and antimicrobial resistance
+- Topic size: 4 item(s) across 2 source(s); 4 official/primary-source item(s).
+- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa, 2026-12-24T09:11+00:00)
+- Detailed note: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman...
+- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies); [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: These notes are limited to source text collected in this run.
+
 ### Dengue and arboviruses
 - Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
 - Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian, 2026-12-18T13:00+00:00)
@@ -70,20 +68,20 @@ Search window: 7 day(s) ending 2026-12-24
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Occupational and environmental epidemiology
-- Topic size: 2 item(s) across 2 source(s); 1 official/primary-source item(s).
-- Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC, 2026-12-21T13:50+00:00)
-- Detailed note: • Local authorities in areas held by Rwanda-backed rebels have recorded 44 Ebola cases and 24 deaths while national figures record only 11 cases and 7 deaths in those areas • Most cases were documented in late November and the higher figures were presented to aid agencies in early December, according to two health officials and an aid worker. Your 2026 recap is here: Explore ST Rewind now Congolese civilians...
-- Evidence notes: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC); [Ebola cases in rebel-held Congo exceed official figures, documents show](https://www.straitstimes.com/world/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show) (The Straits Times)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+### Avian influenza and H5N1
+- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
+- Lead item: [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) (NewsBricks, 2026-12-24T06:46+00:00)
+- Detailed note: With H5N1 outbreaks also reported in Tamil Nadu and Kerala, authorities have ordered culling operations, imposed restrictions & strengthened surveillance measures to prevent spread Bird flu has been confirmed after more than 600 chickens died at the government poultry farm in Jagdalpur, Bastar district of Chhattisgarh. Officials have declared a 1km radius around the affected farm as the infected zone, while the...
+- Evidence notes: [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) (NewsBricks)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 ### Middle East respiratory syndrome (MERS)
 - Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
-- Lead item: [WHO Monitors MERS Outbreak in China After Three Cases and One Death](https://mx.ibtimes.com/mers-outbreak-china-urumqi-8805) (International Business Times, 2026-12-24T14:40+00:00)
-- Detailed note: The World Health Organization (WHO) is monitoring an outbreak of Middle East respiratory syndrome (MERS-CoV) detected in the Chinese city of Urumqi, where three infections and one death have been confirmed. The patient who died was a woman over 70 who had been admitted to hospital in November.
-- Evidence notes: [WHO Monitors MERS Outbreak in China After Three Cases and One Death](https://mx.ibtimes.com/mers-outbreak-china-urumqi-8805) (International Business Times)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Lead item: [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) (NewsNation, 2026-12-23T11:07+00:00)
+- Detailed note: Cluster remains active across 1 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [China reports death from MERS; epidemiologist assesses outbreak](https://www.newsnationnow.com/health/china-death-mers-outbreak/) (NewsNation)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 
@@ -426,16 +424,16 @@ Search window: 7 day(s) ending 2026-12-24
 
 
 ## Other notable readings
-- [Quick takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases](https://www.cidrap.umn.edu/ebola/quick-takes-fighting-dr-congo-complicates-ebola-containment-wisconsin-reports-rsv-death-50) | CIDRAP | 2026-12-24T16:57+00:00 | Outbreaks and emerging infections
+- [Kenya Ends Ebola Outbreak After 42 Days, Keeps 90-Day Border Watch](https://www.garoweonline.com/en/health/infectious-diseases/kenya-ends-ebola-outbreak-after-42-days-keeps-90-day-border-watch) | Garowe Online | 2026-12-25T07:35+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [The missed signs and narrow escapes of Kenya’s Ebola outbreak](https://nation.africa/kenya/health/the-missed-signs-and-narrow-escapes-of-kenya-ebola-outbreak--11260268) | Daily Nation | 2026-12-25T03:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola cases in rebel-held Congo exceed official figures, documents show](https://www.straitstimes.com/world/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show) | The Straits Times | 2026-12-24T16:08+00:00 | Outbreaks and emerging infections
-  • Local authorities in areas held by Rwanda-backed rebels have recorded 44 Ebola cases and 24 deaths while national figures record only 11 cases and 7 deaths in those areas • Most cases were documented in late November and the higher figures were presented to aid agencies in early December, according to two health officials and an aid worker. Your 2026 recap is here: Explore ST Rewind now Congolese civilians attend a meeting by Director-General of the World Health Organisation (WHO) Tedros Adhanom Ghebreyesus during his interaction with residents affected by both armed violence and the Ebola, as agencies intensify efforts to contain a new Ebola outbreak caused by the Bundibugyo virus strain, in Mabalako within Beni Territory, North Kivu Province, eastern Democratic Republic of the Congo December 20, 2026. REUTERS/Gradel Muyisa Mumbere DAKAR, Dec 24 - Health authorities in rebel-held eastern Democratic Republic of Congo have recorded four times as many Ebola cases as the numbers published by the national government, according to documents reviewed by Reuters.
+  Limited detail was available from feed metadata alone.
 - [Kenya formally declared free of Ebola as outbreak rages on in Congo](https://www.qatar-tribune.com/article/271152/world/kenya-formally-declared-free-of-ebola-as-outbreak-rages-on-in-congo) | Qatar Tribune | 2026-12-24T15:27+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [WHO Monitors MERS Outbreak in China After Three Cases and One Death](https://mx.ibtimes.com/mers-outbreak-china-urumqi-8805) | International Business Times | 2026-12-24T14:40+00:00 | Policy, surveillance, and public health infrastructure
-  The World Health Organization (WHO) is monitoring an outbreak of Middle East respiratory syndrome (MERS-CoV) detected in the Chinese city of Urumqi, where three infections and one death have been confirmed. The patient who died was a woman over 70 who had been admitted to hospital in November. They are the first cases recorded in China since 2015 that have not been linked to a known international trip.
-- [Ebola outbreak ends in African country after 42 days, but danger remains nearby](https://www.lehighvalleylive.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) | LehighValleyLive.com | 2026-12-24T10:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
+  “Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,” the ministry wrote on X. A total of nine Ebola cases had been detected in Kenya after a Kenyan man returned from Congo in early October while ill. Health Minister Aden Duale later announced the end of the current outbreak, which had been traced back to the ongoing outbreak in the Democratic Republic of Congo.
+- [African country declares Ebola outbreak over after 42 days. But the danger isn’t gone](https://www.cleveland.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) | Cleveland.com | 2026-12-24T10:00+00:00 | Outbreaks and emerging infections
+  But the danger isn’t gone Cleveland.com
 - [American doctor tests positive for Ebola in Democratic Republic of Congo outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/drc-ebola-outbreak-affecting-small-number-americans-cdc/story?id\=133061121) | ABC News - Breaking News, Latest News and Videos | 2026-12-24T09:48+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/wireStory/chief-violence-prolong-congos-ebola-outbreak-vaccines-treatments-139084889) | ABC News - Breaking News, Latest News and Videos | 2026-12-24T08:34+00:00 | Policy, surveillance, and public health infrastructure
@@ -444,6 +442,8 @@ Search window: 7 day(s) ending 2026-12-24
   Limited detail was available from feed metadata alone.
 - [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) | NewsBricks | 2026-12-24T06:46+00:00 | Outbreaks and emerging infections
   With H5N1 outbreaks also reported in Tamil Nadu and Kerala, authorities have ordered culling operations, imposed restrictions & strengthened surveillance measures to prevent spread Bird flu has been confirmed after more than 600 chickens died at the government poultry farm in Jagdalpur, Bastar district of Chhattisgarh. Officials have declared a 1km radius around the affected farm as the infected zone, while the area extending up to 10 kilometres has been classified as a surveillance zone. Authorities in Jagdalpur have confirmed an H5N1 bird flu outbreak at a government poultry farm, ordering an immediate cull of birds and closing poultry shops for 21 days in the affected zone.
+- [Kenya: Ebola outbreak over, says Health Ministry](https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318) | DW.com | 2026-12-24T03:26+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Ebola survivors relive Kenya's first outbreak](https://nation.africa/kenya/health/ebola-survivors-relive-kenya-first-outbreak--11259412) | Daily Nation | 2026-12-24T03:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Kenya Ebola outbreak declared over after nine cases, two deaths](https://africa.dailynewsegypt.com/kenya-ebola-outbreak-over/) | DNE Africa | 2026-12-23T21:31+00:00 | Outbreaks and emerging infections
@@ -463,8 +463,6 @@ Search window: 7 day(s) ending 2026-12-24
 - [Kenya declares Ebola outbreak over as Congo's deadly epidemic continues](https://www.usatoday.com/story/news/health/2026/12/23/kenya-declares-end-to-ebola-outbreak/93358965007/) | USA Today | 2026-12-23T14:05+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [DR Congo Ebola outbreak fatality rate exceeds 50%](https://rt-english.com/africa/650499-ebola-kills-over-half-patients-drc/) | RT International | 2026-12-23T13:59+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [UNICEF Democratic Republic of the Congo Humanitarian Situation Report No. 6 – Ebola Outbreak (Bundibugyo Virus), 30 November 2026](https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026) | ReliefWeb | 2026-12-23T13:51+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
@@ -500,8 +498,6 @@ Search window: 7 day(s) ending 2026-12-24
   The intersection of HIV, viral hepatitis, sexually transmitted infections, tuberculosis, and substance use disorder, also known as the HIV syndemic, reflects historical and structural inequities that exist within the United States. Structural inequities contribute to the human immunodeficiency virus (HIV) syndemic that disproportionately impacts people of color and challenges the healthcare system. Health professions education should incorporate HIV syndemic care education to improve patient care and attract more clinicians to the field of HIV and infectious diseases.
 - [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) | PubMed Historical Pathogen Case Studies
   A diagnosis of chronic-phase brucellosis was established based on occupational exposure to infected cattle (Brucella abortus), a historical reactive Rose Bengal test (1: 160), compatible clinical features, and systematic exclusion of alternative etiologies (vasculitis, tuberculosis, fungal infections, and endocarditis). Sustained remission was eventually achieved with an individualized 6-month empiric rescue regimen comprising 3 antimicrobial agents (doxycycline, rifampin, and ciprofloxacin). CASE REPORT A 72-year-old male land surveyor with a decade-long history of recurrent fever, orchiepididymitis, and pulmonary granuloma developed acute fever, sweats, rash, and nasal crusting during hospitalization for myocardial infarction.
-- [DR Congo Ebola cases top 13,000 as insecurity plagues affected areas](https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3R1ZGlZR21vZmxtTmlrM2x1YlVxMEg1UklBZjdPZDlxNUJwRXJocDZvQ1haSld6Nm9iYU9HeGNfbVh6Tm1fTFQ1YjFtMXV6NE9TNW5lZEw0cUZzRE5VSnBEZzBNZTZoaDNQQ0RtSF9ZYjZBSWNDbXdJTUdKcjg2VmJueFVVTXliaVczSzF2aEJkZHVsOXVsM3Y1OUp4eFRNaDJpMnF2LXA5bzd2VnfSAbMBQVVfeXFMTzV2R0l3TkwzdVM0N1Z0RDJENWJKZ2x1bXBFRGV3aTNmSG9DSXJaNDJoOUZNLU52VXlWX2VhTFZEVHdERlRpbzZZRjQtMHo0Z1QtVVBFMm9adEl6aGxTMkpUWEVqNGRpNi1QWGZZVEd3N0lkQWdXYl9VSGMwVkNJQWdBSEo2VFFaTVN2N1Back1JcGhTZTZpdDVYTC1Xc24weU9Fa20yVEZtbUpjellXOEswUUk?oc=5) | Al Jazeera
-  Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
 - Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
