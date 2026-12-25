@@ -10,28 +10,22 @@
       "PBS",
       "Reuters"
     ],
-    "metadata_only_count": 67,
+    "metadata_only_count": 65,
     "sources_cached": 0,
-    "sources_failed": 5,
-    "sources_live": 82,
-    "story_count_change": 3,
+    "sources_failed": 3,
+    "sources_live": 81,
+    "story_count_change": 4,
     "wrapper_only_count": 6
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 82,
+    "live": 81,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-25T08:32:08",
+  "generated_at": "2026-12-25T13:36:14",
   "source_failures": [
-    {
-      "error": "500 Server Error: Internal Server Error for url: https://www.ncdc.gov.ng/news/press",
-      "required": false,
-      "source": "Nigeria Centre for Disease Control",
-      "source_type": "html_list"
-    },
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
       "required": true,
@@ -49,12 +43,6 @@
       "required": true,
       "source": "Florida Department of Health Press Releases",
       "source_type": "html_list"
-    },
-    {
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Yersinia+pestis%22+OR+plague+archaeology+OR+smallpox+history+OR+variola+ancient+OR+leprosy+archaeology+OR+%22Mycobacterium+leprae%22+OR+treponemal+archaeology+OR+syphilis+archaeology&hl=en-US&gl=US&ceid=US:en",
-      "required": true,
-      "source": "Google News Historical Disease Cases",
-      "source_type": "rss"
     }
   ]
 }
