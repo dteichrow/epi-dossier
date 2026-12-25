@@ -11,26 +11,20 @@
     ],
     "metadata_only_count": 67,
     "sources_cached": 0,
-    "sources_failed": 4,
-    "sources_live": 78,
+    "sources_failed": 3,
+    "sources_live": 82,
     "story_count_change": 3,
     "wrapper_only_count": 6
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 78,
+    "live": 82,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-24T13:31:47",
+  "generated_at": "2026-12-24T17:47:42",
   "source_failures": [
-    {
-      "error": "500 Server Error: Internal Server Error for url: https://www.ncdc.gov.ng/news/press",
-      "required": false,
-      "source": "Nigeria Centre for Disease Control",
-      "source_type": "html_list"
-    },
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
       "required": true,
