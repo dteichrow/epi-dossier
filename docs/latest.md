@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-26
-Generated at: 2026-12-26T07:17
+Generated at: 2026-12-26T11:42
 Search window: 7 day(s) ending 2026-12-26
 
 ## Executive scan
@@ -12,7 +12,7 @@ Search window: 7 day(s) ending 2026-12-26
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC; 2026-12-21T13:42+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Genetic Basis Perspective on Orthoflavivirus zikaense (Zika Virus) Epidemics in Asia and Oceania.](https://pubmed.ncbi.nlm.nih.gov/43225857/) (PubMed Infectious Disease Search; 2026-12-21T00:00; Major epidemiology studies; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (67), Policy, surveillance, and public health infrastructure (10), Historical epidemiology / ancient disease / paleopathology (3)
+- Category mix: Outbreaks and emerging infections (69), Policy, surveillance, and public health infrastructure (9), Historical epidemiology / ancient disease / paleopathology (3)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
@@ -25,7 +25,7 @@ Search window: 7 day(s) ending 2026-12-26
 
 ### Ebola virus disease
 - Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 63 item(s) across 49 source(s).
+- Newly tracked story cluster: 65 item(s) across 51 source(s).
 - Monitoring: WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
@@ -44,10 +44,10 @@ Search window: 7 day(s) ending 2026-12-26
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 63 item(s) across 49 source(s); 2 official/primary-source item(s).
+- Topic size: 65 item(s) across 51 source(s); 2 official/primary-source item(s).
 - Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa, 2026-12-24T22:33+00:00)
-- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. The health ministry reported 7,021 deaths among 13,946 confirmed...
-- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Ebola outbreak death toll surpasses 7,000 in DR Congo](https://www.nation.com.pk/26-Dec-2026/ebola-outbreak-death-toll-surpasses-7-000-dr-congo) (The Nation (Pakistan )); [How many people have died in Congo's Ebola outbreak? The toll has passed 7,000](https://www.nacionale.com/en/articles/how-many-died-congo-ebola-outbreak-7000-deaths-bundibugyo-second-deadliest) (Nacionale); [DR Congo says Ebola outbreak death toll tops 7,000](https://www.freemalaysiatoday.com/category/world/2026/12/26/dr-congo-says-ebola-outbreak-death-toll-tops-7-000) (Free Malaysia Today)
+- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its...
+- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Ebola death toll in DR Congo tops 7,000 - Africa - World](https://english.ahram.org.eg/NewsContent/2/10/586752/World/Africa/Ebola-death-toll-in-DR-Congo-tops-,.aspx) (Ahram Online); [Ebola outbreak death toll surpasses 7,000 in DR Congo](https://www.nation.com.pk/26-Dec-2026/ebola-outbreak-death-toll-surpasses-7-000-dr-congo) (The Nation (Pakistan )); [How many people have died in Congo's Ebola outbreak? The toll has passed 7,000](https://www.nacionale.com/en/articles/how-many-died-congo-ebola-outbreak-7000-deaths-bundibugyo-second-deadliest) (Nacionale)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -75,20 +75,20 @@ Search window: 7 day(s) ending 2026-12-26
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Polio and wastewater surveillance
-- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb, 2026-12-22T07:06+00:00)
-- Detailed note: 4 for the Syria polio outbreak response, the number of confirmed cases of circulating variant poliovirus type 1 (cVDPV1) has increased from three to four, all in Deir ez-Zor Governorate. Planning is underway for an additional campaign to reach more than 3.5 million children under five years in 14 governorates across the country to strengthen their immunity.
-- Evidence notes: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb); [Syria’s polio vaccination drive targets 3.5 million children](https://www.arabnews.com/middle-east/syrias-polio-vaccination-drive-targets-35-million-children-3017783) (Arab News)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
-
 ### Avian influenza and H5N1
 - Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
 - Lead item: [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) (NewsBricks, 2026-12-24T06:46+00:00)
 - Detailed note: With H5N1 outbreaks also reported in Tamil Nadu and Kerala, authorities have ordered culling operations, imposed restrictions & strengthened surveillance measures to prevent spread Bird flu has been confirmed after more than 600 chickens died at the government poultry farm in Jagdalpur, Bastar district of Chhattisgarh. Officials have declared a 1km radius around the affected farm as the infected zone, while the...
 - Evidence notes: [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) (NewsBricks)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
+
+### Middle East respiratory syndrome (MERS)
+- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
+- Lead item: [CDC monitoring China MERS outbreak](https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869959) (Taipei Times, 2026-12-23T06:44+00:00)
+- Detailed note: Globally, 2,649 confirmed cases, including 967 deaths, were reported between 2012 and Sunday, the WHO said. The outbreak, the largest outside the Middle East, resulted in 186 confirmed cases and 38 deaths, according to the WHO.
+- Evidence notes: [CDC monitoring China MERS outbreak](https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869959) (Taipei Times)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 
@@ -431,8 +431,10 @@ Search window: 7 day(s) ending 2026-12-26
 
 
 ## Other notable readings
+- [Ebola death toll in DR Congo tops 7,000 - Africa - World](https://english.ahram.org.eg/NewsContent/2/10/586752/World/Africa/Ebola-death-toll-in-DR-Congo-tops-,.aspx) | Ahram Online | 2026-12-26T19:28+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Ebola outbreak death toll surpasses 7,000 in DR Congo](https://www.nation.com.pk/26-Dec-2026/ebola-outbreak-death-toll-surpasses-7-000-dr-congo) | The Nation (Pakistan ) | 2026-12-26T14:45+00:00 | Outbreaks and emerging infections
-  The health ministry reported 7,021 deaths among 13,946 confirmed infections, with the outbreak affecting eight provinces. Limited detail was available from feed metadata alone.
+  Limited detail was available from feed metadata alone.
 - [How many people have died in Congo's Ebola outbreak? The toll has passed 7,000](https://www.nacionale.com/en/articles/how-many-died-congo-ebola-outbreak-7000-deaths-bundibugyo-second-deadliest) | Nacionale | 2026-12-26T13:34+00:00 | Outbreaks and emerging infections
   The toll has passed 7,000 Nacionale
 - [DR Congo says Ebola outbreak death toll tops 7,000](https://www.freemalaysiatoday.com/category/world/2026/12/26/dr-congo-says-ebola-outbreak-death-toll-tops-7-000) | Free Malaysia Today | 2026-12-26T13:29+00:00 | Outbreaks and emerging infections
@@ -441,17 +443,13 @@ Search window: 7 day(s) ending 2026-12-26
   Limited detail was available from feed metadata alone.
 - [Congo Ebola Outbreak Passes 7,000 Deaths: What the Latest Figures Show](https://aroundprague.cz/en/news/world/congo-ebola-outbreak-passes-7-000-deaths-what-the-latest-figures-show) | Around Prague | 2026-12-26T12:24+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola outbreak in DR Congo claims more than 7,000 lives](https://news.az/news/ebola-outbreak-in-dr-congo-claims-more-than-7-000-lives) | Latest news from Azerbaijan | 2026-12-26T12:03+00:00 | Outbreaks and emerging infections
+- [Ebola outbreak in DR Congo claims more than 7,000 lives](https://news.az/news/ebola-outbreak-in-dr-congo-claims-more-than-7-000-lives) | Latest news from Azerbaijan | 2026-12-26T12:11+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola outbreak death toll in DR Congo crosses 7,000](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVZELUM1Y1BlZ01SOEZ0NU1qa2tWb1JxNlF1cWlNeEI1OUd2TmFESHpZdE9WVVRzOUJXeEJyODlVWUtic2ZBZXZpSzFMWklsRzVZd0M4cjNaQTBMMnlza05WQlNXRkZTWHpmREVXVTFPUGpCYlZMRUlxTEZ2LWdzOWV3?oc=5) | News On AIR | 2026-12-26T11:38+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo says Ebola death toll passes 7000](https://www.bordermail.com.au/story/9414156/congo-says-ebola-death-toll-passes-7000/) | The Border Mail | 2026-12-26T10:47+00:00 | Outbreaks and emerging infections
+- [Congo says Ebola death toll passes 7000](https://www.innereastreview.com.au/story/9414156/congo-says-ebola-death-toll-passes-7000/) | Inner East Review | 2026-12-26T10:52+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [DR Congo Ebola Deaths Exceed 7,000, Confirmed Cases Top 14,000](https://news.sbs.co.kr/english/article.do?news_id\=N1008910628) | news.sbs.co.kr | 2026-12-26T10:38+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Congo's Ebola death toll passes 7,000 as outbreak nears 13,800 cases](https://mlq.ai/news/congos-ebola-death-toll-passes-7000-as-outbreak-nears-13800-cases/) | MLQ.ai | 2026-12-26T09:18+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo Ebola outbreak explained: 13,875 cases since May](https://africa.dailynewsegypt.com/dr-congo-ebola-outbreak-explained/) | DNE Africa | 2026-12-25T16:06+00:00 | Outbreaks and emerging infections
+- [Congo's Ebola death toll passes 7,000 as outbreak nears 13,800 cases](https://mlq.ai/news/congos-ebola-death-toll-passes-7000-as-outbreak-nears-13800-cases/) | MLQ.ai | 2026-12-26T09:19+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/ebola-outbreak-risks-becoming-deadliest-record-irc-warns/story?id\=133305446) | ABC News - Breaking News, Latest News and Videos | 2026-12-25T13:42+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -465,7 +463,9 @@ Search window: 7 day(s) ending 2026-12-26
   In Vietnam, a popular destination for Korean tourists, 224,548 dengue cases were reported through the 48th week of this year, up 36.6% from the same period last year. The dengue virus is divided into four serotypes, and reinfection with a serotype different from a previous infection can raise the risk of severe dengue, which has a fatality rate of about 5%. The Pan American Health Organization recently announced that dengue cases in the Andean region, including Ecuador and Colombia, rose about 40% to 50% from the same period a year earlier.
 - [Ebola cases in rebel-held Congo exceed official figures](https://www.thecitizen.co.tz/tanzania/news/africa/ebola-cases-in-rebel-held-congo-exceed-official-figures-11260796) | The Citizen | 2026-12-25T09:20+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [African country declares Ebola outbreak over after 42 days. But the danger isn’t gone](https://www.cleveland.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) | Cleveland.com | 2026-12-24T10:00+00:00 | Outbreaks and emerging infections
+- [The missed signs and narrow escapes of Kenya’s Ebola outbreak](https://nation.africa/kenya/health/the-missed-signs-and-narrow-escapes-of-kenya-ebola-outbreak--11260268) | Daily Nation | 2026-12-25T03:00+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [African country declares Ebola outbreak over after 42 days. But the danger isn’t gone](https://www.cleveland.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) | Cleveland.com | 2026-12-24T10:00+00:00 | Policy, surveillance, and public health infrastructure
   But the danger isn’t gone Cleveland.com
 - [American doctor tests positive for Ebola in Democratic Republic of Congo outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/drc-ebola-outbreak-affecting-small-number-americans-cdc/story?id\=133061121) | ABC News - Breaking News, Latest News and Videos | 2026-12-24T09:48+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
