@@ -1,81 +1,78 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-27
-Generated at: 2026-12-27T02:09
+Generated at: 2026-12-27T09:12
 Search window: 7 day(s) ending 2026-12-27
 
 ## Executive scan
+- [Bifurcation analysis of a Filippov ecological model for state-dependent pest control with fear effect and prey refuge.](https://pubmed.ncbi.nlm.nih.gov/43242562/) (PubMed Infectious Disease Search; 2026-12-26T00:00; Major epidemiology studies; relevance 5/5)
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC; 2026-12-21T13:42+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies; 2026-12-21T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (58), Policy, surveillance, and public health infrastructure (8), Historical epidemiology / ancient disease / paleopathology (3)
-- Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
+- [FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023) (FDA Foodborne Outbreaks; 2026-12-22T14:00; Outbreaks and emerging infections; relevance 5/5)
+- [FDA outbreak investigation 1066: Hepatitis A Virus linked to Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-strawberries-may-2022) (FDA Foodborne Outbreaks; 2026-12-22T14:00; Outbreaks and emerging infections; relevance 5/5)
+- [FDA outbreak investigation 1481: Salmonella Muenster](https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks) (FDA Foodborne Outbreaks; 2026-12-22T14:00; Outbreaks and emerging infections; relevance 5/5)
+- [FDA outbreak investigation 1419: E. coli O26:H11 linked to Raw Milk Cheese](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-e-coli-o26h11-raw-milk-cheese-september-2026) (FDA Foodborne Outbreaks; 2026-12-22T14:00; Outbreaks and emerging infections; relevance 5/5)
+- Category mix: Outbreaks and emerging infections (9), Policy, surveillance, and public health infrastructure (5), Major epidemiology studies (5)
+- Source health: 36 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases, Google News Outbreaks, Google News Major Outbreak Desks, plus 31 more.
 
 ## Ongoing stories and what changed
-### Ebola virus disease
-- Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 56 item(s) across 43 source(s).
-- Monitoring: WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria
-- WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
-- Haberler.com now foregrounds vaccination or vaccine policy in the story.
-
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 4 item(s) across 2 source(s).
+- Newly tracked story cluster: 5 item(s) across 3 source(s).
 - Monitoring: Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.
 - PubMed Historical Pathogen Case Studies now includes deaths or fatal cases in the story frame.
 
+### Ebola virus disease
+- Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa)
+- Newly tracked story cluster: 3 item(s) across 3 source(s).
+- Monitoring: WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria
+- WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
+
+### Hepatitis A
+- Lead item: [FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023) (FDA Foodborne Outbreaks)
+- Newly tracked story cluster: 2 item(s) across 1 source(s).
+- Monitoring: FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries
+- FDA Foodborne Outbreaks now explicitly uses investigation or monitoring language.
+
 ### COVID-19 and SARS-CoV-2
 - Lead item: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 3 item(s) across 2 source(s).
+- Newly tracked story cluster: 2 item(s) across 1 source(s).
 - Monitoring: African billionaire philanthropy for health: From benevolence to public accountability.
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
 
 ## Major topics
+### Miscellaneous signals
+- Topic size: 9 item(s) across 6 source(s); 8 official/primary-source item(s).
+- Lead item: [Bifurcation analysis of a Filippov ecological model for state-dependent pest control with fear effect and prey refuge.](https://pubmed.ncbi.nlm.nih.gov/43242562/) (PubMed Infectious Disease Search, 2026-12-26T00:00)
+- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
+- Evidence notes: [Bifurcation analysis of a Filippov ecological model for state-dependent pest control with fear effect and prey refuge.](https://pubmed.ncbi.nlm.nih.gov/43242562/) (PubMed Infectious Disease Search); [FDA outbreak investigation 1481: Salmonella Muenster](https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks) (FDA Foodborne Outbreaks); [FDA outbreak investigation 1419: E. coli O26:H11 linked to Raw Milk Cheese](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-e-coli-o26h11-raw-milk-cheese-september-2026) (FDA Foodborne Outbreaks); [FDA outbreak investigation 1411: Salmonella Bovismorbificans linked to Sprouts](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-sprouts-september-2026) (FDA Foodborne Outbreaks); [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: Some items are preprints and may change after review. Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Tuberculosis and antimicrobial resistance
+- Topic size: 5 item(s) across 3 source(s); 4 official/primary-source item(s).
+- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa, 2026-12-24T09:11+00:00)
+- Detailed note: Results Airflow obstruction prevalence was 8.6% (95% CI 7.0--10.4 ; site range 5.3%--15.1%) and restrictive spirometric pattern prevalence 24.3% (95% CI 21.9-- 27.0; site range 16.1%--44.0%). Hypertension was associated with higher restrictive spirometric pattern odds (OR 1.78, 95% CI 1.26--2.53) and lower FEV1 and FVC. ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes,...
+- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies); [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies); [Lung function variability and the burden of pre-bronchodilator airflow obstruction and restrictive spirometric pattern in South Africa and Burkina Faso: results from the AWI-Gen study](https://www.medrxiv.org/content/10.64898/2026.09.22.26363668v3) (medRxiv Infectious Disease)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: Some items are preprints and may change after review.
+
 ### Ebola virus disease
-- Topic size: 56 item(s) across 43 source(s); 2 official/primary-source item(s).
+- Topic size: 3 item(s) across 3 source(s); 2 official/primary-source item(s).
 - Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa, 2026-12-24T22:33+00:00)
-- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. On a global scale, it is the second deadliest outbreak on record, after...
-- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Ebola outbreak in Congo spirals out of control: more than 7,000 dead](https://en.haberler.com/ebola-outbreak-in-congo-spirals-out-of-control-2366795/) (Haberler.com); [Congo Ebola Cases Top 14,000, Government Data Show](https://www.usnews.com/news/world/articles/2026-12-27/congo-ebola-cases-top-14-000-government-data-show) (U.S. News & World Report); [Congo Ebola Outbreak: Death Toll Exceeds 7,000](https://vohnetwork.com/news/global/congo-ebola-outbreak-death-toll-7000-bundibugyo) (Voice of Healthcare)
+- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its...
+- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [More than 7,000 dead in DR Congo Ebola outbreak, government data shows](https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472) (Sky News World)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Tuberculosis and antimicrobial resistance
-- Topic size: 4 item(s) across 2 source(s); 4 official/primary-source item(s).
-- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa, 2026-12-24T09:11+00:00)
-- Detailed note: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman...
-- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies); [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
-
-### Polio and wastewater surveillance
-- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb, 2026-12-22T07:06+00:00)
-- Detailed note: 4 for the Syria polio outbreak response, the number of confirmed cases of circulating variant poliovirus type 1 (cVDPV1) has increased from three to four, all in Deir ez-Zor Governorate. Planning is underway for an additional campaign to reach more than 3.5 million children under five years in 14 governorates across the country to strengthen their immunity.
-- Evidence notes: [Joint UNICEF-WHO-Ministry of Health Situation Report No. 5 (Syria Polio Outbreak Response), 21 December 2026](https://reliefweb.int/report/syrian-arab-republic/joint-unicef-who-ministry-health-situation-report-no-5-syria-polio-outbreak-response-21-december-2026) (ReliefWeb); [Syria’s polio vaccination drive targets 3.5 million children](https://www.arabnews.com/middle-east/syrias-polio-vaccination-drive-targets-35-million-children-3017783) (Arab News)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
-
-### Miscellaneous signals
-- Topic size: 2 item(s) across 2 source(s); 2 official/primary-source item(s).
-- Lead item: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC, 2026-12-21T13:42+00:00)
-- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
-
-### Dengue and arboviruses
-- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
-- Lead item: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian, 2026-12-18T13:00+00:00)
-- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Peru declares nationwide dengue emergency as El Niño heat fuels outbreak](https://www.reuters.com/business/environment/ecuador-peru-declare-90-day-emergencies-over-el-nio-2026-12-14/) (Reuters)
+### Hepatitis A
+- Topic size: 2 item(s) across 1 source(s); 2 official/primary-source item(s).
+- Lead item: [FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023) (FDA Foodborne Outbreaks, 2026-12-22T14:00)
+- Detailed note: FDA lists reference 1143 with date posted 3/1/2023. Outbreak or event status: Ended See Advisory.
+- Evidence notes: [FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023) (FDA Foodborne Outbreaks); [FDA outbreak investigation 1066: Hepatitis A Virus linked to Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-strawberries-may-2022) (FDA Foodborne Outbreaks)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
+- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 ### Occupational and environmental epidemiology
 - Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
@@ -83,6 +80,14 @@ Search window: 7 day(s) ending 2026-12-27
 - Detailed note: In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.
 - Evidence notes: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
+
+### COVID-19 and SARS-CoV-2
+- Topic size: 2 item(s) across 1 source(s); 2 official/primary-source item(s).
+- Lead item: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search, 2026-12-25T00:00)
+- Detailed note: The searches identified 547 articles of which 20 studies were included in the qualitative synthesis. Mental health care utilisation declined during the early phase of the pandemic but rebounded rapidly by July 2020 and by 2021 exceeded pre-pandemic levels. This interpretive document-based policy analysis examined three billionaire-backed pathways: the Aliko Dangote Foundation's contribution to Nigeria's UN...
+- Evidence notes: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search); [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/) (PubMed Infectious Disease Search)
+- Why this topic matters now: It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 
@@ -323,6 +328,16 @@ Search window: 7 day(s) ending 2026-12-27
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
+### Bifurcation analysis of a Filippov ecological model for state-dependent pest control with fear effect and prey refuge.
+- Source: PubMed Infectious Disease Search
+- Date: 2026-12-26T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43242562/
+- Category: Major epidemiology studies
+- Summary: Two-parameter bifurcation analysis with respect to the control threshold and the natural death rate of pests reveals boundary equilibrium bifurcations and bistability phenomena; these results characterise the critical conditions for state transitions. As a result, this mechanism substantially reduces the risk of unpredictable pest outbreaks, providing a viable strategy for sustainable pest suppression. Moreover, an analysis of the prey refuge parameter demonstrates that a properly calibrated refuge proportion serves as a vital ecological buffer.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria
 - Source: WHO Regional Office for Africa
 - Date: 2026-12-24T22:33+00:00
@@ -353,6 +368,56 @@ Search window: 7 day(s) ending 2026-12-27
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
+### FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries
+- Source: FDA Foodborne Outbreaks
+- Date: 2026-12-22T14:00
+- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023
+- Category: Outbreaks and emerging infections
+- Summary: FDA lists reference 1143 with date posted 3/1/2023. Outbreak or event status: Ended See Advisory. Product linked to illnesses: Frozen Strawberries.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### FDA outbreak investigation 1066: Hepatitis A Virus linked to Strawberries
+- Source: FDA Foodborne Outbreaks
+- Date: 2026-12-22T14:00
+- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-strawberries-may-2022
+- Category: Outbreaks and emerging infections
+- Summary: FDA lists reference 1066 with date posted 6/1/2022. Outbreak or event status: Ended See Advisory. Pathogen or cause of illness: Hepatitis A Virus.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### FDA outbreak investigation 1481: Salmonella Muenster
+- Source: FDA Foodborne Outbreaks
+- Date: 2026-12-22T14:00
+- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks
+- Category: Outbreaks and emerging infections
+- Summary: FDA lists reference 1481 with date posted 12/22/2026. Product linked to illnesses: Not Yet Identified. Outbreak or event status: Ongoing See Advice.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### FDA outbreak investigation 1419: E. coli O26:H11 linked to Raw Milk Cheese
+- Source: FDA Foodborne Outbreaks
+- Date: 2026-12-22T14:00
+- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-e-coli-o26h11-raw-milk-cheese-september-2026
+- Category: Outbreaks and emerging infections
+- Summary: FDA lists reference 1419 with date posted 9/25/2026. Outbreak or event status: Ended See Advisory. Product linked to illnesses: Raw Milk Cheese.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### FDA outbreak investigation 1411: Salmonella Bovismorbificans linked to Sprouts
+- Source: FDA Foodborne Outbreaks
+- Date: 2026-12-22T14:00
+- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-sprouts-september-2026
+- Category: Outbreaks and emerging infections
+- Summary: FDA lists reference 1411 with date posted 9/10/2026. Outbreak or event status: Ended See Advisory. Pathogen or cause of illness: Salmonella Bovismorbificans.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### 'It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.
 - Source: PubMed Historical Pathogen Case Studies
 - Date: 2026-12-22T00:00
@@ -363,110 +428,40 @@ Search window: 7 day(s) ending 2026-12-27
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.
-- Source: PubMed Historical Pathogen Case Studies
-- Date: 2026-12-22T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/40985861/
-- Category: Historical epidemiology / ancient disease / paleopathology
-- Summary: The intersection of HIV, viral hepatitis, sexually transmitted infections, tuberculosis, and substance use disorder, also known as the HIV syndemic, reflects historical and structural inequities that exist within the United States. Structural inequities contribute to the human immunodeficiency virus (HIV) syndemic that disproportionately impacts people of color and challenges the healthcare system. Health professions education should incorporate HIV syndemic care education to improve patient care and attract more clinicians to the field of HIV and infectious diseases.
-- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola
-- Source: Africa CDC
-- Date: 2026-12-21T13:50+00:00
-- URL: https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/
-- Category: Policy, surveillance, and public health infrastructure
-- Summary: In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response
-- Source: Africa CDC
-- Date: 2026-12-21T13:42+00:00
-- URL: https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/
-- Category: Policy, surveillance, and public health infrastructure
-- Summary: Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for...
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).
-- Source: PubMed Historical Pathogen Case Studies
-- Date: 2026-12-21T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/43219065/
-- Category: Historical epidemiology / ancient disease / paleopathology
-- Summary: A diagnosis of chronic-phase brucellosis was established based on occupational exposure to infected cattle (Brucella abortus), a historical reactive Rose Bengal test (1: 160), compatible clinical features, and systematic exclusion of alternative etiologies (vasculitis, tuberculosis, fungal infections, and endocarditis). Sustained remission was eventually achieved with an individualized 6-month empiric rescue regimen comprising 3 antimicrobial agents (doxycycline, rifampin, and ciprofloxacin). CASE REPORT A 72-year-old male land surveyor with a decade-long history of recurrent fever, orchiepididymitis, and pulmonary granuloma developed acute fever, sweats, rash, and nasal crusting during hospitalization for myocardial infarction.
-- Why it matters: Comes from an official or primary-source channel. Useful for occupational or environmental epidemiology coverage.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### Meningitis bulletin, weeks 45–48, 2026
-- Source: WHO Regional Office for Africa
-- Date: 2026-12-15T10:46+00:00
-- URL: https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026
-- Category: Outbreaks and emerging infections
-- Summary: One district crossed the epidemic threshold in Chad during this period and 15 districts crossed the alert threshold in six (6) countries: DR Congo (10), Gambia (1), Niger (1), Senegal (1), Chad (1) and Togo (1). From week 45 to 48 (November) of 2026, 19 of the 26 countries of the enhanced meningitis surveillance network shared their meningitis epidemiological data. View on who.int Related Health Topics Meningitis
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### Ebola outbreak in Congo spirals out of control: more than 7,000 dead
-- Source: Haberler.com
-- Date: 2026-12-27T09:53+00:00
-- URL: https://en.haberler.com/ebola-outbreak-in-congo-spirals-out-of-control-2366795/
-- Category: Outbreaks and emerging infections
-- Summary: On a global scale, it is the second deadliest outbreak on record, after the outbreak that infected more than 28,000 people and caused more than 11,000 deaths in West Africa between 2014 and 2016. The figures rose above the 6,635 deaths and 13,278 cases announced on December 15. 13,946 CONFIRMED CASES According to data shared by the ministry on Saturday, there are 13,946 confirmed Ebola cases in the country.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 
 ## Other notable readings
-- [Congo Ebola Cases Top 14,000, Government Data Show](https://www.usnews.com/news/world/articles/2026-12-27/congo-ebola-cases-top-14-000-government-data-show) | U.S. News & World Report | 2026-12-27T08:36+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo Ebola Outbreak: Death Toll Exceeds 7,000](https://vohnetwork.com/news/global/congo-ebola-outbreak-death-toll-7000-bundibugyo) | Voice of Healthcare | 2026-12-27T07:10+00:00 | Outbreaks and emerging infections
-  Ebola Outbreak in Congo Claims More Than 7,000 Lives The Bundibugyo Ebola outbreak in the Democratic Republic of Congo has crossed 7,000 reported deaths, with infections spreading across eight provinces and containment efforts facing major challenges. Unless explicitly identified as Sponsored Content or Brand Solutions, publication does not imply endorsement by VOH Network. Engage a wider audience with thought leadership shared across VOH's podcast channels.
-- [Ebola outbreak: DRC death hits 7,021 as Kenya remains free of virus](https://peopledaily.digital/news/ebola-outbreak-drc-death-hits-7021-as-kenya-remains-free-of-virus) | People Daily | 2026-12-27T05:26+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola death toll surpasses 7,000 in DR Congo](https://eastleighvoice.co.ke/africa/438594/ebola-death-toll-surpasses-7000-in-dr-congo?amp\=1) | The Eastleigh Voice | 2026-12-26T17:30+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [How many people have died in Congo's Ebola outbreak? The toll has passed 7,000](https://www.nacionale.com/en/articles/how-many-died-congo-ebola-outbreak-7000-deaths-bundibugyo-second-deadliest) | Nacionale | 2026-12-26T13:34+00:00 | Outbreaks and emerging infections
-  The toll has passed 7,000 Nacionale
-- [DR Congo says Ebola outbreak death toll tops 7,000](https://www.freemalaysiatoday.com/category/world/2026/12/26/dr-congo-says-ebola-outbreak-death-toll-tops-7-000) | Free Malaysia Today | 2026-12-26T13:29+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo says Ebola death toll passes 7000](https://www.macleayargus.com.au/story/9414156/congo-says-ebola-death-toll-passes-7000/) | The Macleay Argus | 2026-12-26T13:25+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo's Ebola death toll tops 7,000, government says](https://www.cbc.ca/news/world/congo-ebola-death-9.7474973) | CBC | 2026-12-26T13:23+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo Ebola Outbreak Passes 7,000 Deaths: What the Latest Figures Show](https://aroundprague.cz/en/news/world/congo-ebola-outbreak-passes-7-000-deaths-what-the-latest-figures-show) | Around Prague | 2026-12-26T12:24+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows](https://www.timesofisrael.com/liveblog_entry/death-toll-from-ebola-outbreak-in-democratic-republic-of-congo-tops-7000-government-data-shows/) | The Times of Israel | 2026-12-26T11:05+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Death toll in Congo’s Ebola outbreak surpasses 7,000 people](https://www.bozemandailychronicle.com/wire/international/death-toll-in-congo-s-ebola-outbreak-surpasses-7-000-people/article_05c03ab4-48bc-55e9-8891-f1236d0e2ba5.html) | Bozeman Daily Chronicle | 2026-12-26T09:44+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo says Ebola outbreak death toll tops 7,000](https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/) | Reuters | 2026-12-26T09:34+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/ebola-outbreak-risks-becoming-deadliest-record-irc-warns/story?id\=133305446) | ABC News - Breaking News, Latest News and Videos | 2026-12-25T13:42+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-25T13:36+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [The Ebola outbreak is still raging more than six months in — and we’re still reporting on it](https://apnews.com/article/support-the-ap-ebola-letter-000001a28affdc68afba9bff1fa60000) | AP News | 2026-12-25T11:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Health minister says no confirmed Ebola cases, dismisses claims of planned announcement](https://eyeradio.org/health-minister-says-no-confirmed-ebola-cases-dismisses-claims-of-planned-announcement/) | Eye Radio | 2026-12-25T10:32+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola cases in rebel-held Congo exceed official figures](https://www.thecitizen.co.tz/tanzania/news/africa/ebola-cases-in-rebel-held-congo-exceed-official-figures-11260796) | The Citizen | 2026-12-25T09:20+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [African country declares Ebola outbreak over after 42 days. But the danger isn’t gone](https://www.cleveland.com/news/2026/12/african-country-declares-ebola-outbreak-over-after-42-days-but-the-danger-isnt-gone.html) | Cleveland.com | 2026-12-24T10:00+00:00 | Policy, surveillance, and public health infrastructure
-  But the danger isn’t gone Cleveland.com
-- [American doctor tests positive for Ebola in Democratic Republic of Congo outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/drc-ebola-outbreak-affecting-small-number-americans-cdc/story?id\=133061121) | ABC News - Breaking News, Latest News and Videos | 2026-12-24T09:48+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Kenya Ebola outbreak declared over after nine cases, two deaths](https://africa.dailynewsegypt.com/kenya-ebola-outbreak-over/) | DNE Africa | 2026-12-23T21:31+00:00 | Outbreaks and emerging infections
+- [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) | PubMed Historical Pathogen Case Studies | 2026-12-22T00:00 | Historical epidemiology / ancient disease / paleopathology
+  The intersection of HIV, viral hepatitis, sexually transmitted infections, tuberculosis, and substance use disorder, also known as the HIV syndemic, reflects historical and structural inequities that exist within the United States. Structural inequities contribute to the human immunodeficiency virus (HIV) syndemic that disproportionately impacts people of color and challenges the healthcare system. Health professions education should incorporate HIV syndemic care education to improve patient care and attract more clinicians to the field of HIV and infectious diseases.
+- [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) | Africa CDC | 2026-12-21T13:50+00:00 | Policy, surveillance, and public health infrastructure
+  In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.
+- [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) | Africa CDC | 2026-12-21T13:42+00:00 | Policy, surveillance, and public health infrastructure
+  Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for...
+- [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) | PubMed Historical Pathogen Case Studies | 2026-12-21T00:00 | Historical epidemiology / ancient disease / paleopathology
+  A diagnosis of chronic-phase brucellosis was established based on occupational exposure to infected cattle (Brucella abortus), a historical reactive Rose Bengal test (1: 160), compatible clinical features, and systematic exclusion of alternative etiologies (vasculitis, tuberculosis, fungal infections, and endocarditis). Sustained remission was eventually achieved with an individualized 6-month empiric rescue regimen comprising 3 antimicrobial agents (doxycycline, rifampin, and ciprofloxacin). CASE REPORT A 72-year-old male land surveyor with a decade-long history of recurrent fever, orchiepididymitis, and pulmonary granuloma developed acute fever, sweats, rash, and nasal crusting during hospitalization for myocardial infarction.
+- [À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola](https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/) | Africa CDC | 2026-12-15T14:05+00:00 | Policy, surveillance, and public health infrastructure
+  Derrière son microphone à la radio La Voix de la Vérité, Pamoja Mapendano Serges est régulièrement confronté aux inquiétudes, aux interrogations et aux rumeurs de ses auditeurs sur la maladie à virus Ebola. Pour ce journaliste, trouver les mots justes et les sources fiables est devenu une responsabilité quotidienne.
+- [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) | WHO Regional Office for Africa | 2026-12-15T10:46+00:00 | Outbreaks and emerging infections
+  One district crossed the epidemic threshold in Chad during this period and 15 districts crossed the alert threshold in six (6) countries: DR Congo (10), Gambia (1), Niger (1), Senegal (1), Chad (1) and Togo (1). From week 45 to 48 (November) of 2026, 19 of the 26 countries of the enhanced meningitis surveillance network shared their meningitis epidemiological data. View on who.int Related Health Topics Meningitis
+- [More than 7,000 dead in DR Congo Ebola outbreak, government data shows](https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472) | Sky News World | 2026-12-26T10:42+00:00 | Outbreaks and emerging infections
+  Congo's Ebola outbreak has killed more than 7,000 people, according to government data.
+- [Lung function variability and the burden of pre-bronchodilator airflow obstruction and restrictive spirometric pattern in South Africa and Burkina Faso: results from the AWI-Gen study](https://www.medrxiv.org/content/10.64898/2026.09.22.26363668v3) | medRxiv Infectious Disease | 2026-12-21T00:00 | Major epidemiology studies
+  Results Airflow obstruction prevalence was 8.6% (95% CI 7.0--10.4 ; site range 5.3%--15.1%) and restrictive spirometric pattern prevalence 24.3% (95% CI 21.9-- 27.0; site range 16.1%--44.0%). Hypertension was associated with higher restrictive spirometric pattern odds (OR 1.78, 95% CI 1.26--2.53) and lower FEV1 and FVC. Prior tuberculosis was associated with higher airflow obstruction odds (OR 3.66, 95% CI 1.93--6.96) and lower FEV1 and FEV1/FVC.
+- [Integrated Psychosocial Care Plan for Comorbid Depression in Breast Cancer Patients in Low-Resource Settings](https://www.medrxiv.org/content/10.64898/2026.12.18.26370835v1) | medRxiv Infectious Disease | 2026-12-21T00:00 | Major epidemiology studies
+  The primary outcome is depression remission at 48 weeks (WS1, WS4); (ii) Development of an implementation plan for future scale-up of the evidence-based approach through qualitative process evaluation (WS2); (iii) Co-development and evaluation of a community and social media campaign for prevention and early identification of breast cancer (WS3); (iv) Continuous engagement with policymakers and other stakeholders to support policy implementation (WS5); (v) Research and clinical capacity strengthening in Pakistan and partner countries (Afghanistan, Nepal, Bangladesh, Sri Lanka and Nigeria), including support for six PhD and ten MPhil students and training for a large number of early-career researchers in implementation research and psychosocial care (WS6); and (vi) Development and pilot testing of a standardised breast cancer registry, based on WHO guidance, to improve surveillance in Sindh province in Pakistan (WS7). Methods: The programme consists of seven overlapping workstreams (WS): (i) clinical and cost-effectiveness evaluation of an adapted, culturally sensitive integrated psychosocial care plan (n=26,376), using a three-phase sequential, multiple assignment, randomised trial (SMART) in health facilities across Pakistan. Background : Breast cancer is the leading cause of cancer death among women worldwide, with Pakistan having one of South Asias highest rates.
+- [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) | PubMed Infectious Disease Search | 2026-12-25T00:00 | Major epidemiology studies
+  This interpretive document-based policy analysis examined three billionaire-backed pathways: the Aliko Dangote Foundation's contribution to Nigeria's UN COVID-19 Basket Fund; the Motsepe family and associated companies' pandemic pledge in South Africa; and Higherlife Foundation's health-system support in Zimbabwe. The cases illustrated but did not validate the Compact, which requires country-specific co-development and empirical testing. African billionaire philanthropy could support health financing, as demonstrated during COVID-19 through pooled funding, supplies, workforce support, and service continuity.
+- [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/) | PubMed Infectious Disease Search | 2026-12-23T00:00 | Major epidemiology studies
+  The searches identified 547 articles of which 20 studies were included in the qualitative synthesis. Mental health care utilisation declined during the early phase of the pandemic but rebounded rapidly by July 2020 and by 2021 exceeded pre-pandemic levels. We searched the databases Web of Science, MEDLINE, and PsycINFO for studies published before May 9, 2025.
+- [News Release October 1, 2026 DSHS recommends early immunization to prevent serious illness as new flu season begins this month Today is Texas Influenza Awareness Day, and DSHS encourages Texans to get immunized against flu as .....](https://www.dshs.texas.gov/news-alerts/dshs-recommends-early-immunization-prevent-serious-illness-new-flu-season-begins-month) | Texas Department of State Health Services News | Unknown | Policy, surveillance, and public health infrastructure
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
+- [Bifurcation analysis of a Filippov ecological model for state-dependent pest control with fear effect and prey refuge.](https://pubmed.ncbi.nlm.nih.gov/43242562/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1080/17513758.2026.2776684
+  Journal/preprint server: Journal of biological dynamics
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43242562/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43242562/
 - ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/)
   Source: PubMed Historical Pathogen Case Studies
   DOI: 10.1136/medhum-2026-014152
@@ -485,6 +480,18 @@ Search window: 7 day(s) ending 2026-12-27
   Journal/preprint server: The American journal of case reports
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43219065/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43219065/
+- [Lung function variability and the burden of pre-bronchodilator airflow obstruction and restrictive spirometric pattern in South Africa and Burkina Faso: results from the AWI-Gen study](https://www.medrxiv.org/content/10.64898/2026.09.22.26363668v3)
+  Source: medRxiv Infectious Disease
+  DOI: 10.64898/2026.09.22.26363668
+  Journal/preprint server: medrxiv
+  Abstract link: https://www.medrxiv.org/content/10.64898/2026.09.22.26363668.abstract
+  Source URL: https://www.medrxiv.org/content/10.64898/2026.09.22.26363668v3
+- [Integrated Psychosocial Care Plan for Comorbid Depression in Breast Cancer Patients in Low-Resource Settings](https://www.medrxiv.org/content/10.64898/2026.12.18.26370835v1)
+  Source: medRxiv Infectious Disease
+  DOI: 10.64898/2026.12.18.26370835
+  Journal/preprint server: medrxiv
+  Abstract link: https://www.medrxiv.org/content/10.64898/2026.12.18.26370835.abstract
+  Source URL: https://www.medrxiv.org/content/10.64898/2026.12.18.26370835v1
 - [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1080/17441692.2026.2783919
