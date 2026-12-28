@@ -13,21 +13,21 @@
       "PBS",
       "Reuters"
     ],
-    "metadata_only_count": 60,
+    "metadata_only_count": 53,
     "sources_cached": 0,
     "sources_failed": 3,
-    "sources_live": 73,
+    "sources_live": 66,
     "story_count_change": 3,
     "wrapper_only_count": 6
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 73,
+    "live": 66,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-27T13:26:35",
+  "generated_at": "2026-12-27T17:43:10",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",

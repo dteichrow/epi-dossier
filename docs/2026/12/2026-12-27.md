@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-27
-Generated at: 2026-12-27T13:26
+Generated at: 2026-12-27T17:43
 Search window: 7 day(s) ending 2026-12-27
 
 ## Executive scan
@@ -12,13 +12,13 @@ Search window: 7 day(s) ending 2026-12-27
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC; 2026-12-21T13:42+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).](https://pubmed.ncbi.nlm.nih.gov/43219065/) (PubMed Historical Pathogen Case Studies; 2026-12-21T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (62), Policy, surveillance, and public health infrastructure (6), Historical epidemiology / ancient disease / paleopathology (3)
+- Category mix: Outbreaks and emerging infections (58), Policy, surveillance, and public health infrastructure (3), Historical epidemiology / ancient disease / paleopathology (3)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 57 item(s) across 44 source(s).
+- Newly tracked story cluster: 50 item(s) across 39 source(s).
 - Monitoring: WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
@@ -37,10 +37,10 @@ Search window: 7 day(s) ending 2026-12-27
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 57 item(s) across 44 source(s); 2 official/primary-source item(s).
+- Topic size: 50 item(s) across 39 source(s); 2 official/primary-source item(s).
 - Lead item: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa, 2026-12-24T22:33+00:00)
 - Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. Addis Ababa, Ethiopia, 23 December 2026 – Kenya has brought its...
-- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Ebola Outbreak in DR Congo Claims More Than 7,000 Lives](https://barlamantoday.com/2026/12/27/ebola-outbreak-in-dr-congo-claims-more-than-7000-lives/) (Barlaman Today); [The number of confirmed Ebola cases in Congo tops 14,000, government says](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) (NPR); [The number of confirmed Ebola cases in Congo tops 14,000, government says - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713) (ABC News - Breaking News, Latest News and Videos)
+- Evidence notes: [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Ebola Outbreak in DR Congo Claims More Than 7,000 Lives](https://barlamantoday.com/2026/12/27/ebola-outbreak-in-dr-congo-claims-more-than-7000-lives/) (Barlaman Today); [The number of confirmed Ebola cases in Congo tops 14,000, government says](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) (NPR); [Ebola in Congo tops 14,000 confirmed cases](https://www.chicagotribune.com/2026/12/27/ebola-in-congo/) (Chicago Tribune)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -76,13 +76,13 @@ Search window: 7 day(s) ending 2026-12-27
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Occupational and environmental epidemiology
-- Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
-- Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC, 2026-12-21T13:50+00:00)
-- Detailed note: In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.
-- Evidence notes: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC)
+### Avian influenza and H5N1
+- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
+- Lead item: [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) (NewsBricks, 2026-12-24T06:46+00:00)
+- Detailed note: With H5N1 outbreaks also reported in Tamil Nadu and Kerala, authorities have ordered culling operations, imposed restrictions & strengthened surveillance measures to prevent spread Bird flu has been confirmed after more than 600 chickens died at the government poultry farm in Jagdalpur, Bastar district of Chhattisgarh. Officials have declared a 1km radius around the affected farm as the infected zone, while the...
+- Evidence notes: [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) (NewsBricks)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
-- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 
 ## Last major outbreaks on file
@@ -426,15 +426,11 @@ Search window: 7 day(s) ending 2026-12-27
 ## Other notable readings
 - [The number of confirmed Ebola cases in Congo tops 14,000, government says](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) | NPR | 2026-12-27T19:07+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [The number of confirmed Ebola cases in Congo tops 14,000, government says - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713) | ABC News - Breaking News, Latest News and Videos | 2026-12-27T17:45+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola in Congo tops 14,000 confirmed cases](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WdjRmbmYzMDFGSWJZWmZhS2U2d056QnR3MUZKTDl1QXp3bUxTZUt5UVloOW1xcUFWMnZUbEYyTGlrVWJZN0VnbXRzWlZpQjVOVkVWMU84S3BQLU1fcFY0a0dTTURpQkst?oc=5) | Chicago Tribune | 2026-12-27T16:40+00:00 | Outbreaks and emerging infections
+- [Ebola in Congo tops 14,000 confirmed cases](https://www.chicagotribune.com/2026/12/27/ebola-in-congo/) | Chicago Tribune | 2026-12-27T16:40+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak in DR Congo puts access to care in focus](https://www.newsage.in/dr-congo-ebola-outbreak-violence-healthcare/) | https://www.newsage.in/ | 2026-12-27T13:47+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Nurse survives DR Congo clinic attack as Ebola cases soar](https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar) | Al Jazeera | 2026-12-27T11:34+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo Ebola Outbreak Exceeds 14,000 Cases as MSF Warns of Weak Response](https://www.khaama.com/congo-ebola-outbreak-14000-cases-7000-deaths/) | Khaama Press | 2026-12-27T10:47+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola deaths in DR Congo exceed 7,000 since outbreak declared | Africa News](https://en.yenisafak.com/world/ebola-deaths-in-dr-congo-exceed-7000-since-outbreak-declared-3727219) | Yeni Safak English | 2026-12-27T10:08+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -442,19 +438,19 @@ Search window: 7 day(s) ending 2026-12-27
   Limited detail was available from feed metadata alone.
 - [Congo Ebola Outbreak: Death Toll Exceeds 7,000](https://vohnetwork.com/news/global/congo-ebola-outbreak-death-toll-7000-bundibugyo) | Voice of Healthcare | 2026-12-27T07:10+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Beni clinic faces attempted arson amid DR Congo Ebola outbreak](https://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/) | Africanews | 2026-12-27T06:59+00:00 | Outbreaks and emerging infections
+- [Beni clinic faces attempted arson amid DR Congo Ebola outbreak](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUjVqakRfaFpSN0ZPSkZ6aXZBcllmWTcySXVZSUY1LWtJQUw2LW9ZN0M4WUNIWGZjR19vS0o3LU83aUlvdk5UTFdvTTFtS0ozWV82Y3EzV092YnA4bDlsMmJXNVo3SWRYMUxLQkhXcUU2MmktTkc5SjRKTmJRYmxpUm81SjR6N24zcmlOdEFOcjBRdDdCWFEyVWZMZHB0aGZvV3lV0gGoAUFVX3lxTFBrSVFOanBCLU5fVlhRbXJBR2Q0cGFkRXM2UGlsRml6REJzWEFzVURRMjRKRUNydGNfTHlqMXNZcTBtc3RHZWtSSEpmd2NxSmlHRVN5Z3JtUVphZVVDYmdUdlZObzE1elhSdllGTGRXU3JCQV9FY0NKM0w4VFFFWTRKNGxoVVhBU2dRLWJMQ0Q1YV9DWUJ1SkFHdTRvTW9vV0haNEJXTzJhcw?oc=5) | Africanews | 2026-12-27T06:59+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ebola outbreak: DRC death hits 7,021 as Kenya remains free of virus](https://peopledaily.digital/news/ebola-outbreak-drc-death-hits-7021-as-kenya-remains-free-of-virus) | People Daily | 2026-12-27T05:26+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola death toll surpasses 7,000 in DR Congo](https://eastleighvoice.co.ke/africa/438594/ebola-death-toll-surpasses-7000-in-dr-congo?amp\=1) | The Eastleigh Voice | 2026-12-26T17:30+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak in Democratic Republic of Congo claims over 7,000 lives](https://ukrmedia.news/en/world/ebola-outbreak-congo/) | UkrMedia News | 2026-12-26T15:53+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response](https://www.newindianexpress.com/world/2026/Dec/26/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response) | The New Indian Express | 2026-12-26T14:15+00:00 | Outbreaks and emerging infections
+- [Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlV2WlVSV3dTLXUwQWFIWXFDYkZLM3UwN3ZRbmM2bllTU3JGczNvVzFnVV9XWlBkYU5IckF6LUN4OE40Q2NjcVZtT1cwX3hXbUZObnJvQUhnQmtnc2ZuYm4zS1lSb000TmJJSWY3WFA5OU1fNkl5YThoRkswT3JJZ0g4VHZPdFphbzluTUVjUnczdEhiVTRmYXZwS1RMdFZPVzNCeVZGR1MzVzJjUURoUGVNTXJleHp6TkJnVFZaUkE4bXVMVWdfYU50dVFGMDTSAdwBQVVfeXFMTVZMVG43d2R6akdDTDBhYlpmbXR2WFhnVlB3cDFIT2JWQ0k2bHVXMG13SmNXMzJ5b1NIb2ZJSDlVSjc1V3dySDJvV0xycU9iTG1OOXNvZm1BbWFsdm1NVjdFODJERTNVR0ZtaDloRm5xdldYbHRIdGoyZTM2VmlHbnMxMTlaOFcyNjhMcUxnZFRrd1RGVXRzbENGdUNrZTRzQWhSTEIxN0d4VU8tMnJnY21QeGR1RkQtNTZGMW01MlZDYjRDYndKNVdjNVlVR3JoMDlVczdhWjN5bThSZw?oc=5) | The New Indian Express | 2026-12-26T14:15+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Congo's Ebola death toll tops 7,000, government says](https://www.cbc.ca/news/world/congo-ebola-death-9.7474973) | CBC | 2026-12-26T13:23+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Congo says Ebola death toll passes 7000](https://www.canberratimes.com.au/story/9414156/congo-says-ebola-death-toll-passes-7000/) | The Canberra Times | 2026-12-26T10:49+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo says Ebola outbreak death toll tops 7,000](https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/) | Reuters | 2026-12-26T09:34+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [CDC asks staff to volunteer to help with Ebola screenings at airports amid DRC outbreak - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/ebola-outbreak-risks-becoming-deadliest-record-irc-warns/story?id\=133305446) | ABC News - Breaking News, Latest News and Videos | 2026-12-25T13:42+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -463,6 +459,10 @@ Search window: 7 day(s) ending 2026-12-27
 - [Health minister says no confirmed Ebola cases, dismisses claims of planned announcement](https://eyeradio.org/health-minister-says-no-confirmed-ebola-cases-dismisses-claims-of-planned-announcement/) | Eye Radio | 2026-12-25T10:32+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola cases in rebel-held Congo exceed official figures](https://www.thecitizen.co.tz/tanzania/news/africa/ebola-cases-in-rebel-held-congo-exceed-official-figures-11260796) | The Citizen | 2026-12-25T09:20+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [H5N1 Bird Flu Spreads Across India: Chhattisgarh, TN &Kerala](https://www.newsbricks.com/india/h5n1-bird-flu-spread-across-india-chhattisgarh-tn) | NewsBricks | 2026-12-24T06:46+00:00 | Outbreaks and emerging infections
+  With H5N1 outbreaks also reported in Tamil Nadu and Kerala, authorities have ordered culling operations, imposed restrictions & strengthened surveillance measures to prevent spread Bird flu has been confirmed after more than 600 chickens died at the government poultry farm in Jagdalpur, Bastar district of Chhattisgarh. Officials have declared a 1km radius around the affected farm as the infected zone, while the area extending up to 10 kilometres has been classified as a surveillance zone. Authorities in Jagdalpur have confirmed an H5N1 bird flu outbreak at a government poultry farm, ordering an immediate cull of birds and closing poultry shops for 21 days in the affected zone.
+- [DR Congo suffers deadliest week in its Ebola outbreak](https://www.cidrap.umn.edu/ebola/dr-congo-suffers-deadliest-week-its-ebola-outbreak) | CIDRAP | 2026-12-23T18:49+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
