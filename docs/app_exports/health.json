@@ -7,27 +7,25 @@
       "BBC",
       "CIDRAP",
       "Guardian",
-      "NBC News",
       "NPR",
       "New York Times",
-      "PBS",
-      "Reuters"
+      "PBS"
     ],
-    "metadata_only_count": 53,
+    "metadata_only_count": 54,
     "sources_cached": 0,
     "sources_failed": 3,
-    "sources_live": 66,
-    "story_count_change": 3,
-    "wrapper_only_count": 6
+    "sources_live": 73,
+    "story_count_change": 5,
+    "wrapper_only_count": 5
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 66,
+    "live": 73,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-27T17:43:10",
+  "generated_at": "2026-12-28T01:44:11",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
