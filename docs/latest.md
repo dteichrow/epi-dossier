@@ -1,79 +1,65 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2026-12-28
-Generated at: 2026-12-28T19:40
-Search window: 7 day(s) ending 2026-12-28
+Date: 2026-12-29
+Generated at: 2026-12-29T04:23
+Search window: 7 day(s) ending 2026-12-29
 
 ## Executive scan
 - [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC; 2026-12-28T12:37+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
-- [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa; 2026-12-15T10:46+00:00; Outbreaks and emerging infections; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (67), Policy, surveillance, and public health infrastructure (4), Major epidemiology studies (3)
-- Source health: 4 source(s) failed during collection: CIDRAP, FDA Foodborne Outbreaks, California Department of Public Health News, Florida Department of Health Press Releases.
+- [Congo’s Ebola outbreak tops 7,000 deaths](https://www.nbcnews.com/video/shorts/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths-276013637859) (NBC News; 2026-12-29T10:54+00:00; Outbreaks and emerging infections; relevance 5/5)
+- [Ebola Outbreak In Congo: Over 7,000 Deaths As Cases Cross 14,000; WHO Warns Conflict Is Hampering Containme](https://www.news18.com/lifestyle/health-and-fitness/ebola-outbreak-in-congo-over-7000-deaths-as-cases-cross-14000-who-warns-conflict-is-hampering-containment-10487749.html) (News18; 2026-12-29T10:30+00:00; Outbreaks and emerging infections; relevance 5/5)
+- [Ebola detected on DR Congo island after 30 deaths reported](http://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/) (Africanews English; 2026-12-29T09:37+00:00; Outbreaks and emerging infections; relevance 5/5)
+- Category mix: Outbreaks and emerging infections (63), Policy, surveillance, and public health infrastructure (5), Major epidemiology studies (4)
+- Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC)
-- Newly tracked story cluster: 60 item(s) across 45 source(s).
+- Newly tracked story cluster: 58 item(s) across 44 source(s).
 - Monitoring: Their Recovery, His Greatest Victory
+- Africanews English now explicitly uses investigation or monitoring language.
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
-- PRESS Insider now foregrounds vaccination or vaccine policy in the story.
-
-### Dengue and arboviruses
-- Lead item: [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today)
-- Newly tracked story cluster: 4 item(s) across 4 source(s).
-- Monitoring: Sri Lanka reports nearly 150% increase in dengue in 2026
-- Outbreak News Today now includes deaths or fatal cases in the story frame.
 
 ### COVID-19 and SARS-CoV-2
 - Lead item: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 4 item(s) across 2 source(s).
+- Newly tracked story cluster: 6 item(s) across 3 source(s).
 - Monitoring: African billionaire philanthropy for health: From benevolence to public accountability.
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
-### Tuberculosis and antimicrobial resistance
-- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 3 item(s) across 2 source(s).
-- Monitoring: Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.
-- PubMed Historical Pathogen Case Studies now includes deaths or fatal cases in the story frame.
+### Dengue and arboviruses
+- Lead item: [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay)
+- Newly tracked story cluster: 3 item(s) across 3 source(s).
+- Monitoring: Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 60 item(s) across 45 source(s); 3 official/primary-source item(s).
+- Topic size: 58 item(s) across 44 source(s); 3 official/primary-source item(s).
 - Lead item: [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC, 2026-12-28T12:37+00:00)
-- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Congo has recorded 7,066 deaths among 14,001 confirmed cases No vaccine or treatment is approved for the Bundibugyo virus behind the outbreak More than 130 attacks on health facilities have been...
-- Evidence notes: [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [How Rapid Response Teams are reinforcing Ebola response - WHO | Regional Office for Africa](https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response) (WHO); [From deadly Ebola outbreak to HIV prevention breakthroughs, Africa's health sector faces a defining year in 2026](https://eastleighvoice.co.ke/health/438898/from-deadly-ebola-outbreak-to-hiv-prevention-breakthroughs-africas-health-sector-faces-a-defining-year-in-2026) (The Eastleigh Voice)
+- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. Ebola has resurfaced on Kisanga Island in northeastern Democratic...
+- Evidence notes: [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Congo’s Ebola outbreak tops 7,000 deaths](https://www.nbcnews.com/video/shorts/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths-276013637859) (NBC News); [Ebola Outbreak In Congo: Over 7,000 Deaths As Cases Cross 14,000; WHO Warns Conflict Is Hampering Containme](https://www.news18.com/lifestyle/health-and-fitness/ebola-outbreak-in-congo-over-7000-deaths-as-cases-cross-14000-who-warns-conflict-is-hampering-containment-10487749.html) (News18)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 4 item(s) across 4 source(s); 0 official/primary-source item(s).
-- Lead item: [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today, 2026-12-28T13:56+00:00)
-- Detailed note: 87 deaths have been reported to date in 2026, compared to 29 in 2025 (a 200% increase). 73% of the cases tested were Dengue virus type 2, while 25% were serotyped as Dengue virus type 3. Mongabay's global environmental journalism covers many themes and reporting "beats." Use this section to find the topics you care the most about.
-- Evidence notes: [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today); [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay); [Pakistan's healthcare system under pressure as seasonal infections, dengue and HIV cases rise](https://www.aninews.in/news/world/asia/pakistans-healthcare-system-under-pressure-as-seasonal-infections-dengue-and-hiv-cases-rise20261228115700/) (ANI News); [Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 26.12.2026 midnight)](https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-26122026-midnight) (ReliefWeb)
+- Topic size: 3 item(s) across 3 source(s); 0 official/primary-source item(s).
+- Lead item: [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay, 2026-12-18T21:37+00:00)
+- Detailed note: Mongabay's global environmental journalism covers many themes and reporting "beats." Use this section to find the topics you care the most about. This includes pages for viewing stories by region and an interactive map with place-specific stories that reveals patterns in our coverage.
+- Evidence notes: [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay); [Pakistan's healthcare system under pressure as seasonal infections, dengue and HIV cases rise](https://www.aninews.in/news/world/asia/pakistans-healthcare-system-under-pressure-as-seasonal-infections-dengue-and-hiv-cases-rise20261228115700/) (ANI News); [Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 26.12.2026 midnight)](https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-26122026-midnight) (ReliefWeb)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Tuberculosis and antimicrobial resistance
-- Topic size: 3 item(s) across 2 source(s); 3 official/primary-source item(s).
+- Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
 - Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa, 2026-12-24T09:11+00:00)
-- Detailed note: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman...
-- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies)
+- Detailed note: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). The WHO Representative extends his sincere appreciation to all colleagues across WHO Nigeria who contributed to the conference.
+- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
-
-### Avian influenza and H5N1
-- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
-- Lead item: [Cambodia Detects Second Human H5N1 Case of 2026 After Woman Handles Dead Poultry](https://cambodianess.com/index.php/article/cambodia-detects-second-human-h5n1-case-of-2026-after-woman-handles-dead-poultry) (Cambodianess, 2026-12-21T15:26+00:00)
-- Detailed note: Cluster remains active across 1 related item(s), but usable factual summary text was limited after cleanup.
-- Evidence notes: [Cambodia Detects Second Human H5N1 Case of 2026 After Woman Handles Dead Poultry](https://cambodianess.com/index.php/article/cambodia-detects-second-human-h5n1-case-of-2026-after-woman-handles-dead-poultry) (Cambodianess)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
+- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 ### Occupational and environmental epidemiology
 - Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
@@ -84,12 +70,20 @@ Search window: 7 day(s) ending 2026-12-28
 - Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 ### COVID-19 and SARS-CoV-2
-- Topic size: 4 item(s) across 2 source(s); 3 official/primary-source item(s).
+- Topic size: 6 item(s) across 3 source(s); 4 official/primary-source item(s).
 - Lead item: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search, 2026-12-25T00:00)
-- Detailed note: Psoriasis showed the most robust changes, with a significant global immediate increase (step = +0.100 per 100,000) and accelerated incidence trend (ramp = +0.658 per 100,000/year) across most SDI regions. Asthma exhibited a substantial immediate rise only in high‑SDI regions (step = +18.031), followed by a declining trend (ramp = -13.238). The searches identified 547 articles of which 20 studies were included in...
-- Evidence notes: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search); [Shifts in the Incidence of Six Major Immune-Mediated Inflammatory Diseases Before and During the COVID-19 Pandemic: An Interrupted Time Series Analysis of Global Burden of Disease 2021 Data.](https://pubmed.ncbi.nlm.nih.gov/43249836/) (PubMed Infectious Disease Search); [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/) (PubMed Infectious Disease Search); [Ending 2026 With A Virus Alert: Italy Reports 4,500+ COVID-19 Cases As China Detects MERS](https://www.news18.com/lifestyle/health-and-fitness/ending-2026-with-a-virus-alert-italy-reports-4500-covid-19-cases-as-china-detects-mers-ws-lt-10482701.html) (News18)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
+- Detailed note: In multivariable analyses, men had higher odds of substance use (OR = 2.43, 95% CI: 2.18-2.71) and gambling (OR = 6.63, 95% CI: 5.33-8.26). Psoriasis showed the most robust changes, with a significant global immediate increase (step = +0.100 per 100,000) and accelerated incidence trend (ramp = +0.658 per 100,000/year) across most SDI regions. Age showed a nonlinear association with substance use, peaking in the...
+- Evidence notes: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search); [Shifts in the Incidence of Six Major Immune-Mediated Inflammatory Diseases Before and During the COVID-19 Pandemic: An Interrupted Time Series Analysis of Global Burden of Disease 2021 Data.](https://pubmed.ncbi.nlm.nih.gov/43249836/) (PubMed Infectious Disease Search); [Substance Use and Gambling Among Iranian Adults During the COVID-19 Pandemic: A Cross-Sectional Online Convenience Survey.](https://pubmed.ncbi.nlm.nih.gov/43248585/) (PubMed Infectious Disease Search); [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/) (PubMed Infectious Disease Search); [Covid PJ.2.1 To Nipah, Ebola: 6 Current Viral Outbreaks Travellers Should Take Precautions Against](https://www.ndtv.com/health/family-health/covid-pj-2-1-to-nipah-ebola-6-current-viral-outbreaks-travellers-should-take-precautions-against-12524745) (NDTV)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
+
+### Polio and wastewater surveillance
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [WHO supports Bahrain in strengthening polio surveillance and outbreak preparedness](https://www.emro.who.int/bahrain/news/who-supports-bahrain-in-strengthening-polio-surveillance-and-outbreak-preparedness.html) (World Health Organization (WHO), 2026-12-28T14:49+00:00)
+- Detailed note: The technical engagement comprised two complementary activities: a three-day independent external review of the national polio surveillance system, followed by a two-day polio outbreak simulation exercise (POSE). The surveillance review aimed to assess the performance of the national polio surveillance system and identify opportunities to strengthen surveillance sensitivity.
+- Evidence notes: [WHO supports Bahrain in strengthening polio surveillance and outbreak preparedness](https://www.emro.who.int/bahrain/news/who-supports-bahrain-in-strengthening-polio-surveillance-and-outbreak-preparedness.html) (World Health Organization (WHO)); [Pakistan Reports 13th Polio Case of 2026 in Bajaur](https://www.bolnews.com/health/pakistan-reports-13th-polio-case-of-2026-in-bajaur) (Bol News)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 
 ## Last major outbreaks on file
@@ -369,26 +363,6 @@ Search window: 7 day(s) ending 2026-12-28
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### 'It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.
-- Source: PubMed Historical Pathogen Case Studies
-- Date: 2026-12-22T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/42919665/
-- Category: Historical epidemiology / ancient disease / paleopathology
-- Summary: Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman after she died of tuberculosis, in order to showcase the universal power structures upholding the relationship between physicians and patients, as well as their rootedness in patriarchal matrices. Using these interpretive frameworks, the paper offers a reading of Parry's novel as a complex exploration of cultural attitudes towards death, medicine and gender, as well as the power relations that underlie them. Highlighting the centrality of the female corpse to Parry's narrative, the analysis also considers its status in the novel through the various cultural meanings associated with the dead female body and the rich history of its representation in art.
-- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.
-- Source: PubMed Historical Pathogen Case Studies
-- Date: 2026-12-22T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/40985861/
-- Category: Historical epidemiology / ancient disease / paleopathology
-- Summary: The intersection of HIV, viral hepatitis, sexually transmitted infections, tuberculosis, and substance use disorder, also known as the HIV syndemic, reflects historical and structural inequities that exist within the United States. Structural inequities contribute to the human immunodeficiency virus (HIV) syndemic that disproportionately impacts people of color and challenges the healthcare system. Health professions education should incorporate HIV syndemic care education to improve patient care and attract more clinicians to the field of HIV and infectious diseases.
-- Why it matters: Comes from an official or primary-source channel. Useful for historical epidemiology or paleopathology coverage.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 ### Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola
 - Source: Africa CDC
 - Date: 2026-12-21T13:50+00:00
@@ -399,44 +373,58 @@ Search window: 7 day(s) ending 2026-12-28
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Meningitis bulletin, weeks 45–48, 2026
-- Source: WHO Regional Office for Africa
-- Date: 2026-12-15T10:46+00:00
-- URL: https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026
+### Congo’s Ebola outbreak tops 7,000 deaths
+- Source: NBC News
+- Date: 2026-12-29T10:54+00:00
+- URL: https://www.nbcnews.com/video/shorts/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths-276013637859
 - Category: Outbreaks and emerging infections
-- Summary: One district crossed the epidemic threshold in Chad during this period and 15 districts crossed the alert threshold in six (6) countries: DR Congo (10), Gambia (1), Niger (1), Senegal (1), Chad (1) and Togo (1). From week 45 to 48 (November) of 2026, 19 of the 26 countries of the enhanced meningitis surveillance network shared their meningitis epidemiological data. View on who.int Related Health Topics Meningitis
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
-### How Rapid Response Teams are reinforcing Ebola response - WHO | Regional Office for Africa
-- Source: WHO
-- Date: 2026-12-28T17:12+00:00
-- URL: https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response
-- Category: Outbreaks and emerging infections
-- Summary: The World Health Organization (WHO) and the government of the Democratic Republic of the Congo’s Ministry of Health have trained over 200 RRT experts for the ongoing Ebola outbreak. When there are multiple alerts across health zones and local teams risk being overwhelmed, a multi-disciplinary, self-sufficient Rapid Response Team (RRT) is deployed to provide additional expertise, support health workers and help contain the spread of the virus. Limited detail was available from feed metadata alone.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Useful for occupational or environmental epidemiology coverage.
+- Summary: Morning Rundown: Trump’s case for striking Cuba at odds with intel assessments, questions remain over Nolan Wells’ death, and the sporting moments that defined 2026 Local New York Los Angeles Chicago Dallas-Fort Worth Philadelphia Washington, D.C. Limited detail was available from feed metadata alone.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
 - Caveats / uncertainty: Usable source detail was limited after cleanup.
 - Relevance score: 5/5
 
-### From deadly Ebola outbreak to HIV prevention breakthroughs, Africa's health sector faces a defining year in 2026
-- Source: The Eastleigh Voice
-- Date: 2026-12-28T17:00+00:00
-- URL: https://eastleighvoice.co.ke/health/438898/from-deadly-ebola-outbreak-to-hiv-prevention-breakthroughs-africas-health-sector-faces-a-defining-year-in-2026
+### Ebola Outbreak In Congo: Over 7,000 Deaths As Cases Cross 14,000; WHO Warns Conflict Is Hampering Containme
+- Source: News18
+- Date: 2026-12-29T10:30+00:00
+- URL: https://www.news18.com/lifestyle/health-and-fitness/ebola-outbreak-in-congo-over-7000-deaths-as-cases-cross-14000-who-warns-conflict-is-hampering-containment-10487749.html
 - Category: Outbreaks and emerging infections
-- Summary: Continue with a related story, or tap the speaker icon on the next page to listen. Limited detail was available from feed metadata alone.
+- Summary: Limited detail was available from feed metadata alone.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
+- Caveats / uncertainty: Usable source detail was limited after cleanup.
+- Relevance score: 5/5
+
+### Ebola detected on DR Congo island after 30 deaths reported
+- Source: Africanews English
+- Date: 2026-12-29T09:37+00:00
+- URL: http://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/
+- Category: Outbreaks and emerging infections
+- Summary: Ebola has resurfaced on Kisanga Island in northeastern Democratic Republic of Congo, where 30 deaths have been reported over the past month, prompting health teams to step up surveillance and response efforts. The island, near the port city of Kisangani in Tshopo Province, has become a focus of concern after samples collected from two people who died tested positive for the deadly virus. Glorisse Esaa, manager of the Ebola Response Team in Kisangani, said another positive case was detected as health workers continued their investigations.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Useful for occupational or environmental epidemiology coverage.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda
+- Source: Eye Radio
+- Date: 2026-12-28T15:53+00:00
+- URL: https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/
+- Category: Outbreaks and emerging infections
+- Summary: In a statement issued on 15 May 2026, the ministry said the outbreak in eastern DRC has resulted in hundreds of suspected cases and dozens of deaths, particularly in areas near South Sudan’s borders. Officials there have reported around 246 suspected cases and 65 deaths, mainly in the health zones of Monwalu and Rwampara. The ministry also confirmed that Uganda recently recorded a case of Ebola Bundibugyo Virus Disease involving a 59-year-old Congolese man who later died in Kampala.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
+### Ebola cases surpass 14,000 in the DRC as death toll tops 7,000
+- Source: upi
+- Date: 2026-12-28T04:06+00:00
+- URL: https://www.upi.com/Top_News/World-News/2026/12/27/drc-ebola-cases-surpass-14000/2291798425007/
+- Category: Outbreaks and emerging infections
+- Summary: Limited detail was available from feed metadata alone.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
 - Caveats / uncertainty: Usable source detail was limited after cleanup.
 - Relevance score: 5/5
 
 
 ## Other notable readings
-- [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) | Outbreak News Today | 2026-12-28T13:56+00:00 | Outbreaks and emerging infections
-  87 deaths have been reported to date in 2026, compared to 29 in 2025 (a 200% increase). 73% of the cases tested were Dengue virus type 2, while 25% were serotyped as Dengue virus type 3. From the beginning of the year through December 20, Sri Lanka officials reported 122,711 dengue fever cases.
-- [Ebola deaths in Democratic Republic of Congo pass 7,000 as insecurity hinders response](https://pressinsider.com/news/congo-ebola-deaths-pass-7000/) | PRESS Insider | 2026-12-28T06:35+00:00 | Outbreaks and emerging infections
-  Congo has recorded 7,066 deaths among 14,001 confirmed cases No vaccine or treatment is approved for the Bundibugyo virus behind the outbreak More than 130 attacks on health facilities have been reported since May More than 7,000 people have died in the Democratic Republic of Congo’s Ebola outbreak, government figures show, as violence and insecurity continue to impede efforts to contain the disease. A day earlier it had counted 7,021 deaths, 13,946 cases and 3,921 recoveries. Deaths are up from 6,635 on 15 December .
-- [Ebola cases surpass 14,000 in the DRC as death toll tops 7,000](https://www.upi.com/Top_News/World-News/2026/12/27/drc-ebola-cases-surpass-14000/2291798425007/) | upi | 2026-12-28T04:06+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-28T00:38+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [The number of confirmed Ebola cases in Congo tops 14,000, government says](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) | NPR | 2026-12-27T19:07+00:00 | Outbreaks and emerging infections
@@ -446,8 +434,6 @@ Search window: 7 day(s) ending 2026-12-28
 - [Ebola cases soar to 14,000 in DR Congo](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo) | Al Jazeera | 2026-12-27T18:39+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak in Congo tops 14,000 confirmed cases](https://myfox8.com/national/ebola-outbreak-in-congo-tops-14000-confirmed-cases/) | FOX8 WGHP | 2026-12-27T17:03+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-27T15:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Nurse survives DR Congo clinic attack as Ebola cases soar](https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar) | Al Jazeera | 2026-12-27T11:34+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -461,30 +447,26 @@ Search window: 7 day(s) ending 2026-12-28
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak: DRC death hits 7,021 as Kenya remains free of virus](https://peopledaily.digital/news/ebola-outbreak-drc-death-hits-7021-as-kenya-remains-free-of-virus) | People Daily | 2026-12-27T05:26+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola death toll in DR Congo tops 7,000 - Africa - World](https://english.ahram.org.eg/NewsContentP/2/586752/World/Ebola-death-toll-in-DR-Congo-tops-,.aspx) | Ahram Online | 2026-12-26T19:28+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
 - [Ebola death toll surpasses 7,000 in DR Congo](https://eastleighvoice.co.ke/africa/438594/ebola-death-toll-surpasses-7000-in-dr-congo?amp\=1) | The Eastleigh Voice | 2026-12-26T17:30+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola outbreak in Democratic Republic of Congo claims over 7,000 lives](https://ukrmedia.news/en/world/ebola-outbreak-congo/) | UkrMedia News | 2026-12-26T15:53+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [DRCongo Ebola outbreak death toll tops 7,000](https://outbreaknewstoday.substack.com/p/drcongo-ebola-outbreak-death-toll) | Outbreak News Today | 2026-12-26T14:52+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Death toll in Congo's Ebola outbreak surpasses 7,000 people - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347) | ABC News - Breaking News, Latest News and Videos | 2026-12-26T14:35+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response](https://www.newindianexpress.com/world/2026/Dec/26/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response) | The New Indian Express | 2026-12-26T14:15+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Congo's Ebola death toll tops 7,000, government says](https://www.cbc.ca/news/world/congo-ebola-death-9.7474973) | CBC | 2026-12-26T13:23+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
+- [DR Congo: Ebola outbreak death toll tops 7,000](https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7000/a-80297642) | DW.com | 2026-12-26T11:44+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Congo says Ebola death toll passes 7000](https://www.canberratimes.com.au/story/9414156/congo-says-ebola-death-toll-passes-7000/) | The Canberra Times | 2026-12-26T10:49+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Death toll in Congo’s Ebola outbreak surpasses 7,000 people](https://www.independent.co.uk/news/congo-b3108559.html) | The Independent | 2026-12-26T09:44+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
-- ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/)
-  Source: PubMed Historical Pathogen Case Studies
-  DOI: 10.1136/medhum-2026-014152
-  Journal/preprint server: Medical humanities
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/42919665/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/42919665/
-- [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/)
-  Source: PubMed Historical Pathogen Case Studies
-  DOI: 10.1093/cid/ciaf347
-  Journal/preprint server: Clinical infectious diseases : an official publication of the Infectious Diseases Society of America
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/40985861/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/40985861/
 - [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1080/17441692.2026.2783919
@@ -497,6 +479,12 @@ Search window: 7 day(s) ending 2026-12-28
   Journal/preprint server: Health science reports
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43249836/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43249836/
+- [Substance Use and Gambling Among Iranian Adults During the COVID-19 Pandemic: A Cross-Sectional Online Convenience Survey.](https://pubmed.ncbi.nlm.nih.gov/43248585/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1002/hsr2.73495
+  Journal/preprint server: Health science reports
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43248585/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43248585/
 - [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1080/22423982.2026.2768573
@@ -505,13 +493,8 @@ Search window: 7 day(s) ending 2026-12-28
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43231284/
 
 ## Historical epi / weird epi corner
-- ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) | PubMed Historical Pathogen Case Studies
-  Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman after she died of tuberculosis, in order to showcase the universal power structures upholding the relationship between physicians and patients, as well as their rootedness in patriarchal matrices. Using these interpretive frameworks, the paper offers a reading of Parry's novel as a complex exploration of cultural attitudes towards death, medicine and gender, as well as the power relations that underlie them. Highlighting the centrality of the female corpse to Parry's narrative, the analysis also considers its status in the novel through the various cultural meanings associated with the dead female body and the rich history of its representation in art.
-- [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) | PubMed Historical Pathogen Case Studies
-  The intersection of HIV, viral hepatitis, sexually transmitted infections, tuberculosis, and substance use disorder, also known as the HIV syndemic, reflects historical and structural inequities that exist within the United States. Structural inequities contribute to the human immunodeficiency virus (HIV) syndemic that disproportionately impacts people of color and challenges the healthcare system. Health professions education should incorporate HIV syndemic care education to improve patient care and attract more clinicians to the field of HIV and infectious diseases.
+- No dedicated historical or paleopathology items stood out today.
 
 ## Possible blog/video angles
-- Vaccination coverage versus outbreak control: what the day’s measles or vaccine items actually show.
 - Occupational epidemiology angle: when workplace exposure reports become early-warning public-health signals.
-- Historical epi angle: how ancient-pathogen papers can sharpen modern outbreak interpretation.
 - Speculative: build a recurring segment on what official surveillance channels emphasized today versus what headlines emphasized.
