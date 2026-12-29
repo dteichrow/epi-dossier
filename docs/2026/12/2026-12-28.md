@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-28
-Generated at: 2026-12-28T12:48
+Generated at: 2026-12-28T19:40
 Search window: 7 day(s) ending 2026-12-28
 
 ## Executive scan
@@ -8,44 +8,43 @@ Search window: 7 day(s) ending 2026-12-28
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- [Opportunistic screening identifies undiagnosed pulmonary tuberculosis among nonpresumptive patients in a South Indian tertiary care centre.](https://pubmed.ncbi.nlm.nih.gov/43239949/) (PubMed Infectious Disease Search; 2026-12-23T00:00; Major epidemiology studies; relevance 5/5)
 - ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies; 2026-12-22T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC; 2026-12-21T13:50+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (66), Policy, surveillance, and public health infrastructure (4), Major epidemiology studies (3)
-- Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
+- [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa; 2026-12-15T10:46+00:00; Outbreaks and emerging infections; relevance 5/5)
+- Category mix: Outbreaks and emerging infections (67), Policy, surveillance, and public health infrastructure (4), Major epidemiology studies (3)
+- Source health: 4 source(s) failed during collection: CIDRAP, FDA Foodborne Outbreaks, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC)
-- Newly tracked story cluster: 60 item(s) across 47 source(s).
+- Newly tracked story cluster: 60 item(s) across 45 source(s).
 - Monitoring: Their Recovery, His Greatest Victory
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 - PRESS Insider now foregrounds vaccination or vaccine policy in the story.
 
-### Tuberculosis and antimicrobial resistance
-- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa)
-- Newly tracked story cluster: 4 item(s) across 3 source(s).
-- Monitoring: Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.
-- PubMed Infectious Disease Search now explicitly uses investigation or monitoring language.
-- PubMed Historical Pathogen Case Studies now includes deaths or fatal cases in the story frame.
-
 ### Dengue and arboviruses
-- Lead item: [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay)
+- Lead item: [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today)
 - Newly tracked story cluster: 4 item(s) across 4 source(s).
-- Monitoring: Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods
-- The linked sources provide the current reporting record; this entry does not establish a new development.
+- Monitoring: Sri Lanka reports nearly 150% increase in dengue in 2026
+- Outbreak News Today now includes deaths or fatal cases in the story frame.
 
 ### COVID-19 and SARS-CoV-2
 - Lead item: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 3 item(s) across 2 source(s).
+- Newly tracked story cluster: 4 item(s) across 2 source(s).
 - Monitoring: African billionaire philanthropy for health: From benevolence to public accountability.
 - The linked sources provide the current reporting record; this entry does not establish a new development.
+
+### Tuberculosis and antimicrobial resistance
+- Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa)
+- Newly tracked story cluster: 3 item(s) across 2 source(s).
+- Monitoring: Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.
+- PubMed Historical Pathogen Case Studies now includes deaths or fatal cases in the story frame.
 
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 60 item(s) across 47 source(s); 3 official/primary-source item(s).
+- Topic size: 60 item(s) across 45 source(s); 3 official/primary-source item(s).
 - Lead item: [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC, 2026-12-28T12:37+00:00)
 - Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Congo has recorded 7,066 deaths among 14,001 confirmed cases No vaccine or treatment is approved for the Bundibugyo virus behind the outbreak More than 130 attacks on health facilities have been...
 - Evidence notes: [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [How Rapid Response Teams are reinforcing Ebola response - WHO | Regional Office for Africa](https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response) (WHO); [From deadly Ebola outbreak to HIV prevention breakthroughs, Africa's health sector faces a defining year in 2026](https://eastleighvoice.co.ke/health/438898/from-deadly-ebola-outbreak-to-hiv-prevention-breakthroughs-africas-health-sector-faces-a-defining-year-in-2026) (The Eastleigh Voice)
@@ -54,27 +53,27 @@ Search window: 7 day(s) ending 2026-12-28
 
 ### Dengue and arboviruses
 - Topic size: 4 item(s) across 4 source(s); 0 official/primary-source item(s).
-- Lead item: [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay, 2026-12-18T21:37+00:00)
-- Detailed note: Mongabay's global environmental journalism covers many themes and reporting "beats." Use this section to find the topics you care the most about. This includes pages for viewing stories by region and an interactive map with place-specific stories that reveals patterns in our coverage.
-- Evidence notes: [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay); [‘Worst dengue season in history’: El Niño fuels health emergency in Peru](https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito) (The Guardian); [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today); [Pakistan's healthcare system under pressure as seasonal infections, dengue and HIV cases rise](https://www.aninews.in/news/world/asia/pakistans-healthcare-system-under-pressure-as-seasonal-infections-dengue-and-hiv-cases-rise20261228115700/) (ANI News)
+- Lead item: [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today, 2026-12-28T13:56+00:00)
+- Detailed note: 87 deaths have been reported to date in 2026, compared to 29 in 2025 (a 200% increase). 73% of the cases tested were Dengue virus type 2, while 25% were serotyped as Dengue virus type 3. Mongabay's global environmental journalism covers many themes and reporting "beats." Use this section to find the topics you care the most about.
+- Evidence notes: [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today); [Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/) (Mongabay); [Pakistan's healthcare system under pressure as seasonal infections, dengue and HIV cases rise](https://www.aninews.in/news/world/asia/pakistans-healthcare-system-under-pressure-as-seasonal-infections-dengue-and-hiv-cases-rise20261228115700/) (ANI News); [Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 26.12.2026 midnight)](https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-26122026-midnight) (ReliefWeb)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Tuberculosis and antimicrobial resistance
-- Topic size: 4 item(s) across 3 source(s); 4 official/primary-source item(s).
+- Topic size: 3 item(s) across 2 source(s); 3 official/primary-source item(s).
 - Lead item: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa, 2026-12-24T09:11+00:00)
-- Detailed note: The overall smear positivity rate for pulmonary tuberculosis was 1.0% (5/500; 95% confidence interval: 0.33-2.32%). The study population comprised 332 men (66.4%) and 168 women (33.6%). ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial...
-- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); [Opportunistic screening identifies undiagnosed pulmonary tuberculosis among nonpresumptive patients in a South Indian tertiary care centre.](https://pubmed.ncbi.nlm.nih.gov/43239949/) (PubMed Infectious Disease Search); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies)
+- Detailed note: ochembac@who.int Thu, 24/12/2026 - 10:11 Abuja, The edition highlights key outcomes, partnerships, and commitments, including the Abuja Compact and the launch of the Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA). Parry's novel is a tale of sexual and scientific obsession, using a real life story of a radiographer who spent 7 years living with the stolen corpse of a young woman...
+- Evidence notes: [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa); ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/) (PubMed Historical Pathogen Case Studies); [Promoting HIV Syndemic Care in Health Professions Education: Linking Workforce Demands to the Aspirations of a Rising Generation.](https://pubmed.ncbi.nlm.nih.gov/40985861/) (PubMed Historical Pathogen Case Studies)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Miscellaneous signals
-- Topic size: 3 item(s) across 3 source(s); 1 official/primary-source item(s).
-- Lead item: [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa, 2026-12-15T10:46+00:00)
-- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [Meningitis bulletin, weeks 45–48, 2026](https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026) (WHO Regional Office for Africa); [Deadly camel virus outbreak sparks health concerns in China](https://hirunews.lk/english/509040/deadly-camel-virus-outbreak-sparks-health-concerns-in-china) (Hiru News); [Camel virus outbreak alert in China as woman dies and two others fall ill in city of 4.5million](https://www.dailymail.com/health/article-16387805/Camel-virus-outbreak-alert-China-woman-dies-two-fall-ill-city-4-5million.html) (Daily Mail)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
+### Avian influenza and H5N1
+- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
+- Lead item: [Cambodia Detects Second Human H5N1 Case of 2026 After Woman Handles Dead Poultry](https://cambodianess.com/index.php/article/cambodia-detects-second-human-h5n1-case-of-2026-after-woman-handles-dead-poultry) (Cambodianess, 2026-12-21T15:26+00:00)
+- Detailed note: Cluster remains active across 1 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [Cambodia Detects Second Human H5N1 Case of 2026 After Woman Handles Dead Poultry](https://cambodianess.com/index.php/article/cambodia-detects-second-human-h5n1-case-of-2026-after-woman-handles-dead-poultry) (Cambodianess)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
 
 ### Occupational and environmental epidemiology
 - Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
@@ -85,10 +84,10 @@ Search window: 7 day(s) ending 2026-12-28
 - Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 ### COVID-19 and SARS-CoV-2
-- Topic size: 3 item(s) across 2 source(s); 2 official/primary-source item(s).
+- Topic size: 4 item(s) across 2 source(s); 3 official/primary-source item(s).
 - Lead item: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search, 2026-12-25T00:00)
-- Detailed note: The searches identified 547 articles of which 20 studies were included in the qualitative synthesis. Mental health care utilisation declined during the early phase of the pandemic but rebounded rapidly by July 2020 and by 2021 exceeded pre-pandemic levels. This interpretive document-based policy analysis examined three billionaire-backed pathways: the Aliko Dangote Foundation's contribution to Nigeria's UN...
-- Evidence notes: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search); [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/) (PubMed Infectious Disease Search); [Ending 2026 With A Virus Alert: Italy Reports 4,500+ COVID-19 Cases As China Detects MERS](https://www.news18.com/lifestyle/health-and-fitness/ending-2026-with-a-virus-alert-italy-reports-4500-covid-19-cases-as-china-detects-mers-ws-lt-10482701.html) (News18)
+- Detailed note: Psoriasis showed the most robust changes, with a significant global immediate increase (step = +0.100 per 100,000) and accelerated incidence trend (ramp = +0.658 per 100,000/year) across most SDI regions. Asthma exhibited a substantial immediate rise only in high‑SDI regions (step = +18.031), followed by a declining trend (ramp = -13.238). The searches identified 547 articles of which 20 studies were included in...
+- Evidence notes: [African billionaire philanthropy for health: From benevolence to public accountability.](https://pubmed.ncbi.nlm.nih.gov/43241482/) (PubMed Infectious Disease Search); [Shifts in the Incidence of Six Major Immune-Mediated Inflammatory Diseases Before and During the COVID-19 Pandemic: An Interrupted Time Series Analysis of Global Burden of Disease 2021 Data.](https://pubmed.ncbi.nlm.nih.gov/43249836/) (PubMed Infectious Disease Search); [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/) (PubMed Infectious Disease Search); [Ending 2026 With A Virus Alert: Italy Reports 4,500+ COVID-19 Cases As China Detects MERS](https://www.news18.com/lifestyle/health-and-fitness/ending-2026-with-a-virus-alert-italy-reports-4500-covid-19-cases-as-china-detects-mers-ws-lt-10482701.html) (News18)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -370,16 +369,6 @@ Search window: 7 day(s) ending 2026-12-28
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Opportunistic screening identifies undiagnosed pulmonary tuberculosis among nonpresumptive patients in a South Indian tertiary care centre.
-- Source: PubMed Infectious Disease Search
-- Date: 2026-12-23T00:00
-- URL: https://pubmed.ncbi.nlm.nih.gov/43239949/
-- Category: Major epidemiology studies
-- Summary: The overall smear positivity rate for pulmonary tuberculosis was 1.0% (5/500; 95% confidence interval: 0.33-2.32%). The study population comprised 332 men (66.4%) and 168 women (33.6%). The largest proportion of participants belonged to the 51-70 years age group (38.2%).
-- Why it matters: Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
-- Relevance score: 5/5
-
 ### 'It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.
 - Source: PubMed Historical Pathogen Case Studies
 - Date: 2026-12-22T00:00
@@ -422,7 +411,7 @@ Search window: 7 day(s) ending 2026-12-28
 
 ### How Rapid Response Teams are reinforcing Ebola response - WHO | Regional Office for Africa
 - Source: WHO
-- Date: 2026-12-28T17:08+00:00
+- Date: 2026-12-28T17:12+00:00
 - URL: https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response
 - Category: Outbreaks and emerging infections
 - Summary: The World Health Organization (WHO) and the government of the Democratic Republic of the Congo’s Ministry of Health have trained over 200 RRT experts for the ongoing Ebola outbreak. When there are multiple alerts across health zones and local teams risk being overwhelmed, a multi-disciplinary, self-sufficient Rapid Response Team (RRT) is deployed to provide additional expertise, support health workers and help contain the spread of the virus. Limited detail was available from feed metadata alone.
@@ -430,10 +419,20 @@ Search window: 7 day(s) ending 2026-12-28
 - Caveats / uncertainty: Usable source detail was limited after cleanup.
 - Relevance score: 5/5
 
+### From deadly Ebola outbreak to HIV prevention breakthroughs, Africa's health sector faces a defining year in 2026
+- Source: The Eastleigh Voice
+- Date: 2026-12-28T17:00+00:00
+- URL: https://eastleighvoice.co.ke/health/438898/from-deadly-ebola-outbreak-to-hiv-prevention-breakthroughs-africas-health-sector-faces-a-defining-year-in-2026
+- Category: Outbreaks and emerging infections
+- Summary: Continue with a related story, or tap the speaker icon on the next page to listen. Limited detail was available from feed metadata alone.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
+- Caveats / uncertainty: Usable source detail was limited after cleanup.
+- Relevance score: 5/5
+
 
 ## Other notable readings
-- [From deadly Ebola outbreak to HIV prevention breakthroughs, Africa's health sector faces a defining year in 2026](https://eastleighvoice.co.ke/health/438898/from-deadly-ebola-outbreak-to-hiv-prevention-breakthroughs-africas-health-sector-faces-a-defining-year-in-2026) | The Eastleigh Voice | 2026-12-28T17:00+00:00 | Outbreaks and emerging infections
-  Continue with a related story, or tap the speaker icon on the next page to listen. Limited detail was available from feed metadata alone.
+- [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) | Outbreak News Today | 2026-12-28T13:56+00:00 | Outbreaks and emerging infections
+  87 deaths have been reported to date in 2026, compared to 29 in 2025 (a 200% increase). 73% of the cases tested were Dengue virus type 2, while 25% were serotyped as Dengue virus type 3. From the beginning of the year through December 20, Sri Lanka officials reported 122,711 dengue fever cases.
 - [Ebola deaths in Democratic Republic of Congo pass 7,000 as insecurity hinders response](https://pressinsider.com/news/congo-ebola-deaths-pass-7000/) | PRESS Insider | 2026-12-28T06:35+00:00 | Outbreaks and emerging infections
   Congo has recorded 7,066 deaths among 14,001 confirmed cases No vaccine or treatment is approved for the Bundibugyo virus behind the outbreak More than 130 attacks on health facilities have been reported since May More than 7,000 people have died in the Democratic Republic of Congo’s Ebola outbreak, government figures show, as violence and insecurity continue to impede efforts to contain the disease. A day earlier it had counted 7,021 deaths, 13,946 cases and 3,921 recoveries. Deaths are up from 6,635 on 15 December .
 - [Ebola cases surpass 14,000 in the DRC as death toll tops 7,000](https://www.upi.com/Top_News/World-News/2026/12/27/drc-ebola-cases-surpass-14000/2291798425007/) | upi | 2026-12-28T04:06+00:00 | Outbreaks and emerging infections
@@ -446,7 +445,7 @@ Search window: 7 day(s) ending 2026-12-28
   Limited detail was available from feed metadata alone.
 - [Ebola cases soar to 14,000 in DR Congo](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo) | Al Jazeera | 2026-12-27T18:39+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola in Congo tops 14,000 confirmed cases](https://www.chicagotribune.com/2026/12/27/ebola-in-congo/) | Chicago Tribune | 2026-12-27T16:40+00:00 | Outbreaks and emerging infections
+- [Ebola outbreak in Congo tops 14,000 confirmed cases](https://myfox8.com/national/ebola-outbreak-in-congo-tops-14000-confirmed-cases/) | FOX8 WGHP | 2026-12-27T17:03+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-27T15:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -474,12 +473,6 @@ Search window: 7 day(s) ending 2026-12-28
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
-- [Opportunistic screening identifies undiagnosed pulmonary tuberculosis among nonpresumptive patients in a South Indian tertiary care centre.](https://pubmed.ncbi.nlm.nih.gov/43239949/)
-  Source: PubMed Infectious Disease Search
-  DOI: 10.4103/lungindia.lungindia_676_26
-  Journal/preprint server: Lung India : official organ of Indian Chest Society
-  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43239949/
-  Source URL: https://pubmed.ncbi.nlm.nih.gov/43239949/
 - ['It smelled like death': medical horror in Heather Parry's Orpheus Builds a Girl.](https://pubmed.ncbi.nlm.nih.gov/42919665/)
   Source: PubMed Historical Pathogen Case Studies
   DOI: 10.1136/medhum-2026-014152
@@ -498,6 +491,12 @@ Search window: 7 day(s) ending 2026-12-28
   Journal/preprint server: Global public health
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43241482/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43241482/
+- [Shifts in the Incidence of Six Major Immune-Mediated Inflammatory Diseases Before and During the COVID-19 Pandemic: An Interrupted Time Series Analysis of Global Burden of Disease 2021 Data.](https://pubmed.ncbi.nlm.nih.gov/43249836/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1002/hsr2.73725
+  Journal/preprint server: Health science reports
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43249836/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43249836/
 - [A systematic literature review of the impact of the COVID-19 pandemic on young people's mental health in the Nordics.](https://pubmed.ncbi.nlm.nih.gov/43231284/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1080/22423982.2026.2768573
