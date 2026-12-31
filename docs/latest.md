@@ -1,10 +1,10 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2026-12-30
-Generated at: 2026-12-30T19:04
-Search window: 7 day(s) ending 2026-12-30
+Date: 2026-12-31
+Generated at: 2026-12-31T02:41
+Search window: 7 day(s) ending 2026-12-31
 
 ## Executive scan
-- [WHO Kenya EPR Bulletin, December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa; 2026-12-30T21:48+00:00; Outbreaks and emerging infections; relevance 5/5)
+- [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa; 2026-12-30T21:48+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data.](https://pubmed.ncbi.nlm.nih.gov/43257980/) (PubMed Historical Pathogen Case Studies; 2026-12-30T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search; 2026-12-30T00:00; Major epidemiology studies; relevance 5/5)
 - [Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.](https://pubmed.ncbi.nlm.nih.gov/43256005/) (PubMed Infectious Disease Search; 2026-12-29T00:00; Major epidemiology studies; relevance 5/5)
@@ -12,22 +12,15 @@ Search window: 7 day(s) ending 2026-12-30
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (72), Policy, surveillance, and public health infrastructure (3), Major epidemiology studies (2)
+- Category mix: Outbreaks and emerging infections (66), Policy, surveillance, and public health infrastructure (3), Major epidemiology studies (2)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 66 item(s) across 50 source(s).
+- Newly tracked story cluster: 61 item(s) across 44 source(s).
 - Monitoring: A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
-- The Eastleigh Voice now includes quarantine language.
-
-### Dengue and arboviruses
-- Lead item: [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEExMktTUA\&position\=1) (Reuters Connect)
-- Newly tracked story cluster: 4 item(s) across 4 source(s).
-- Monitoring: Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region
-- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.](https://pubmed.ncbi.nlm.nih.gov/43256005/) (PubMed Infectious Disease Search)
@@ -38,10 +31,10 @@ Search window: 7 day(s) ending 2026-12-30
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 66 item(s) across 50 source(s); 4 official/primary-source item(s).
+- Topic size: 61 item(s) across 44 source(s); 4 official/primary-source item(s).
 - Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search, 2026-12-30T00:00)
-- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Latest official figures showed that the Beni health zone had recorded 1,609 confirmed cases and 1,052 deaths as of Sunday, with a case fatality rate of 65.4 percent, compared with the national...
-- Evidence notes: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search); [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [How Ebola crossed into Kenya in 2026, infected nine people and triggered a nationwide health emergency](https://eastleighvoice.co.ke/health/439407/how-ebola-crossed-into-kenya-in-2026-infected-nine-people-and-triggered-a-nationwide-health-emergency) (The Eastleigh Voice)
+- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. In a VSV-EBOV/GP surrogate model, a single dose (7 or 20 mg/kg) of...
+- Evidence notes: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search); [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Why Congo Is Struggling to Contain Its Deadliest Ebola Epidemic](https://globalpost.com/2026/12/31/why-congo-is-struggling-to-contain-its-deadliest-ebola-epidemic/) (globalpost.com)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -78,11 +71,11 @@ Search window: 7 day(s) ending 2026-12-30
 - Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 ### Dengue and arboviruses
-- Topic size: 4 item(s) across 4 source(s); 0 official/primary-source item(s).
-- Lead item: [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEExMktTUA\&position\=1) (Reuters Connect, 2026-12-29T03:36+00:00)
-- Detailed note: The peer-reviewed study in PLOS Neglected Tropical Diseases was led by Hussein Ismail Kamugisha of the Nelson Mandela African Institution of Science and Technology in Arusha, with colleagues from Tanzanian medical and university institutions. The authors said the results point to dengue as an under-recognised cause of fever in the western district on the Burundi border, and that systematic testing for such...
-- Evidence notes: [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEExMktTUA\&position\=1) (Reuters Connect); [Dengue infection marker in 17% of fever patients in Tanzania district](https://africa.dailynewsegypt.com/dengue-infection-buhigwe/) (DNE Africa); [Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 29.12.2026 midnight)](https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-29122026-midnight) (ReliefWeb); [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEFCUzhYMw\&position\=2) (Reuters Connect, 2026-12-29T02:52+00:00)
+- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEFCUzhYMw\&position\=2) (Reuters Connect); [Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 29.12.2026 midnight)](https://reliefweb.int/report/sri-lanka/sri-lanka-national-dengue-control-unit-current-status-dengue-sri-lanka-29122026-midnight) (ReliefWeb)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
 
@@ -323,7 +316,7 @@ Search window: 7 day(s) ending 2026-12-30
   Desk note: This is exactly the kind of severe rural infectious-disease burden that can disappear if the intake is too urban and too English-headline dependent.
 
 ## Highest priority items
-### WHO Kenya EPR Bulletin, December 2026
+### WHO Kenya EPR Bulletin | December 2026
 - Source: WHO Regional Office for Africa
 - Date: 2026-12-30T21:48+00:00
 - URL: https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026
@@ -413,27 +406,29 @@ Search window: 7 day(s) ending 2026-12-30
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### How Ebola crossed into Kenya in 2026, infected nine people and triggered a nationwide health emergency
-- Source: The Eastleigh Voice
-- Date: 2026-12-30T20:04+00:00
-- URL: https://eastleighvoice.co.ke/health/439407/how-ebola-crossed-into-kenya-in-2026-infected-nine-people-and-triggered-a-nationwide-health-emergency
+### Why Congo Is Struggling to Contain Its Deadliest Ebola Epidemic
+- Source: globalpost.com
+- Date: 2026-12-31T09:18+00:00
+- URL: https://globalpost.com/2026/12/31/why-congo-is-struggling-to-contain-its-deadliest-ebola-epidemic/
 - Category: Outbreaks and emerging infections
-- Summary: Third Ebola treatment centre opens in Beni, DR Congo From the first imported infection and eight secondary cases to the controversial Laikipia quarantine facility and fresh scares at JKIA, Kenya's 2026 Ebola outbreak tested its disease surveillance and emergency response systems. Continue with a related story, or tap the speaker icon on the next page to listen. Limited detail was available from feed metadata alone.
+- Summary: At an Ebola treatment center in Oicha, a city in the eastern Democratic Republic of the Congo (DRC), Mireille Kahambu cares for children of patients battling the disease that killed her husband and two sons. We’ll be back in your inbox bright and early Monday morning, Jan. We wish you all a happy, healthy and peaceful New Year!
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
-- Caveats / uncertainty: Usable source detail was limited after cleanup.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
 
 ## Other notable readings
-- [3rd Ebola treatment center opens in Beni, DR Congo](https://english.news.cn/20261230/6fe52c77f2f144a095cc32ef00153293/c.html) | Xinhua | 2026-12-30T12:16+00:00 | Outbreaks and emerging infections
-  Latest official figures showed that the Beni health zone had recorded 1,609 confirmed cases and 1,052 deaths as of Sunday, with a case fatality rate of 65.4 percent, compared with the national average of 50.5 percent. Nationwide, the outbreak has killed 7,139 people among 14,141 confirmed cases since May. 20, the WHO said six in 10 Ebola deaths occurred outside treatment centers, underscoring the need for early diagnosis and treatment.
-- [Kuwait Lifts Kenya Travel Restrictions After Ebola Outbreak Ends](https://thevoiceofafrica.com/2026/12/30/kuwait-lifts-kenya-ebola-travel-restrictions-december-2026/) | The Voice of Africa | 2026-12-30T09:14+00:00 | Outbreaks and emerging infections
+- [Transparency, preparedness key to Kenya’s successful containment of Ebola outbreak](https://www.kbc.co.ke/transparency-preparedness-key-to-kenyas-successful-containment-of-ebola-outbreak/) | KBC Digital | 2026-12-31T07:27+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [No washing, no touching: How Kenya's first Ebola burial helped avert wider outbreak](https://www.standardmedia.co.ke/health/health-science/article/2001565093/no-washing-no-touching-how-kenyas-first-ebola-burial-helped-avert-wider-outbreak) | The Standard | 2026-12-30T06:54+00:00 | Outbreaks and emerging infections
+- [Kenya declares Ebola outbreak over as Kuwait lifts restrictions](https://www.traveldailynews.com/destinations/kenya-ebola-outbreak-end-travel-restrictions/) | Travel Daily News International | 2026-12-31T06:39+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658) | ABC News - Breaking News, Latest News and Videos | 2026-12-29T23:47+00:00 | Outbreaks and emerging infections
+- [Ebola Outbreak in DR Congo Passes 14,000 Cases and 7,000 Deaths](https://europeantimes.news/2026/12/ebola-outbreak-dr-congo-passes-14000-cases/) | The European Times | 2026-12-31T01:54+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [DR Congo opens third Ebola treatment center in Beni](https://beninwebtv.bj/en/dr-congo-opens-third-ebola-treatment-center-in-beni/) | Bénin Web TV | 2026-12-29T21:44+00:00 | Outbreaks and emerging infections
+- [Congo’s Ebola outbreak tops 7,000 deaths](https://www.nbcnews.com/video/shorts/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths-276013637859) | NBC News | 2026-12-30T17:51+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [No washing, no touching: How Kenya's first Ebola burial helped avert wider outbreak](https://www.standardmedia.co.ke/health/health-science/article/2001565093/no-washing-no-touching-how-kenyas-first-ebola-burial-helped-avert-wider-outbreak) | The Standard | 2026-12-30T16:35+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Third Ebola treatment centre opens in Beni, DR Congo](https://eastleighvoice.co.ke/democratic-republic-of-congo/439638/third-ebola-treatment-centre-opens-in-beni-dr-congo) | The Eastleigh Voice | 2026-12-30T16:13+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-29T14:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -460,8 +455,6 @@ Search window: 7 day(s) ending 2026-12-30
 - [Congo Ebola cases top 14,000, government data show](https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/) | Reuters | 2026-12-27T08:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [The Ebola outbreak is worsening, with over 7,000 deaths.](https://www.vietnam.vn/en/dich-ebola-dien-bien-nghiem-trong-hon-7-000-nguoi-khong-qua-khoi) | Vietnam.vn | 2026-12-27T08:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Congo Ebola Outbreak: Death Toll Exceeds 7,000](https://vohnetwork.com/news/global/congo-ebola-outbreak-death-toll-7000-bundibugyo) | Voice of Healthcare | 2026-12-27T07:10+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Beni clinic faces attempted arson amid DR Congo Ebola outbreak](https://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/) | Africanews | 2026-12-27T06:59+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
