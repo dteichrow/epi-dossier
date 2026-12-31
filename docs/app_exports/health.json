@@ -10,21 +10,21 @@
       "Reuters",
       "Sky News"
     ],
-    "metadata_only_count": 59,
+    "metadata_only_count": 64,
     "sources_cached": 0,
     "sources_failed": 3,
-    "sources_live": 74,
+    "sources_live": 78,
     "story_count_change": 3,
-    "wrapper_only_count": 8
+    "wrapper_only_count": 7
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 74,
+    "live": 78,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-30T14:29:14",
+  "generated_at": "2026-12-30T19:04:13",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
