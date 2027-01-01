@@ -3,7 +3,6 @@
   "editor_summary": {
     "major_publisher_families_seen": [
       "ABC News",
-      "Associated Press",
       "BBC",
       "CIDRAP",
       "NPR",
@@ -11,27 +10,33 @@
       "Reuters",
       "Sky News"
     ],
-    "metadata_only_count": 58,
+    "metadata_only_count": 61,
     "sources_cached": 0,
-    "sources_failed": 3,
-    "sources_live": 71,
+    "sources_failed": 4,
+    "sources_live": 74,
     "story_count_change": 3,
     "wrapper_only_count": 7
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 71,
+    "live": 74,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2026-12-31T10:40:28",
+  "generated_at": "2026-12-31T16:26:29",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
       "required": true,
       "source": "CIDRAP",
       "source_type": "rss"
+    },
+    {
+      "error": "HTTPSConnectionPool(host='api.biorxiv.org', port=443): Read timed out. (read timeout=20)",
+      "required": true,
+      "source": "bioRxiv Infectious Disease",
+      "source_type": "biorxiv"
     },
     {
       "error": "404 Client Error: Not Found for url: https://www.cdph.ca.gov/assets/comms/",
