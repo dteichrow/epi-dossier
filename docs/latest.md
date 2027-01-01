@@ -1,32 +1,26 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2026-12-31
-Generated at: 2026-12-31T16:26
+Generated at: 2026-12-31T23:52
 Search window: 7 day(s) ending 2026-12-31
 
 ## Executive scan
 - [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa; 2026-12-30T21:48+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data.](https://pubmed.ncbi.nlm.nih.gov/43257980/) (PubMed Historical Pathogen Case Studies; 2026-12-30T00:00; Historical epidemiology / ancient disease / paleopathology; relevance 5/5)
 - [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search; 2026-12-30T00:00; Major epidemiology studies; relevance 5/5)
+- [Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.](https://pubmed.ncbi.nlm.nih.gov/43256719/) (PubMed Infectious Disease Search; 2026-12-30T00:00; Major epidemiology studies; relevance 5/5)
 - [Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.](https://pubmed.ncbi.nlm.nih.gov/43256005/) (PubMed Infectious Disease Search; 2026-12-29T00:00; Major epidemiology studies; relevance 5/5)
 - [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC; 2026-12-28T12:37+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
-- [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (68), Policy, surveillance, and public health infrastructure (3), Major epidemiology studies (2)
-- Source health: 4 source(s) failed during collection: CIDRAP, bioRxiv Infectious Disease, California Department of Public Health News, Florida Department of Health Press Releases.
+- Category mix: Policy, surveillance, and public health infrastructure (5), Major epidemiology studies (3), Outbreaks and emerging infections (3)
+- Source health: 37 source(s) failed during collection: CIDRAP, FDA Foodborne Outbreaks, California Department of Public Health News, Florida Department of Health Press Releases, Google News Outbreaks, plus 32 more.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 61 item(s) across 46 source(s).
+- Newly tracked story cluster: 4 item(s) across 3 source(s).
 - Monitoring: A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
-
-### Dengue and arboviruses
-- Lead item: [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEFCUzhYMw\&position\=2) (Reuters Connect)
-- Newly tracked story cluster: 3 item(s) across 2 source(s).
-- Monitoring: Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region
-- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.](https://pubmed.ncbi.nlm.nih.gov/43256005/) (PubMed Infectious Disease Search)
@@ -36,19 +30,19 @@ Search window: 7 day(s) ending 2026-12-31
 
 
 ## Major topics
-### Ebola virus disease
-- Topic size: 61 item(s) across 46 source(s); 4 official/primary-source item(s).
-- Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search, 2026-12-30T00:00)
-- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. In a VSV-EBOV/GP surrogate model, a single dose (7 or 20 mg/kg) of...
-- Evidence notes: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search); [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658) (ABC News - Breaking News, Latest News and Videos)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
-
 ### Miscellaneous signals
-- Topic size: 2 item(s) across 2 source(s); 1 official/primary-source item(s).
+- Topic size: 4 item(s) across 4 source(s); 4 official/primary-source item(s).
 - Lead item: [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa, 2026-12-30T21:48+00:00)
 - Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
-- Evidence notes: [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa); [Ghana’s US$136m malaria funding gap threatens prevention campaigns](https://newsghana.com.gh/ghanas-us136m-malaria-funding-gap-threatens-prevention-campaigns/) (NewsGhana)
+- Evidence notes: [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa); [Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.](https://pubmed.ncbi.nlm.nih.gov/43256719/) (PubMed Infectious Disease Search); [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) (Africa CDC); [News Release October 1, 2026 DSHS recommends early immunization to prevent serious illness as new flu season begins this month Today is Texas Influenza Awareness Day, and DSHS encourages Texans to get immunized against flu as .....](https://www.dshs.texas.gov/news-alerts/dshs-recommends-early-immunization-prevent-serious-illness-new-flu-season-begins-month) (Texas Department of State Health Services News)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
+- Caveats / uncertainty: These notes are limited to source text collected in this run.
+
+### Ebola virus disease
+- Topic size: 4 item(s) across 3 source(s); 4 official/primary-source item(s).
+- Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search, 2026-12-30T00:00)
+- Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. In a VSV-EBOV/GP surrogate model, a single dose (7 or 20 mg/kg) of...
+- Evidence notes: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search); [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
@@ -60,14 +54,6 @@ Search window: 7 day(s) ending 2026-12-31
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Hantavirus and cruise-ship outbreak
-- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
-- Lead item: [Top news searches of 2026: election results, hantavirus and Iran lead the list](https://wgxa.tv/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war) (WGXA, 2026-12-31T15:13+00:00)
-- Detailed note: SAN FRANCISCO, CALIFORNIA - JANUARY 14: Silver bars are displayed at Polyak Precious Metals on January 14, 2026 in San Francisco, California. Silver prices surged over 6 percent to an all-time high of $92 per ounce, driven by strong investor demand and expectations of easing monetary policy, as traders monitor inflation data and central bank signals in global markets.
-- Evidence notes: [Top news searches of 2026: election results, hantavirus and Iran lead the list](https://wgxa.tv/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war) (WGXA)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
-
 ### Historical epidemiology and ancient pathogens
 - Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
 - Lead item: [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data.](https://pubmed.ncbi.nlm.nih.gov/43257980/) (PubMed Historical Pathogen Case Studies, 2026-12-30T00:00)
@@ -76,13 +62,13 @@ Search window: 7 day(s) ending 2026-12-31
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It also has value for historical epidemiology and blog-idea generation.
 - Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
-### Avian influenza and H5N1
-- Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
-- Lead item: [Cambodia Detects Second Human H5N1 Case of 2026 After Woman Handles Dead Poultry](https://cambodianess.com/index.php/article/cambodia-detects-second-human-h5n1-case-of-2026-after-woman-handles-dead-poultry) (Cambodianess, 2026-12-21T15:26+00:00)
-- Detailed note: The case follows an earlier infection reported in mid-February, when a 30-year-old man from Kampot province contracted H5N1 but later recovered. The woman, from Ropak village in Preah Netr Preah district, tested positive for the virus after laboratory analysis by the National Institute of Public Health confirmed the infection on March 14.
-- Evidence notes: [Cambodia Detects Second Human H5N1 Case of 2026 After Woman Handles Dead Poultry](https://cambodianess.com/index.php/article/cambodia-detects-second-human-h5n1-case-of-2026-after-woman-handles-dead-poultry) (Cambodianess)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may shape how new evidence is framed before broader consensus forms.
-- Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
+### Occupational and environmental epidemiology
+- Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
+- Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC, 2026-12-21T13:50+00:00)
+- Detailed note: In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.
+- Evidence notes: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
+- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 
 ## Last major outbreaks on file
@@ -352,6 +338,16 @@ Search window: 7 day(s) ending 2026-12-31
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
+### Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.
+- Source: PubMed Infectious Disease Search
+- Date: 2026-12-30T00:00
+- URL: https://pubmed.ncbi.nlm.nih.gov/43256719/
+- Category: Major epidemiology studies
+- Summary: Screening 17,043 publicly available genomes using the conserved O10:K4 antigen-determining region identified additional previously unassigned O10:K4 isolates from coastal China, the USA, and the UK, indicating broader dissemination than previously recognized. Moreover, clinical O10:K4 isolates exhibited significantly greater virulence than O3:K6 strains in zebrafish and mouse infection models, causing higher mortality and earlier death. In this study, we investigated a large foodborne outbreak in Zhuhai, southern China, and identified O10:K4 as a prominent outbreak-associated serotype.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
+- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Relevance score: 5/5
+
 ### Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.
 - Source: PubMed Infectious Disease Search
 - Date: 2026-12-29T00:00
@@ -412,58 +408,12 @@ Search window: 7 day(s) ending 2026-12-31
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Ghana’s US$136m malaria funding gap threatens prevention campaigns
-- Source: NewsGhana
-- Date: 2026-12-31T22:38+00:00
-- URL: https://newsghana.com.gh/ghanas-us136m-malaria-funding-gap-threatens-prevention-campaigns/
-- Category: Outbreaks and emerging infections
-- Summary: Limited detail was available from feed metadata alone.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
-- Caveats / uncertainty: Usable source detail was limited after cleanup.
-- Relevance score: 5/5
-
 
 ## Other notable readings
-- [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658) | ABC News - Breaking News, Latest News and Videos | 2026-12-31T20:06+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-31T18:59+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Top news searches of 2026: election results, hantavirus and Iran lead the list](https://wgxa.tv/news/nation-world/top-news-searches-of-2026-election-results-hantavirus-and-iran-lead-the-list-guthrie-nancy-silver-midterms-blue-wave-illness-outbreak-price-war) | WGXA | 2026-12-31T15:13+00:00 | Outbreaks and emerging infections
-  SAN FRANCISCO, CALIFORNIA - JANUARY 14: Silver bars are displayed at Polyak Precious Metals on January 14, 2026 in San Francisco, California. Silver prices surged over 6 percent to an all-time high of $92 per ounce, driven by strong investor demand and expectations of easing monetary policy, as traders monitor inflation data and central bank signals in global markets. The fifth most-searched news topic in the United States was a “Nancy Guthrie update.” Guthrie, the 84-year-old mother of Today Show host Savannah Guthrie, was reported missing on Feb.
-- [Transparency, preparedness key to Kenya’s successful containment of Ebola outbreak](https://www.kbc.co.ke/transparency-preparedness-key-to-kenyas-successful-containment-of-ebola-outbreak/) | KBC Digital | 2026-12-31T07:27+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Four DR Congo provinces have had no Ebola for 42 days, but it is still killing in two](https://3news.com/news/world/ebola-dr-congo-four-provinces-42-days-no-case) | 3News | 2026-12-31T05:53+00:00 | Outbreaks and emerging infections
-  Ituri and North Kivu recorded all 55 new cases on Monday 28 December, and the country's death toll, which passed 7,000 last week , has reached 7,184. Forty-three deaths were recorded on Monday. More than 14,000 people have caught the disease since the outbreak began, according to figures from the Congolese health authorities published by the United Nations on Wednesday.
-- [How Ebola crossed into Kenya in 2026, infected nine people and triggered a nationwide health emergency](https://eastleighvoice.co.ke/health/439407/how-ebola-crossed-into-kenya-in-2026-infected-nine-people-and-triggered-a-nationwide-health-emergency) | The Eastleigh Voice | 2026-12-30T20:04+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [No washing, no touching: How Kenya's first Ebola burial helped avert wider outbreak](https://www.standardmedia.co.ke/health/health-science/article/2001565093/no-washing-no-touching-how-kenyas-first-ebola-burial-helped-avert-wider-outbreak) | The Standard | 2026-12-30T16:35+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Kuwait Lifts Kenya Travel Restrictions After Ebola Outbreak Ends](https://thevoiceofafrica.com/2026/12/30/kuwait-lifts-kenya-ebola-travel-restrictions-december-2026/) | The Voice of Africa | 2026-12-30T09:14+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [From India’s Nipah virus to DRC’s Ebola outbreak: Here’s a list of viral infections travellers should watch out for](https://www.livemint.com/news/india/from-india-s-nipah-virus-to-drc-s-ebola-outbreak-here-s-a-list-of-viral-infections-travellers-should-watch-out-for-11798613250322.html) | Livemint | 2026-12-30T06:57+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [3rd Ebola treatment center opens in Beni, DR Congo](https://english.news.cn/20261229/e2446241804b4160af638e2fb2a92830/c.html) | Xinhua | 2026-12-29T15:19+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-29T14:37+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola Outbreak In Congo: Over 7,000 Deaths As Cases Cross 14,000; WHO Warns Conflict Is Hampering Containme](https://www.news18.com/lifestyle/health-and-fitness/ebola-outbreak-in-congo-over-7000-deaths-as-cases-cross-14000-who-warns-conflict-is-hampering-containment-10487749.html) | News18 | 2026-12-29T10:30+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola detected on DR Congo island after 30 deaths reported](https://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/) | Africanews | 2026-12-29T09:37+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [How Rapid Response Teams are reinforcing Ebola response - WHO | Regional Office for Africa](https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response) | WHO | 2026-12-28T17:12+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [From deadly Ebola outbreak to HIV prevention breakthroughs, Africa's health sector faces a defining year in 2026](https://eastleighvoice.co.ke/health/438898/from-deadly-ebola-outbreak-to-hiv-prevention-breakthroughs-africas-health-sector-faces-a-defining-year-in-2026) | The Eastleigh Voice | 2026-12-28T17:00+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola cases surpass 14,000 in the DRC as death toll tops 7,000](https://www.upi.com/Top_News/World-News/2026/12/27/drc-ebola-cases-surpass-14000/2291798425007/) | upi | 2026-12-28T04:06+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [War-Torn Congo’s Runaway Ebola Outbreak Hits 7,000+ Deaths](https://www.breitbart.com/africa/2026/12/27/war-torn-congos-runaway-ebola-outbreak-hits-7000-deaths/) | Breitbart | 2026-12-27T19:07+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [The number of confirmed Ebola cases in Congo tops 14,000, government says](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) | NPR | 2026-12-27T19:07+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola cases soar to 14,000 in DR Congo](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo) | Al Jazeera | 2026-12-27T18:39+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola outbreak in Congo tops 14,000 confirmed cases](https://myfox8.com/national/ebola-outbreak-in-congo-tops-14000-confirmed-cases/) | FOX8 WGHP | 2026-12-27T17:03+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
+- [Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response](https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/) | Africa CDC | 2026-12-21T13:42+00:00 | Policy, surveillance, and public health infrastructure
+  Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for...
+- [News Release October 1, 2026 DSHS recommends early immunization to prevent serious illness as new flu season begins this month Today is Texas Influenza Awareness Day, and DSHS encourages Texans to get immunized against flu as .....](https://www.dshs.texas.gov/news-alerts/dshs-recommends-early-immunization-prevent-serious-illness-new-flu-season-begins-month) | Texas Department of State Health Services News | Unknown | Policy, surveillance, and public health infrastructure
+  Learn more about the Sunset process and provide feedback. Limited detail was available from feed metadata alone.
 
 ## Papers worth saving
 - [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data.](https://pubmed.ncbi.nlm.nih.gov/43257980/)
@@ -478,6 +428,12 @@ Search window: 7 day(s) ending 2026-12-31
   Journal/preprint server: Emerging microbes & infections
   Abstract link: https://pubmed.ncbi.nlm.nih.gov/43256754/
   Source URL: https://pubmed.ncbi.nlm.nih.gov/43256754/
+- [Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.](https://pubmed.ncbi.nlm.nih.gov/43256719/)
+  Source: PubMed Infectious Disease Search
+  DOI: 10.1080/22221751.2026.2783515
+  Journal/preprint server: Emerging microbes & infections
+  Abstract link: https://pubmed.ncbi.nlm.nih.gov/43256719/
+  Source URL: https://pubmed.ncbi.nlm.nih.gov/43256719/
 - [Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.](https://pubmed.ncbi.nlm.nih.gov/43256005/)
   Source: PubMed Infectious Disease Search
   DOI: 10.1002/puh2.70495
@@ -488,8 +444,6 @@ Search window: 7 day(s) ending 2026-12-31
 ## Historical epi / weird epi corner
 - [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data.](https://pubmed.ncbi.nlm.nih.gov/43257980/) | PubMed Historical Pathogen Case Studies
   Using a spatially explicit metapopulation framework for seven settlements during the 1878-1879 plague outbreak in the Lower Volga region, we test competing transmission hypotheses against the exceptionally detailed mortality record from Vetlyanka. This decline cannot be reproduced by behavioral suppression acting on transmission alone, and is consistent with a reorganization of the host-pathogen transmission system toward more efficient human-to-human spread, although the underlying mechanism cannot be uniquely identified from mortality data alone. More broadly, our results show that sparse mortality data can contain sufficient dynamical structure to identify hidden transmission-regime transitions in historical and contemporary outbreaks.
-- [No washing, no touching: How Kenya's first Ebola burial helped avert wider outbreak](https://www.standardmedia.co.ke/health/health-science/article/2001565093/no-washing-no-touching-how-kenyas-first-ebola-burial-helped-avert-wider-outbreak) | The Standard
-  Limited detail was available from feed metadata alone.
 
 ## Possible blog/video angles
 - Occupational epidemiology angle: when workplace exposure reports become early-warning public-health signals.
