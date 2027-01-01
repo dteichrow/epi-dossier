@@ -1,6 +1,6 @@
 # Daily Infectious Disease & Epidemiology Dossier
 Date: 2027-01-01
-Generated at: 2027-01-01T08:08
+Generated at: 2027-01-01T14:14
 Search window: 7 day(s) ending 2027-01-01
 
 ## Executive scan
@@ -12,13 +12,13 @@ Search window: 7 day(s) ending 2027-01-01
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (71), Policy, surveillance, and public health infrastructure (3), Major epidemiology studies (2)
+- Category mix: Outbreaks and emerging infections (67), Policy, surveillance, and public health infrastructure (3), Major epidemiology studies (2)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 61 item(s) across 48 source(s).
+- Newly tracked story cluster: 59 item(s) across 47 source(s).
 - Monitoring: A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
 
@@ -26,7 +26,7 @@ Search window: 7 day(s) ending 2027-01-01
 - Lead item: [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) (联合早报)
 - Newly tracked story cluster: 4 item(s) across 3 source(s).
 - Monitoring: Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026
-- Outbreak News Today now includes deaths or fatal cases in the story frame.
+- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.](https://pubmed.ncbi.nlm.nih.gov/43256005/) (PubMed Infectious Disease Search)
@@ -34,37 +34,31 @@ Search window: 7 day(s) ending 2027-01-01
 - Monitoring: Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.
 - The linked sources provide the current reporting record; this entry does not establish a new development.
 
-### Hepatitis A
-- Lead item: [FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023) (FDA Foodborne Outbreaks)
-- Newly tracked story cluster: 2 item(s) across 1 source(s).
-- Monitoring: FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries
-- FDA Foodborne Outbreaks now explicitly uses investigation or monitoring language.
-
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 61 item(s) across 48 source(s); 4 official/primary-source item(s).
+- Topic size: 59 item(s) across 47 source(s); 4 official/primary-source item(s).
 - Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search, 2026-12-30T00:00)
 - Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. In a VSV-EBOV/GP surrogate model, a single dose (7 or 20 mg/kg) of...
-- Evidence notes: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search); [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Transparency, preparedness key to Kenya’s successful containment of Ebola outbreak](https://www.kbc.co.ke/transparency-preparedness-key-to-kenyas-successful-containment-of-ebola-outbreak/) (KBC Digital)
+- Evidence notes: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search); [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Congo has agreed to a month-long "humanitarian" ceasefire with rebels amid an Ebola outbreak](https://unn.ua/en/news/congo-agrees-to-a-month-long-humanitarian-ceasefire-with-rebels-amid-ebola-outbreak) (Українські Національні Новини (УНН))
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
 - Topic size: 4 item(s) across 3 source(s); 0 official/primary-source item(s).
 - Lead item: [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) (联合早报, 2027-01-01T08:35+00:00)
-- Detailed note: 87 deaths have been reported to date in 2026, compared to 29 in 2025 (a 200% increase). Of this year’s fatalities, 291 were reported in Dhaka Division, 89 in Khulna Division, 59 in Chattogram Division, 45 in Mymensingh Division, 36 in Barishal Division, 31 in Rajshahi Division, nine in Rangpur Division, and five in Sylhet Division. Total hospital admissions have also climbed to 196,496, up by nearly 100,000 from...
-- Evidence notes: [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) (联合早报); [Bangladesh dengue outbreak 2026](https://outbreaknewstoday.substack.com/p/bangladesh-dengue-outbreak-2026) (Outbreak News Today); [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today); [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEFCUzhYMw\&position\=2) (Reuters Connect)
+- Detailed note: They rebounded 37% to 13,652 in 2024, only to fall another 70% to 4,036 in 2025. The last major outbreak was in 2022, when cases reached 32,255, before plunging 69% to 9,949 the following year.
+- Evidence notes: [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) (联合早报); [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEFCUzhYMw\&position\=2) (Reuters Connect); [Bangladesh dengue outbreak 2026](https://outbreaknewstoday.substack.com/p/bangladesh-dengue-outbreak-2026) (Outbreak News Today); [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
-### Occupational and environmental epidemiology
+### Miscellaneous signals
 - Topic size: 2 item(s) across 2 source(s); 1 official/primary-source item(s).
-- Lead item: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC, 2026-12-21T13:50+00:00)
-- Detailed note: Further human and animal investigations—including virological testing, serological testing, and detailed exposure assessments—are required to trace the transmission pathways and clarify the situation in Xinjiang. While contact tracing around the three patients has reassuringly yielded no additional active cases, the original source of their infections remains unknown. In the neighbourhoods of Bunia, Ituri...
-- Evidence notes: [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) (Africa CDC); [China MERS update from WHO](https://outbreaknewstoday.substack.com/p/china-mers-update-from-who) (Outbreak News Today)
+- Lead item: [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa, 2026-12-30T21:48+00:00)
+- Detailed note: Several lower-volume signals passed the filters, but they do not resolve into one coherent topic cluster. Use the linked evidence notes directly rather than reading this as a single story.
+- Evidence notes: [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa); [China MERS update from WHO](https://outbreaknewstoday.substack.com/p/china-mers-update-from-who) (Outbreak News Today)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
-- Caveats / uncertainty: These notes are limited to source text collected in this run.
+- Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Tuberculosis and antimicrobial resistance
 - Topic size: 2 item(s) across 2 source(s); 2 official/primary-source item(s).
@@ -74,14 +68,6 @@ Search window: 7 day(s) ending 2027-01-01
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It may influence public-health messaging, travel guidance, or risk framing.
 - Caveats / uncertainty: These notes are limited to source text collected in this run.
 
-### Hepatitis A
-- Topic size: 2 item(s) across 1 source(s); 2 official/primary-source item(s).
-- Lead item: [FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023) (FDA Foodborne Outbreaks, 2026-12-22T14:00)
-- Detailed note: FDA lists reference 1143 with date posted 3/1/2023. Outbreak or event status: Ended See Advisory.
-- Evidence notes: [FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023) (FDA Foodborne Outbreaks); [FDA outbreak investigation 1066: Hepatitis A Virus linked to Strawberries](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-strawberries-may-2022) (FDA Foodborne Outbreaks)
-- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
-- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
-
 ### Cholera
 - Topic size: 1 item(s) across 1 source(s); 0 official/primary-source item(s).
 - Lead item: [Cholera Outbreak in Mozambique's Nampula Province Reaches 766 Cases and Nine Deaths](https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths) (Garowe Online, 2027-01-01T13:37+00:00)
@@ -89,6 +75,14 @@ Search window: 7 day(s) ending 2027-01-01
 - Evidence notes: [Cholera Outbreak in Mozambique's Nampula Province Reaches 766 Cases and Nine Deaths](https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths) (Garowe Online)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Source diversity is limited so corroboration is thin.
+
+### Historical epidemiology and ancient pathogens
+- Topic size: 1 item(s) across 1 source(s); 1 official/primary-source item(s).
+- Lead item: [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data.](https://pubmed.ncbi.nlm.nih.gov/43257980/) (PubMed Historical Pathogen Case Studies, 2026-12-30T00:00)
+- Detailed note: Using a spatially explicit metapopulation framework for seven settlements during the 1878-1879 plague outbreak in the Lower Volga region, we test competing transmission hypotheses against the exceptionally detailed mortality record from Vetlyanka. This decline cannot be reproduced by behavioral suppression acting on transmission alone, and is consistent with a reorganization of the host-pathogen transmission...
+- Evidence notes: [Inferring temporal transmission regime shifts in infectious disease systems from population-level mortality data.](https://pubmed.ncbi.nlm.nih.gov/43257980/) (PubMed Historical Pathogen Case Studies)
+- Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals. It also has value for historical epidemiology and blog-idea generation.
+- Caveats / uncertainty: Source diversity is limited so corroboration is thin.
 
 
 ## Last major outbreaks on file
@@ -408,53 +402,47 @@ Search window: 7 day(s) ending 2027-01-01
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### FDA outbreak investigation 1143: Hepatitis A Virus linked to Frozen Strawberries
-- Source: FDA Foodborne Outbreaks
-- Date: 2026-12-22T14:00
-- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-infections-frozen-strawberries-february-2023
-- Category: Outbreaks and emerging infections
-- Summary: FDA lists reference 1143 with date posted 3/1/2023. Outbreak or event status: Ended See Advisory. Product linked to illnesses: Frozen Strawberries.
+### Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola
+- Source: Africa CDC
+- Date: 2026-12-21T13:50+00:00
+- URL: https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/
+- Category: Policy, surveillance, and public health infrastructure
+- Summary: In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### FDA outbreak investigation 1066: Hepatitis A Virus linked to Strawberries
-- Source: FDA Foodborne Outbreaks
-- Date: 2026-12-22T14:00
-- URL: https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-hepatitis-virus-strawberries-may-2022
+### Congo has agreed to a month-long "humanitarian" ceasefire with rebels amid an Ebola outbreak
+- Source: Українські Національні Новини (УНН)
+- Date: 2027-01-01T17:29+00:00
+- URL: https://unn.ua/en/news/congo-agrees-to-a-month-long-humanitarian-ceasefire-with-rebels-amid-ebola-outbreak
 - Category: Outbreaks and emerging infections
-- Summary: FDA lists reference 1066 with date posted 6/1/2022. Outbreak or event status: Ended See Advisory. Pathogen or cause of illness: Hepatitis A Virus.
-- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response. Comes from an official or primary-source channel.
-- Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
+- Summary: Limited detail was available from feed metadata alone.
+- Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
+- Caveats / uncertainty: Usable source detail was limited after cleanup.
 - Relevance score: 5/5
 
 
 ## Other notable readings
-- [Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola](https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/) | Africa CDC | 2026-12-21T13:50+00:00 | Policy, surveillance, and public health infrastructure
-  In the neighbourhoods of Bunia, Ituri Province, the fight against Ebola is taking place far beyond the walls of laboratories and treatment centres. In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the most powerful tools in the fight against Ebola begins with something simple: listening.
 - [Cholera Outbreak in Mozambique's Nampula Province Reaches 766 Cases and Nine Deaths](https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths) | Garowe Online | 2027-01-01T13:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [China MERS update from WHO](https://outbreaknewstoday.substack.com/p/china-mers-update-from-who) | Outbreak News Today | 2027-01-01T12:26+00:00 | Outbreaks and emerging infections
-  Further human and animal investigations—including virological testing, serological testing, and detailed exposure assessments—are required to trace the transmission pathways and clarify the situation in Xinjiang. While contact tracing around the three patients has reassuringly yielded no additional active cases, the original source of their infections remains unknown. Although the geographic location of this outbreak is unusual and exposure investigations are ongoing, the situation currently remains a localized event.
 - [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) | 联合早报 | 2027-01-01T08:35+00:00 | Outbreaks and emerging infections
   They rebounded 37% to 13,652 in 2024, only to fall another 70% to 4,036 in 2025. The last major outbreak was in 2022, when cases reached 32,255, before plunging 69% to 9,949 the following year. Singapore recorded 3,701 dengue cases in 2026, down 8% from the previous year.
-- [Transparency, preparedness key to Kenya’s successful containment of Ebola outbreak](https://www.kbc.co.ke/transparency-preparedness-key-to-kenyas-successful-containment-of-ebola-outbreak/) | KBC Digital | 2027-01-01T07:27+00:00 | Outbreaks and emerging infections
+- [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2026-12-31T18:59+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Bangladesh dengue outbreak 2026](https://outbreaknewstoday.substack.com/p/bangladesh-dengue-outbreak-2026) | Outbreak News Today | 2026-12-31T18:30+00:00 | Outbreaks and emerging infections
-  Of this year’s fatalities, 291 were reported in Dhaka Division, 89 in Khulna Division, 59 in Chattogram Division, 45 in Mymensingh Division, 36 in Barishal Division, 31 in Rajshahi Division, nine in Rangpur Division, and five in Sylhet Division. Total hospital admissions have also climbed to 196,496, up by nearly 100,000 from the more than 102,000 cases reported last year. According to the latest bulletin released Thursday by the Directorate General of Health Services (DGHS), the country’s dengue death toll has reached 565 this year—an increase of 152 fatalities compared to the 413 recorded in 2025.
+- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-31T05:15+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
 - [Kuwait Lifts Kenya Travel Restrictions After Ebola Outbreak Ends](https://thevoiceofafrica.com/2026/12/30/kuwait-lifts-kenya-ebola-travel-restrictions-december-2026/) | The Voice of Africa | 2026-12-30T09:14+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [From India’s Nipah virus to DRC’s Ebola outbreak: Here’s a list of viral infections travellers should watch out for](https://www.livemint.com/news/india/from-india-s-nipah-virus-to-drc-s-ebola-outbreak-here-s-a-list-of-viral-infections-travellers-should-watch-out-for-11798613250322.html) | Livemint | 2026-12-30T06:57+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)](https://news.google.com/rss/articles/CBMivgFBVV95cUxPekhwZ0hORjNfVEE1V3dUNFowVVhScWRSZmp1QXpnblgwRFlaT1I3QlBXR25zSHJXMi11UXk1VU9hNEpyNDF4WWhFYzZqbkNaQ2RFcF9malhVR05GcGZkX0JGN2dULUJDTUxRcWtRbzZwUndocVp3T1M5U3Y5ZEJXdVFiMGVqQ2xEV3c4MzJBZHhhb1liMDBuRVhhWDRIRDZyMmNxVGptTGJIejdyWVdnZ0dqZ2cybFJST2xFUzZB?oc=5) | ReliefWeb | 2026-12-29T18:36+00:00 | Outbreaks and emerging infections
+- [Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)](https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026) | ReliefWeb | 2026-12-29T18:36+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [3rd Ebola treatment center opens in Beni, DR Congo](https://english.news.cn/20261229/e2446241804b4160af638e2fb2a92830/c.html) | Xinhua | 2026-12-29T15:19+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda](https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/) | Eye Radio | 2026-12-29T14:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Congo’s fastest-growing Ebola outbreak tops 7,000 deaths](https://www.modernghana.com/videonews/nbc/13/779267) | Modern Ghana | 2026-12-29T11:20+00:00 | Outbreaks and emerging infections
-  Limited detail was available from feed metadata alone.
-- [Ebola Outbreak In Congo: Over 7,000 Deaths As Cases Cross 14,000; WHO Warns Conflict Is Hampering Containme](https://www.news18.com/lifestyle/health-and-fitness/ebola-outbreak-in-congo-over-7000-deaths-as-cases-cross-14000-who-warns-conflict-is-hampering-containment-10487749.html) | News18 | 2026-12-29T10:30+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Ebola detected on DR Congo island after 30 deaths reported](https://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/) | Africanews | 2026-12-29T09:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
@@ -464,11 +452,17 @@ Search window: 7 day(s) ending 2027-01-01
   Limited detail was available from feed metadata alone.
 - [From deadly Ebola outbreak to HIV prevention breakthroughs, Africa's health sector faces a defining year in 2026](https://eastleighvoice.co.ke/health/438898/from-deadly-ebola-outbreak-to-hiv-prevention-breakthroughs-africas-health-sector-faces-a-defining-year-in-2026) | The Eastleigh Voice | 2026-12-28T17:00+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) | Outbreak News Today | 2026-12-28T13:56+00:00 | Outbreaks and emerging infections
-  87 deaths have been reported to date in 2026, compared to 29 in 2025 (a 200% increase). 73% of the cases tested were Dengue virus type 2, while 25% were serotyped as Dengue virus type 3. From the beginning of the year through December 20, Sri Lanka officials reported 122,711 dengue fever cases.
 - [Ebola cases surpass 14,000 in the DRC as death toll tops 7,000](https://www.upi.com/Top_News/World-News/2026/12/27/drc-ebola-cases-surpass-14000/2291798425007/) | upi | 2026-12-28T04:06+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [War-Torn Congo’s Runaway Ebola Outbreak Hits 7,000+ Deaths](https://www.breitbart.com/africa/2026/12/27/war-torn-congos-runaway-ebola-outbreak-hits-7000-deaths/) | Breitbart | 2026-12-27T19:07+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [The number of confirmed Ebola cases in Congo tops 14,000, government says](https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says) | NPR | 2026-12-27T19:07+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Ebola cases soar to 14,000 in DR Congo](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo) | Al Jazeera | 2026-12-27T18:39+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Congo Ebola outbreak tops 14,000 cases, death toll exceeds 7,000](https://gulfnews.com/world/africa/congo-ebola-outbreak-tops-14000-cases-death-toll-exceeds-7000-1.500797557) | Gulf News | 2026-12-27T16:01+00:00 | Outbreaks and emerging infections
+  Limited detail was available from feed metadata alone.
+- [Congo Ebola cases top 14,000, government data show](https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/) | Reuters | 2026-12-27T08:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 
 ## Papers worth saving

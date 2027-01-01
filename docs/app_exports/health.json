@@ -13,18 +13,18 @@
     "metadata_only_count": 62,
     "sources_cached": 0,
     "sources_failed": 3,
-    "sources_live": 77,
-    "story_count_change": 4,
+    "sources_live": 73,
+    "story_count_change": 3,
     "wrapper_only_count": 6
   },
   "freshness_summary": {
     "fallback_cache": 0,
-    "live": 77,
+    "live": 73,
     "refresh_cache": 0,
     "retained": 0,
     "unknown": 0
   },
-  "generated_at": "2027-01-01T08:08:31",
+  "generated_at": "2027-01-01T14:14:45",
   "source_failures": [
     {
       "error": "403 Client Error: Forbidden for url: https://www.cidrap.umn.edu/news/91/rss",
