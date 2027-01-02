@@ -1,7 +1,7 @@
 # Daily Infectious Disease & Epidemiology Dossier
-Date: 2027-01-01
-Generated at: 2027-01-01T18:57
-Search window: 7 day(s) ending 2027-01-01
+Date: 2027-01-02
+Generated at: 2027-01-02T02:16
+Search window: 7 day(s) ending 2027-01-02
 
 ## Executive scan
 - [WHO Kenya EPR Bulletin | December 2026](https://www.afro.who.int/countries/kenya/publication/who-kenya-epr-bulletin-december-2026) (WHO Regional Office for Africa; 2026-12-30T21:48+00:00; Outbreaks and emerging infections; relevance 5/5)
@@ -12,21 +12,15 @@ Search window: 7 day(s) ending 2027-01-01
 - [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa; 2026-12-24T22:33+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.](https://www.afro.who.int/countries/nigeria/publication/abuja-commitment-action-reflecting-global-conference-antimicrobial-resistance-held-abuja) (WHO Regional Office for Africa; 2026-12-24T09:11+00:00; Outbreaks and emerging infections; relevance 5/5)
 - [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC; 2026-12-23T04:56+00:00; Policy, surveillance, and public health infrastructure; relevance 5/5)
-- Category mix: Outbreaks and emerging infections (69), Policy, surveillance, and public health infrastructure (3), Major epidemiology studies (2)
+- Category mix: Outbreaks and emerging infections (66), Policy, surveillance, and public health infrastructure (3), Major epidemiology studies (2)
 - Source health: 3 source(s) failed during collection: CIDRAP, California Department of Public Health News, Florida Department of Health Press Releases.
 
 ## Ongoing stories and what changed
 ### Ebola virus disease
 - Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search)
-- Newly tracked story cluster: 61 item(s) across 48 source(s).
+- Newly tracked story cluster: 59 item(s) across 47 source(s).
 - Monitoring: A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.
 - WHO Regional Office for Africa now includes deaths or fatal cases in the story frame.
-
-### Dengue and arboviruses
-- Lead item: [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) (联合早报)
-- Newly tracked story cluster: 4 item(s) across 3 source(s).
-- Monitoring: Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026
-- The linked sources provide the current reporting record; this entry does not establish a new development.
 
 ### Tuberculosis and antimicrobial resistance
 - Lead item: [Antimicrobial Resistance Surveillance in Africa: Insights on Trends From Tracking AMR Country Self-Assessment Survey and a Review of Literature on Challenges and Recommendations.](https://pubmed.ncbi.nlm.nih.gov/43256005/) (PubMed Infectious Disease Search)
@@ -37,7 +31,7 @@ Search window: 7 day(s) ending 2027-01-01
 
 ## Major topics
 ### Ebola virus disease
-- Topic size: 61 item(s) across 48 source(s); 4 official/primary-source item(s).
+- Topic size: 59 item(s) across 47 source(s); 4 official/primary-source item(s).
 - Lead item: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search, 2026-12-30T00:00)
 - Detailed note: During epidemiological week 50 (7 - 13 December 2026), 437 confirmed cases and 250 confirmed deaths were reported, compared with 474 cases and 302 deaths in week 49, representing decreases of 7.8% and 17.2%, respectively. Comparing the three week period of weeks 48 – 50 and weeks 45 - 47, reported cases increased by 2.7% and deaths by 13.3%. In a VSV-EBOV/GP surrogate model, a single dose (7 or 20 mg/kg) of...
 - Evidence notes: [A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.](https://pubmed.ncbi.nlm.nih.gov/43256754/) (PubMed Infectious Disease Search); [Their Recovery, His Greatest Victory](https://africacdc.org/news-item/their-recovery-his-greatest-victory/) (Africa CDC); [WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31) (WHO Regional Office for Africa); [Kenya Ends Ebola Outbreak as Africa CDC Commends Response](https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/) (Africa CDC); [Congo has agreed to a month-long "humanitarian" ceasefire with rebels amid an Ebola outbreak](https://unn.ua/en/news/congo-agrees-to-a-month-long-humanitarian-ceasefire-with-rebels-amid-ebola-outbreak) (Українські Національні Новини (УНН))
@@ -45,10 +39,10 @@ Search window: 7 day(s) ending 2027-01-01
 - Caveats / uncertainty: Several entries still rely on short feed metadata rather than full-text extraction.
 
 ### Dengue and arboviruses
-- Topic size: 4 item(s) across 3 source(s); 0 official/primary-source item(s).
-- Lead item: [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) (联合早报, 2027-01-01T08:35+00:00)
-- Detailed note: They rebounded 37% to 13,652 in 2024, only to fall another 70% to 4,036 in 2025. The last major outbreak was in 2022, when cases reached 32,255, before plunging 69% to 9,949 the following year.
-- Evidence notes: [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) (联合早报); [Licensable picture: Dengue outbreak puts pressure on hospitals in Peru's Piura region](https://www.reutersconnect.com/item/dengue-outbreak-puts-pressure-on-hospitals-in-perus-piura-region/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjZIUEFaRFQzUA?lastViewed\=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFIUEFCUzhYMw\&position\=2) (Reuters Connect); [Bangladesh dengue outbreak 2026](https://outbreaknewstoday.substack.com/p/bangladesh-dengue-outbreak-2026) (Outbreak News Today); [Sri Lanka reports nearly 150% increase in dengue in 2026](https://outbreaknewstoday.substack.com/p/sri-lanka-reports-nearly-150-increase) (Outbreak News Today)
+- Topic size: 2 item(s) across 2 source(s); 0 official/primary-source item(s).
+- Lead item: [Watch: Peru weather raises Dengue fever concerns](https://sundayworld.co.za/video/watch-peru-weather-raises-dengue-fever-concerns/) (Johannesburg Sunday World, 2027-01-02T04:00+00:00)
+- Detailed note: Cluster remains active across 2 related item(s), but usable factual summary text was limited after cleanup.
+- Evidence notes: [Watch: Peru weather raises Dengue fever concerns](https://sundayworld.co.za/video/watch-peru-weather-raises-dengue-fever-concerns/) (Johannesburg Sunday World); [Bangladesh dengue outbreak 2026](https://outbreaknewstoday.substack.com/p/bangladesh-dengue-outbreak-2026) (Outbreak News Today)
 - Why this topic matters now: It affects how to interpret current surveillance or outbreak detection signals.
 - Caveats / uncertainty: This cluster leans on secondary coverage rather than official primary-source reporting. Several entries still rely on short feed metadata rather than full-text extraction.
 
@@ -412,10 +406,10 @@ Search window: 7 day(s) ending 2027-01-01
 - Caveats / uncertainty: Summary stays within source text and metadata; no outside facts were added.
 - Relevance score: 5/5
 
-### Congo has agreed to a month-long "humanitarian" ceasefire with rebels amid an Ebola outbreak
-- Source: Українські Національні Новини (УНН)
-- Date: 2027-01-01T17:29+00:00
-- URL: https://unn.ua/en/news/congo-agrees-to-a-month-long-humanitarian-ceasefire-with-rebels-amid-ebola-outbreak
+### Watch: Peru weather raises Dengue fever concerns
+- Source: Johannesburg Sunday World
+- Date: 2027-01-02T04:00+00:00
+- URL: https://sundayworld.co.za/video/watch-peru-weather-raises-dengue-fever-concerns/
 - Category: Outbreaks and emerging infections
 - Summary: Limited detail was available from feed metadata alone.
 - Why it matters: Directly relevant to outbreak detection, transmission monitoring, or response.
@@ -424,17 +418,17 @@ Search window: 7 day(s) ending 2027-01-01
 
 
 ## Other notable readings
+- [Congo has agreed to a month-long "humanitarian" ceasefire with rebels amid an Ebola outbreak](https://unn.ua/en/news/congo-agrees-to-a-month-long-humanitarian-ceasefire-with-rebels-amid-ebola-outbreak) | Українські Національні Новини (УНН) | 2027-01-01T17:29+00:00 | Outbreaks and emerging infections
+  Information agency «Ukrainian National News» Subject in the field of online media; media identifier - R40-05926 This resource is intended for persons who have reached the age of 21. The government of the Democratic Republic of the Congo and rebel groups have agreed to a one-month ceasefire in the east of the country, where the conflict has complicated efforts to contain an Ebola outbreak, UNN reports, citing The Guardian. The agreement took effect late Thursday evening and applies to areas in the provinces of North Kivu and South Kivu.
 - [Cholera Outbreak in Mozambique's Nampula Province Reaches 766 Cases and Nine Deaths](https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths) | Garowe Online | 2027-01-01T13:37+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [DR Congo’s Ebola outbreak could become the deadliest ever in 2027](https://www.independent.co.uk/news/world/africa/ebola-virus-outbreak-congo-aid-b3104624.html) | The Independent | 2027-01-01T11:13+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Strong El Niño fails to trigger dengue outbreak in Singapore as cases fall 8% to seven-year low in 2026](https://www.zaobao.com.sg/en/news/singapore/strong-el-nino-fails-trigger-dengue-outbreak-singapore-cases-fall-8-seven-year-low-2026) | 联合早报 | 2027-01-01T08:35+00:00 | Outbreaks and emerging infections
-  They rebounded 37% to 13,652 in 2024, only to fall another 70% to 4,036 in 2025. The last major outbreak was in 2022, when cases reached 32,255, before plunging 69% to 9,949 the following year. Singapore recorded 3,701 dengue cases in 2026, down 8% from the previous year.
 - [DRC Ebola outbreak 'growing exponentially,' UN says](https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248) | DW.com | 2027-01-01T06:34+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-31T05:15+00:00 | Outbreaks and emerging infections
+- [DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658) | ABC News - Breaking News, Latest News and Videos | 2026-12-31T07:26+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
-- [Health: Africa CDC confirms Ebola outbreak in eastern DR Con](https://www.newvision.co.ug/category/health/africa-cdc-confirms-ebola-outbreak-in-eastern-NV_233703_122026) | NewVision.co.ug | 2026-12-30T13:00+00:00 | Outbreaks and emerging infections
+- [What we know about the spread of Ebola amid growing outbreak in DRC - ABC News - Breaking News, Latest News and Videos](https://abcnews.com/Health/spread-ebola-amid-growing-outbreak-drc/story?id\=133511612) | ABC News - Breaking News, Latest News and Videos | 2026-12-31T05:15+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
 - [Kuwait Lifts Kenya Travel Restrictions After Ebola Outbreak Ends](https://thevoiceofafrica.com/2026/12/30/kuwait-lifts-kenya-ebola-travel-restrictions-december-2026/) | The Voice of Africa | 2026-12-30T09:14+00:00 | Outbreaks and emerging infections
   Limited detail was available from feed metadata alone.
